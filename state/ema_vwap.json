@@ -1,11 +1,9 @@
 {
- "date": "2026-11-27",
- "sent": [
-  "13:15"
- ],
- "settled": true,
- "ratio": 87.72,
- "src": "etf",
+ "date": "2026-11-30",
+ "sent": [],
+ "settled": false,
+ "ratio": 1.0,
+ "src": "fut",
  "days": {
   "2026-11-27": [
    {
