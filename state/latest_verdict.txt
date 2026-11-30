@@ -1,44 +1,20 @@
-🟢 <b>GO — ANTHEM</b>
-🕐 10:40 IST  ·  Confidence 5/10
+🔴 <b>NO TRADE</b>
+🕐 11:16 IST  ·  Confidence 7/10
 
-📥 Buy  <b>₹1,014</b>  (max ₹1,015.5)
-⏳ <b>Wait for dip</b>
-🛑 Stop loss  <b>₹1,007.5</b>
-🎯 Target 1  <b>₹1,028</b>  (sell half)
-🎯 Target 2  <b>₹1,040</b>
-📦 Qty  <b>98</b> shares
-
-📝 <b>Draft order</b> (you place it)
-⏳ <b>Don't place the buy yet</b>
-Wait for 🔔 BUY TRIGGER (green
-5-min close above 1,013)
-Then: Qty <code>98</code> · Limit <code>1015.5</code>
-SL-M trigger  <code>1007.5</code>
-Sell half  <code>49</code> @ <code>1028</code>
-📲 INDmoney: search <code>ANTHEM</code>
-
-<b>✅ Buy only if</b>
-• Dips to ₹1,013–1,015.5
-• Holds above VWAP ₹1,009
-• Green 5-min close above ₹1,013
-
-<b>❌ Cancel if</b>
-• Not triggered by 12:15
-• Hits ₹1,029 before the dip
-• 5-min close below ₹1,008
-
-<b>💰 Risk vs reward</b>
-Max loss ≈ ₹717
-Reward 1.8× the risk
-
-<b>Why this stock</b>
-• New 52-week high, +3.8%
-• Above VWAP, EMAs stacked
-• Risky: RSI 78, thin volume
+Market: trend, Nifty +0.9%
+Only 40% of stocks above VWAP
 
 <b>Skipped</b>
-• FILATEX — chase, volume fading
-• ITCHOTELS — R:R 0.85
+<pre>Stock      Why
+IDEAFORGE  R:R 1.26, no news
+BDL        R:R 1.43, +3.7%</pre>
+
+<b>🔁 Flips to GO if</b>
+• IDEAFORGE 5-min close &gt; ₹818
+• BDL 5-min close &gt; ₹1,124
+• Both on strong volume
+
+💡 Both already ran; wait for a breakout, not a dip.
 
 📡 Watcher checks every 5 min
-<i>Analysis only, not advice. You place orders yourself.</i>
+<i>Educational analysis from market data, not SEBI-registered investment advice. Intraday trading is high risk; you place and manage any order yourself.</i>

@@ -2,6 +2,8 @@
  "date": "2026-11-30",
  "symbols": {
   "FILATEX": "10:40 chase +7%, 121.8 rejected twice, volume fading, no catalyst; flips on 5-min close >122.0 on volume, T1>=125.5",
-  "ITCHOTELS": "10:40 net R:R 0.85, volume collapsed, rejected at day high; flips on 5-min close >203.0 on volume, T1>=209"
+  "ITCHOTELS": "10:40 net R:R 0.85, volume collapsed, rejected at day high; flips on 5-min close >203.0 on volume, T1>=209",
+  "IDEAFORGE": "11:16 net R:R 1.26, +3% no catalyst, thin book; flips on 5-min close >818.0 on volume (vol_x>2), T1>=829",
+  "BDL": "11:16 net R:R 1.43, +3.7% chase, chain capping; flips on 5-min close >1124 on volume, SL 1112, T1>=1136"
  }
 }
