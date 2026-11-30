@@ -1,4 +1,26 @@
 {
- "date": "2026-11-27",
- "symbols": {}
+ "date": "2026-11-30",
+ "symbols": {
+  "IDEAFORGE": {
+   "at": "11:55",
+   "rejected_at": "11:16",
+   "level": 818.0,
+   "kind": "flip level",
+   "close": 822.0
+  },
+  "BDL": {
+   "at": "12:20",
+   "rejected_at": "11:16",
+   "level": 1124.0,
+   "kind": "flip level",
+   "close": 1127.0
+  },
+  "TEGA": {
+   "at": "11:45",
+   "rejected_at": "11:42",
+   "level": 1580.0,
+   "kind": "flip level",
+   "close": 1595.4
+  }
+ }
 }
