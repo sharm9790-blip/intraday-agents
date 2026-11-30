@@ -7,6 +7,13 @@
    "level": 4390.0,
    "kind": "flip level",
    "close": 4420.8
+  },
+  "FORCEMOT": {
+   "at": "13:30",
+   "rejected_at": "13:03",
+   "level": 21520.0,
+   "kind": "flip level",
+   "close": 21627.0
   }
  }
 }
