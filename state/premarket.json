@@ -1,13 +1,15 @@
 {
- "date": "2026-11-27",
+ "date": "2026-11-30",
  "stage": "overnight",
- "id": "2026-11-27_0850",
+ "id": "2026-11-30_0850",
  "connectors": {
   "indmoney": null,
   "investsights": true
  },
- "cues": "S&P -0.3%, Nasdaq -0.6%, Nikkei +1.2%, Kospi +2.9%, Hang Seng +0.5%, Brent -2.5%, VIX 16.8; Nifty +0.25% last close; mixed-to-constructive",
- "events": [],
+ "cues": "S&P +1.6%, Nasdaq +2.3%, Nikkei +1.3%, Kospi +3.8%, Hang Seng +0.1%, Brent -4.3%, VIX 16.5; Nifty -1.07% last close (25607); gap-up likely, constructive",
+ "events": [
+  "India GDP Q3 10:30"
+ ],
  "stocks": [],
- "note": "premarket_candidates.json stale (2026-11-19) and Yahoo blocked by proxy; no daily candles to level breakouts. Yesterday's movers (PRESTIGE +8.7%, ACE, MCX +7.6%) are extended: no chase. No watchlist."
+ "note": "premarket_candidates.json stale (2026-11-19) and Yahoo blocked, so no daily-candle ranking was possible; InvestSights has only end-of-day movers. No watchlist built; no stock passed a data-backed check. Day-1 intraday scanner takes over after 09:40."
 }

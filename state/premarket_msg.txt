@@ -1,19 +1,11 @@
-🌅 <b>PREMARKET WATCHLIST · 08:50</b>
+<b>🌅 Premarket 30 Nov</b>
 
-🌍 S&amp;P -0.3%, Nasdaq -0.6%
-Nikkei +1.2%, Kospi +2.9%
-Brent -2.5% · VIX 16.8
-Nifty +0.25% last close
+Cues: US up (S&amp;P +1.6%, Nasdaq +2.3%), Asia green, Brent -4.3%.
+Nifty closed -1.07% at 25607.
 
-<b>No long watchlist today.</b>
-• Momentum list is stale (19 Nov),
-  no fresh daily data to level
-  breakouts safely
-• Yesterday's movers already
-  stretched (+7-9%)
+⚠️ No watchlist today: the daily-candle data was stale, so no stock was verified.
 
-⏳ Final check ~09:12 with pre-open
-prices. Stay flat unless a clean
-setup shows after the open.
+Event: GDP 10:30.
+Intraday scan runs from 09:40.
 
 <i>Educational analysis from market data, not SEBI-registered investment advice. Intraday trading is high risk; you place and manage any order yourself.</i>
