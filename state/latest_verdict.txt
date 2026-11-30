@@ -1,11 +1,44 @@
-⚪ <b>NO TRADE — 14:29 scan</b>
+🟢 <b>GO — ANTHEM</b>
+🕐 10:40 IST  ·  Confidence 5/10
 
-Too late for a new entry
-Data pack is from 13:36
-Entry cutoff is 14:30
+📥 Buy  <b>₹1,014</b>  (max ₹1,015.5)
+⏳ <b>Wait for dip</b>
+🛑 Stop loss  <b>₹1,007.5</b>
+🎯 Target 1  <b>₹1,028</b>  (sell half)
+🎯 Target 2  <b>₹1,040</b>
+📦 Qty  <b>98</b> shares
 
-GRSE plan still live, not bought
+📝 <b>Draft order</b> (you place it)
+⏳ <b>Don't place the buy yet</b>
+Wait for 🔔 BUY TRIGGER (green
+5-min close above 1,013)
+Then: Qty <code>98</code> · Limit <code>1015.5</code>
+SL-M trigger  <code>1007.5</code>
+Sell half  <code>49</code> @ <code>1028</code>
+📲 INDmoney: search <code>ANTHEM</code>
 
-💡 Late session, weak market: sitting out beats forcing a trade.
+<b>✅ Buy only if</b>
+• Dips to ₹1,013–1,015.5
+• Holds above VWAP ₹1,009
+• Green 5-min close above ₹1,013
 
-<i>Educational analysis from market data, not SEBI-registered investment advice. Intraday trading is high risk; you place and manage any order yourself.</i>
+<b>❌ Cancel if</b>
+• Not triggered by 12:15
+• Hits ₹1,029 before the dip
+• 5-min close below ₹1,008
+
+<b>💰 Risk vs reward</b>
+Max loss ≈ ₹717
+Reward 1.8× the risk
+
+<b>Why this stock</b>
+• New 52-week high, +3.8%
+• Above VWAP, EMAs stacked
+• Risky: RSI 78, thin volume
+
+<b>Skipped</b>
+• FILATEX — chase, volume fading
+• ITCHOTELS — R:R 0.85
+
+📡 Watcher checks every 5 min
+<i>Analysis only, not advice. You place orders yourself.</i>
