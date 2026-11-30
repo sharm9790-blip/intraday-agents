@@ -1,20 +1,49 @@
-🔴 <b>NO TRADE</b>
-🕐 11:16 IST  ·  Confidence 7/10
+🟢 <b>GO — PIIND</b>
+🕐 11:42 IST  ·  Confidence 5/10
 
-Market: trend, Nifty +0.9%
-Only 40% of stocks above VWAP
+📥 Buy  <b>₹1,642</b>  (max ₹1,643)
+⏳ <b>Wait for dip</b>
+🛑 Stop loss  <b>₹1,630</b>
+🎯 Target 1  <b>₹1,666</b>  (sell half)
+🎯 Target 2  <b>₹1,690</b>
+📦 Qty  <b>60</b> shares
+
+📝 <b>Draft order</b> (you place it)
+⏳ <b>Don't place the buy yet</b>
+Wait for 🔔 BUY TRIGGER (green
+5-min close back above 1639)
+Then: Qty <code>60</code> · Limit <code>1643</code>
+SL-M trigger  <code>1630</code>
+Sell half  <code>30</code> @ <code>1666</code>
+📲 INDmoney: search <code>PIIND</code>
+
+<b>✅ Buy only if</b>
+• Dips to ₹1,639–1,643
+• Green 5-min close above ₹1,639
+
+<b>❌ Cancel if</b>
+• Not triggered by 14:00
+• Hits ₹1,662 before the dip
+• 5-min close below ₹1,635
+
+<b>💰 Risk vs reward</b>
+Max loss ≈ ₹800
+Profit ≈ ₹720 (half at T1)
+Reward 1.7× the risk
+
+<b>Why this stock</b>
+• +2.8%, above VWAP and EMAs
+• Volume 3.3× usual
+• Puts written, 1,600 floor
 
 <b>Skipped</b>
-<pre>Stock      Why
-IDEAFORGE  R:R 1.26, no news
-BDL        R:R 1.43, +3.7%</pre>
+<pre>Stock    Why
+CDSL     R:R 1.27
+ENRIN    +6.9% chase
+SAILIFE  1-candle spike
+TEGA     R:R &lt;1, thin</pre>
 
-<b>🔁 Flips to GO if</b>
-• IDEAFORGE 5-min close &gt; ₹818
-• BDL 5-min close &gt; ₹1,124
-• Both on strong volume
-
-💡 Both already ran; wait for a breakout, not a dip.
+💡 Downtrend stock, narrow breadth: small, wait for the dip.
 
 📡 Watcher checks every 5 min
 <i>Educational analysis from market data, not SEBI-registered investment advice. Intraday trading is high risk; you place and manage any order yourself.</i>
