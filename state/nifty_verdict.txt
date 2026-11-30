@@ -1,22 +1,22 @@
 🧪 <b>PAPER</b> · Nifty options
-⚪ <b>NO TRADE — 12:33 IST</b>
+⚪ <b>NO TRADE — 13:33 IST</b>
 
-📈 Nifty 25,889 (+1.1%) · VIX ~15.9
-🧱 Calls 25,900/26,000 · Puts 25,800
-PCR 0.93 · Max pain ~25,800
+📈 Nifty 25,948 (+1.3%) · VIX ~16
+🧱 Calls 26,000 · Puts 25,800
+PCR 1.17 · Max pain ~25,800
 
 <b>Why not</b>
-• Stuck under 25,900 for 6 bars
-• 25,900 call OI rising again
-• 26,000 call wall up to 24.1M
-• CE ₹135, above ₹126 cap
-💡 Expiry eve: theta ₹360/lot/hr
+• Stalled 25 min under 25,964
+• Inside 25,950–25,993 supply
+• 26,000 call OI rising again
+• Net R:R ~1.3, below 1.5
+💡 Expiry eve: theta ₹400/lot/hr
 
-<b>Would flip to GO</b> (by 13:00)
-• 5-min close &gt; 25,909
-• 25,900 call OI &lt; 18.5M
-• 26,000 call OI not rising
+<b>Would flip to GO</b> (by 14:15)
+• 5-min close &gt; 25,995
+• 26,000 call OI &lt; 20.5M
+• 25950 CE ~₹140–146
 
-🔎 Next check: 13:00 IST
+🔎 Next check: 14:05 IST
 📊 Paper record: 0 trades
 <i>Paper trade for testing only, not SEBI-registered investment advice. Options trading is high risk.</i>
