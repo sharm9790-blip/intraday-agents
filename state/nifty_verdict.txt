@@ -1,22 +1,13 @@
-🧪 <b>PAPER</b> · Nifty options
-⚪ <b>NO TRADE — 13:33 IST</b>
+🧪 <b>PAPER</b> · Nifty day report
 
-📈 Nifty 25,948 (+1.3%) · VIX ~16
-🧱 Calls 26,000 · Puts 25,800
-PCR 1.17 · Max pain ~25,800
+<b>Today</b>
+No paper trade — 6 checks,
+all NO TRADE (no setup passed)
 
-<b>Why not</b>
-• Stalled 25 min under 25,964
-• Inside 25,950–25,993 supply
-• 26,000 call OI rising again
-• Net R:R ~1.3, below 1.5
-💡 Expiry eve: theta ₹400/lot/hr
+<b>Last 20 days</b> (after costs)
+Trades 0 · Win rate –
+Net ₹0 · Profit factor –
+Not filled: 0
 
-<b>Would flip to GO</b> (by 14:15)
-• 5-min close &gt; 25,995
-• 26,000 call OI &lt; 20.5M
-• 25950 CE ~₹140–146
-
-🔎 Next check: 14:05 IST
-📊 Paper record: 0 trades
+💡 No trades yet: nothing to judge
 <i>Paper trade for testing only, not SEBI-registered investment advice. Options trading is high risk.</i>
