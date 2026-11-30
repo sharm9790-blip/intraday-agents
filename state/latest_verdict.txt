@@ -1,48 +1,47 @@
-🟢 <b>GO — AFFLE</b>
-🕐 12:42 IST  ·  Confidence 5/10
+🟢 <b>GO — SYRMA</b>
+🕐 13:03 IST  ·  Confidence 5/10
 
-📥 Buy  <b>₹1,689</b>  (max ₹1,690)
+📥 Buy  <b>₹1,565</b>  (max ₹1,565.5)
 ⏳ <b>Wait for dip</b>
-🛑 Stop loss  <b>₹1,679</b>
-🎯 Target 1  <b>₹1,713</b>  (sell half)
-🎯 Target 2  <b>₹1,730</b>
-📦 Qty  <b>59</b> shares
+🛑 Stop loss  <b>₹1,559.5</b>
+🎯 Target 1  <b>₹1,585</b>  (sell half)
+🎯 Target 2  <b>₹1,597</b>
+📦 Qty  <b>63</b> shares
 
 📝 <b>Draft order</b> (you place it)
 ⏳ <b>Don't place the buy yet</b>
 Wait for 🔔 BUY TRIGGER (green
-5-min close back above 1688)
-Then: Qty <code>59</code> · Limit <code>1690</code>
-SL-M trigger  <code>1679</code>
-Sell half  <code>29</code> @ <code>1713</code>
-📲 INDmoney: search <code>AFFLE</code>
+5-min close back above 1563.5)
+Then: Qty <code>63</code> · Limit <code>1565.5</code>
+SL-M trigger  <code>1559.5</code>
+Sell half  <code>31</code> @ <code>1585</code>
+📲 INDmoney: search <code>SYRMA</code>
 
 <b>✅ Buy only if</b>
-• Dips to ₹1,688–1,690
-• Green 5-min close above ₹1,688
-• 5-min holds above ₹1,682
+• Dips to ₹1,563.5–1,565.5
+• 5-min holds near VWAP ₹1,566
+• Nifty stays green
 
 <b>❌ Cancel if</b>
 • Not triggered by 13:45
-• Hits ₹1,708 before the dip
-• 5-min close below ₹1,682
+• Hits ₹1,585 before the dip
+• 5-min close below ₹1,558
 
 <b>💰 Risk vs reward</b>
-Max loss ≈ ₹670
-Reward 2.0× the risk
+Max loss ≈ ₹430 (+ costs)
+Reward 2.8× the risk
 
 <b>Why this stock</b>
-• +2.9%, above VWAP and EMAs
-• RSI 59, IT sector 63% green
-• Dip to VWAP gives fair R:R
+• Capital Goods sector +1.45%
+• EMAs stacked, above VWAP
+• Put floor 1,500, call wall 1,600
 
 <b>Skipped</b>
-<pre>Stock    Why
-LTTS     chased, R:R 0.7
-BDL      R:R 0.6
-IDEAFORGE R:R 0.8, thin</pre>
+• GODFRYPHLP — R:R 1.2, call writing
+• CUPID — ASM listing
+• GLAND — RSI 78
 
-💡 Narrow rally, thin volume: small size, dip only.
+💡 Weak volume: only a clean dip counts
 
 📡 Watcher checks every 5 min
 <i>Educational analysis from market data, not SEBI-registered investment advice. Intraday trading is high risk; you place and manage any order yourself.</i>
