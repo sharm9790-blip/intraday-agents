@@ -9,9 +9,9 @@
   "ENRIN": "11:42 +6.9% chase, MACD negative, net 1.36; flips on hold of VWAP ~3300 then 5-min close >3356, SL 3335, T1>=3395",
   "SAILIFE": "11:42 net R:R 1.16, one-candle spike; flips on 5-min close >1856 with >=20k/candle, SL 1843, T1>=1885",
   "TEGA": "13:03 net R:R ~1.1, volume faded; flips on 5-min close >1634 on 30k volume",
-  "LTTS": "12:42 chased +3.3%, trigger 4370.5 already hit, net R:R 0.7; flips on pullback hold 4360 or 5-min close >4390 on volume, SL 4346, T1>=4390",
+  "LTTS": "13:43 breakout failed, back at 4390; flips on 5-min close >4417 on >=10k volume",
   "GODFRYPHLP": "13:03 net R:R 1.16, unexplained +7.5%, call writing; flips on 5-min hold 1912-1916, SL 1901, T1 1958",
-  "FORCEMOT": "13:03 extended, MACD negative; flips on 5-min close >21520 on volume",
+  "FORCEMOT": "13:43 +7% chase, net R:R 1.2; flips on retest 21500 hold, SL 21420, T1 21800",
   "CUPID": "13:03 ASM LTASM listing; flips on ASM exit then 5-min close >419.5",
   "GLASSWALL": "13:03 RSI 74, net 1.43; flips on pullback 254.3-254.8 SL 252.9 T1 258.9",
   "ALEMBICLTD": "13:03 net R:R marginal 1.6 only on pullback; flips on 5-min close >109 on volume",
@@ -19,6 +19,8 @@
   "GLAND": "13:03 RSI 78 at 52w high, net R:R 0.8; flips on pullback 3430-3435",
   "GICRE": "13:03 71% ask depth, net 1.0; flips on 5-min close >346.6",
   "BAJAJHLDNG": "13:03 fading, thin book; flips on 5-min close >12235",
-  "ANTHEM": "13:03 below VWAP, failed breakout; flips on 5-min close >1022 on volume"
+  "ANTHEM": "13:03 below VWAP, failed breakout; flips on 5-min close >1022 on volume",
+  "TIMEX": "13:43 thin-book spike, RSI 75, net R:R ~1.0; flips on 5-min close >766.9 on >=10k volume, SL 761, T1>=775",
+  "VIYASH": "13:43 +3.3% chase, not a VWAP bounce, volume fading; flips on pullback to ~232-233 hold then 5-min close >235.9 on 2x volume, SL 231.8, T1 239.5"
  }
 }

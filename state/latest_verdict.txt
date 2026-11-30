@@ -1,47 +1,19 @@
-🟢 <b>GO — SYRMA</b>
-🕐 13:03 IST  ·  Confidence 5/10
+🔴 <b>NO TRADE — 13:43 IST</b>
+Nifty +1.3% · trend day
+SYRMA plan still live
 
-📥 Buy  <b>₹1,565</b>  (max ₹1,565.5)
-⏳ <b>Wait for dip</b>
-🛑 Stop loss  <b>₹1,559.5</b>
-🎯 Target 1  <b>₹1,585</b>  (sell half)
-🎯 Target 2  <b>₹1,597</b>
-📦 Qty  <b>63</b> shares
+<pre>Stock    Why not
+TIMEX    thin spike, R:R 1.0
+VIYASH   +3.3% chase, fading
+FORCEMOT +7% chase, R:R 1.2
+LTTS     breakout failed</pre>
 
-📝 <b>Draft order</b> (you place it)
-⏳ <b>Don't place the buy yet</b>
-Wait for 🔔 BUY TRIGGER (green
-5-min close back above 1563.5)
-Then: Qty <code>63</code> · Limit <code>1565.5</code>
-SL-M trigger  <code>1559.5</code>
-Sell half  <code>31</code> @ <code>1585</code>
-📲 INDmoney: search <code>SYRMA</code>
+<b>Flips on</b>
+• TIMEX close above ₹766.9
+• VIYASH dip to ₹232 then ₹235.9
+• FORCEMOT hold ₹21,500
 
-<b>✅ Buy only if</b>
-• Dips to ₹1,563.5–1,565.5
-• 5-min holds near VWAP ₹1,566
-• Nifty stays green
-
-<b>❌ Cancel if</b>
-• Not triggered by 13:45
-• Hits ₹1,585 before the dip
-• 5-min close below ₹1,558
-
-<b>💰 Risk vs reward</b>
-Max loss ≈ ₹430 (+ costs)
-Reward 2.8× the risk
-
-<b>Why this stock</b>
-• Capital Goods sector +1.45%
-• EMAs stacked, above VWAP
-• Put floor 1,500, call wall 1,600
-
-<b>Skipped</b>
-• GODFRYPHLP — R:R 1.2, call writing
-• CUPID — ASM listing
-• GLAND — RSI 78
-
-💡 Weak volume: only a clean dip counts
+💡 Rally is narrow and late. Wait for clean dips.
 
 📡 Watcher checks every 5 min
 <i>Educational analysis from market data, not SEBI-registered investment advice. Intraday trading is high risk; you place and manage any order yourself.</i>
