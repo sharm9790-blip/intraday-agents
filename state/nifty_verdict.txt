@@ -1,28 +1,20 @@
-🧪 <b>PAPER</b> · Nifty premarket
-🌍 GIFT hints +ve · VIX 16.8
-⚠️ Cues file stale (27 Nov)
-📅 GDP Q3 data today
-📅 Weekly expiry tomorrow 1 Dec
+🧪 <b>PAPER</b> · Nifty options
+⚪ <b>NO TRADE — 09:36 IST</b>
 
-<pre>Level        Nifty
-Call wall    26,000
-Call 2nd     25,800
-Yday high    25,909
-Max pain     25,700
-Yday close   25,607
-Yday low     25,566
-Put floor    25,500
-Put 2nd      25,200</pre>
-PCR 0.59 · calls heavy above
+📈 Nifty 25,857 (+1.0%) · VIX 15.9
+🧱 Calls 25,900/26,000 · Puts 25,800
+PCR 0.73 · Max pain ~25,700
 
-<b>Bull</b>
-• GIFT up, max pain above close
-• Put base at 25,500
-<b>Bear</b>
-• Closed near day low (−1.1%)
-• Call writing 25,800–26,000
-• Expiry eve: fast decay
+<b>Why not</b>
+• 25,900 call wall still adding
+• CE 163.5 &gt; max 160, chased
+• R:R &lt;1.5 if 25,900 caps
+💡 Breakout real, entry too late
 
-💡 Bias: neutral, cap 25,800;
-wait for 09:30 range
+<b>Would flip to GO</b>
+• 5-min close &gt; 25,900
+• Or retest 25,835–45, CE ≤155
+
+🔎 Next check: 10:00 IST
+📊 Paper record: 0 trades
 <i>Paper trade for testing only, not SEBI-registered investment advice. Options trading is high risk.</i>
