@@ -1,15 +1,28 @@
-🧪 <b>PAPER</b> · Nifty day report
+🧪 <b>PAPER</b> · Nifty premarket
+🌍 GIFT hints +ve · VIX 16.8
+⚠️ Cues file stale (27 Nov)
+📅 GDP Q3 data today
+📅 Weekly expiry tomorrow 1 Dec
 
-<b>Today</b>
-<pre>Contract   Result      P&amp;L
-No trade   —             0</pre>
-No GO today: Judge stood down
-(slow grind, poor R:R)
+<pre>Level        Nifty
+Call wall    26,000
+Call 2nd     25,800
+Yday high    25,909
+Max pain     25,700
+Yday close   25,607
+Yday low     25,566
+Put floor    25,500
+Put 2nd      25,200</pre>
+PCR 0.59 · calls heavy above
 
-<b>Last 20 days</b> (after costs)
-Trades 0 · Win rate —
-Net ₹0 · Profit factor —
-Not filled: 0
+<b>Bull</b>
+• GIFT up, max pain above close
+• Put base at 25,500
+<b>Bear</b>
+• Closed near day low (−1.1%)
+• Call writing 25,800–26,000
+• Expiry eve: fast decay
 
-💡 No paper trades logged yet
+💡 Bias: neutral, cap 25,800;
+wait for 09:30 range
 <i>Paper trade for testing only, not SEBI-registered investment advice. Options trading is high risk.</i>
