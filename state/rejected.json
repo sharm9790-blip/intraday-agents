@@ -3,11 +3,12 @@
  "symbols": {
   "FILATEX": "10:40 chase +7%, 121.8 rejected twice, volume fading, no catalyst; flips on 5-min close >122.0 on volume, T1>=125.5",
   "ITCHOTELS": "10:40 net R:R 0.85, volume collapsed, rejected at day high; flips on 5-min close >203.0 on volume, T1>=209",
-  "IDEAFORGE": "11:16 net R:R 1.26, +3% no catalyst, thin book; flips on 5-min close >818.0 on volume (vol_x>2), T1>=829",
-  "BDL": "11:16 net R:R 1.43, +3.7% chase, chain capping; flips on 5-min close >1124 on volume, SL 1112, T1>=1136",
+  "IDEAFORGE": "12:42 net R:R 0.77, 67% ask depth, thin; flips on 5-min close >836 on 2x volume, T1>=853",
+  "BDL": "12:42 net R:R 0.56, volume fading, 1140 CE ceiling; flips on 5-min close >1141 on volume",
   "CDSL": "11:42 net R:R 1.27, T1 = day high; flips on 5-min close >1512 on volume, SL 1498, T1>=1538",
   "ENRIN": "11:42 +6.9% chase, MACD negative, net 1.36; flips on hold of VWAP ~3300 then 5-min close >3356, SL 3335, T1>=3395",
   "SAILIFE": "11:42 net R:R 1.16, one-candle spike; flips on 5-min close >1856 with >=20k/candle, SL 1843, T1>=1885",
-  "TEGA": "11:42 net R:R <1, thin book; flips on 5-min close >1580 on volume surge"
+  "TEGA": "11:42 net R:R <1, thin book; flips on 5-min close >1580 on volume surge",
+  "LTTS": "12:42 chased +3.3%, trigger 4370.5 already hit, net R:R 0.7; flips on pullback hold 4360 or 5-min close >4390 on volume, SL 4346, T1>=4390"
  }
 }
