@@ -31,7 +31,7 @@
     "rules_v": "2026-11-16",
     "start": "13:03"
    },
-   "status": "waiting",
+   "status": "cancelled",
    "since": "13:03",
    "paper_booked": 0
   }
@@ -39,7 +39,8 @@
  "log": [
   "12:59 SYRMA 1570.20 VWAP \u20b91,566.08 status waiting",
   "13:38 SYRMA 1570.50 VWAP \u20b91,566.16 status waiting",
-  "13:42 SYRMA 1567.80 VWAP \u20b91,566.25 status waiting"
+  "13:42 SYRMA 1567.80 VWAP \u20b91,566.25 status waiting",
+  "14:34 SYRMA 1567.90 VWAP \u20b91,566.46 status cancelled"
  ],
  "health": {
   "pinger": true,
@@ -48,9 +49,10 @@
   "gap_10:39": true,
   "gap_11:17": true,
   "gap_11:41": true,
-  "gap_12:59": true
+  "gap_12:59": true,
+  "gap_13:42": true
  },
- "last_run": "13:42",
+ "last_run": "14:34",
  "taken": [],
  "trades": 0,
  "day_trades": 0,
@@ -83,7 +85,7 @@
  "pre_done": {},
  "scan_slot": "13:30",
  "last_fire": "13:30",
- "fired_at": "13:38",
+ "fired_at": null,
  "verdicts": 6,
  "plans": [
   {
