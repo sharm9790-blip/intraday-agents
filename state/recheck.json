@@ -1,19 +1,4 @@
 {
  "date": "2026-12-01",
- "symbols": {
-  "PIIND": {
-   "at": "10:35",
-   "rejected_at": "10:35",
-   "level": 1664.0,
-   "kind": "flip level",
-   "close": 1678.1
-  },
-  "SWIGGY": {
-   "at": "10:45",
-   "rejected_at": "10:35",
-   "level": 189.0,
-   "kind": "flip level",
-   "close": 189.49
-  }
- }
+ "symbols": {}
 }
