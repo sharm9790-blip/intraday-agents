@@ -1,15 +1,15 @@
 🧪 <b>PAPER</b> · Nifty options
-⚪ <b>NO TRADE — 12:32 IST</b>
+⚪ <b>NO TRADE — 13:33 IST</b>
 
-📈 Nifty 25,969 (−0.70%) · VIX ~16
-🧱 Calls 26,000 · Puts 25,900
-PCR 0.88 · Max pain ~25,975
+📈 Nifty 25,925 (−0.86%) · VIX ~16
+🧱 Calls 26,000 · Puts 25,800
+PCR 0.74 · Max pain ~25,925
 
 <b>Why not</b>
 • Expiry day: rule blocks it
-• Back inside range, pinned
-• Stop −51%, net R:R 0.9
-💡 Decay ~₹17/hr: buyers lose
+• Pinned in 25,878–25,929 box
+• Writing both sides at 25,900
+💡 Stop too wide, R:R ~1:1
 
 🔎 Next check: 02 Dec 09:45 IST
 (08 Dec weekly; RBI this week)
