@@ -1,16 +1,16 @@
 🧪 <b>PAPER</b> · Nifty options
-⚪ <b>NO TRADE — 09:33 IST</b>
+⚪ <b>NO TRADE — 10:33 IST</b>
 
-📈 Nifty 26,033 (−0.45%) · VIX 16.2
-🧱 Calls 26,100/26,200 · Puts 26,000
-PCR 1.11 · Expiry today (01 Dec)
+📈 Nifty 25,922 (−0.87%) · VIX 16.2
+🧱 Calls 25,950/26,000 · Puts 25,900/25,800
+PCR 0.80 · Expiry today (01 Dec)
 
 <b>Why not</b>
 • Expiry day: rule + code block
-• No 5-min close above 26,077
-• Call walls at 26,100 and 26,200
-💡 Expiry decay ~₹13/hr vs buyers
+• Breakdown not holding
+• R:R ~0.9 under 1.5 minimum
+💡 Bias down, but pinning at 25,900
 
-🔎 Next check: 02 Dec 09:45 IST
+🔎 Next check: 11:30 IST
 (08 Dec weekly; RBI this week)
 <i>Paper trade only, not advice.</i>
