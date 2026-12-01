@@ -1,6 +1,29 @@
 {
- "date": "2026-11-27",
- "open": [],
+ "date": "2026-12-01",
+ "open": [
+  {
+   "symbol": "TIINDIA",
+   "yahoo": "TIINDIA.NS",
+   "price": 2276.5,
+   "sl": 2312.76,
+   "t1": 2222.11,
+   "t2": 2185.85,
+   "qty": 27,
+   "sector": "Automobile and Auto Components",
+   "at": "11:33"
+  },
+  {
+   "symbol": "RADICO",
+   "yahoo": "RADICO.NS",
+   "price": 4588.5,
+   "sl": 4621.16,
+   "t1": 4539.51,
+   "t2": 4506.85,
+   "qty": 21,
+   "sector": "Fast Moving Consumer Goods",
+   "at": "11:33"
+  }
+ ],
  "days": {
   "2026-11-16": [
    {
