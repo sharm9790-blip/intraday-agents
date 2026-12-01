@@ -1,4 +1,12 @@
 {
  "date": "2026-12-01",
- "symbols": {}
+ "symbols": {
+  "ESCORTS": {
+   "at": "11:40",
+   "rejected_at": "10:35",
+   "level": 2693.0,
+   "kind": "flip level",
+   "close": 2704.9
+  }
+ }
 }
