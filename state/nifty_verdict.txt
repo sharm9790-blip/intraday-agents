@@ -1,16 +1,14 @@
-🧪 <b>PAPER</b> · Nifty options
-⚪ <b>NO TRADE — 13:33 IST</b>
+🧪 <b>PAPER</b> · Nifty day report
 
-📈 Nifty 25,925 (−0.86%) · VIX ~16
-🧱 Calls 26,000 · Puts 25,800
-PCR 0.74 · Max pain ~25,925
+<b>Today</b>
+No paper trades (no GO today)
+Expiry day: rule blocked trades
 
-<b>Why not</b>
-• Expiry day: rule blocks it
-• Pinned in 25,878–25,929 box
-• Writing both sides at 25,900
-💡 Stop too wide, R:R ~1:1
+<b>Last 20 days</b> (after costs)
+Trades 0 · Win rate –
+Net ₹0 · Profit factor –
+Not filled: 0
 
+💡 No trades yet: nothing to judge
 🔎 Next check: 02 Dec 09:45 IST
-(08 Dec weekly; RBI this week)
 <i>Paper trade only, not advice.</i>
