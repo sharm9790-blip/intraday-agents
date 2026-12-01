@@ -1,32 +1,10 @@
 {
  "date": "2026-12-01",
- "verdict_id": "2026-12-01_1242",
+ "verdict_id": "2026-12-01_1347",
  "go_count": 1,
  "connectors": {
   "indmoney": true,
   "investsights": true
  },
- "plan": {
-  "symbol": "JSWENERGY",
-  "yahoo": "JSWENERGY.NS",
-  "name": "JSW Energy",
-  "side": "long",
-  "entry_type": "dip",
-  "confidence": 5,
-  "zone_low": 493.6,
-  "zone_high": 494.3,
-  "entry": 494.0,
-  "max_entry": 494.4,
-  "trigger_close_above": 493.6,
-  "sl": 491.7,
-  "t1": 499.5,
-  "t2": 505.0,
-  "qty": 202,
-  "atr5": 1.02,
-  "deadline": "13:45",
-  "cancel_if_high_reaches": 499.6,
-  "cancel_if_close_below": 492.5,
-  "exit_if_close_below_after_entry": 492.8,
-  "time_stop": "15:00"
- }
+ "plan": null
 }

@@ -1,46 +1,22 @@
-🟢 <b>GO — JSWENERGY</b>
-🕐 12:42 IST  ·  Confidence 5/10
+🔴 <b>NO TRADE</b>
+🕐 13:47 IST · choppy day
 
-📥 Buy  <b>₹494</b>  (max ₹494.4)
-⏳ <b>Wait for dip</b> (VWAP retest)
-🛑 Stop loss  <b>₹491.7</b>
-🎯 Target 1  <b>₹499.5</b>  (sell half)
-🎯 Target 2  <b>₹505</b>
-📦 Qty  <b>202</b> shares
+<b>Checked</b>
+<pre>Stock       Why not
+JSWENERGY   +4% chase, cap 500
+FRACTAL     R:R 1.0, thin vol
+TVSSCS      net R:R 1.36
+ESCORTS     chase, ask-heavy
+TMPV        results 2 Dec</pre>
 
-📝 <b>Draft order</b> (you place it)
-⏳ <b>Don't place the buy yet</b>
-Wait for 🔔 BUY TRIGGER (green
-5-min close above 493.6)
-Then: Qty <code>202</code> · Limit <code>494.4</code>
-SL-M trigger  <code>491.7</code>
-Sell half  <code>101</code> @ <code>499.5</code>
-📲 INDmoney: search <code>JSWENERGY</code>
+<b>Flip only if</b>
+• JSWENERGY green 5-min close
+  ≥ ₹494.9 after VWAP hold
+• FRACTAL close &gt; ₹830.5, 2× vol
 
-<b>✅ Buy only if</b>
-• Dips to ₹493.6–494.3
-• Green 5-min close, low ≥ 493.3
+Nifty -0.23%, 33% above VWAP.
+No fresh entries after 14:30.
 
-<b>❌ Cancel if</b>
-• Not triggered by 13:45
-• Hits ₹499.6 before the dip
-• 5-min close below ₹492.5
+💡 Weak breadth, capped stocks: sitting out is the trade.
 
-<b>💰 Risk vs reward</b>
-Max loss ≈ ₹545
-Reward 1.9× the risk (net)
-Exit all by 15:00
-
-<b>Why this stock</b>
-• +3.7%, bounced off VWAP
-• Volume building, power strong
-• Call wall ₹500 caps T2
-
-<b>Skipped</b>
-• TMPV — net R:R 1.1
-• HAL — dip zone missed
-• ESCORTS — +6% chase
-• AVANTIFEED — R:R 0.87
-
-📡 Watcher checks every 5 min
 <i>Educational analysis from market data, not SEBI-registered investment advice. Intraday trading is high risk; you place and manage any order yourself.</i>

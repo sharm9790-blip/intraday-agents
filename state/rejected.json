@@ -8,6 +8,9 @@
   "WOCKPHARMA": "11:38 double top 2465, vol dry, ask-heavy; flips on 5-min close >2465 on >=2x volume",
   "TMPV": "12:42 net R:R 1.1, ask 61%, vol fading, TMCV results 2 Dec; flips on pullback hold 271.1-271.5 green close, net R:R>=1.5 to 274.5",
   "HAL": "12:42 at 52w high, dip zone missed, net R:R 1.25, ask 68%; flips on pullback 5385-5395 hold or 5-min close >5430 on 2x volume",
-  "AVANTIFEED": "12:42 net R:R 0.87, thin volume; flips on 5-min close >718.7 on >=2x volume"
+  "AVANTIFEED": "12:42 net R:R 0.87, thin volume; flips on 5-min close >718.7 on >=2x volume",
+  "JSWENERGY": "13:47 +4% chase, call wall 500, net R:R<1.5, weak breadth; flips on green 5-min close >=494.9 after VWAP 493.85 hold (net R:R>=1.5) before 14:20",
+  "FRACTAL": "13:47 R:R 1.0, thin vol 1.4x, non-F&O; flips on 5-min close >830.5 on >=2x volume",
+  "TVSSCS": "13:47 net R:R 1.36, T1 at day high, thin turnover, auditor change; flips on close >129.74 on >=2x volume"
  }
 }
