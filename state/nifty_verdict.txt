@@ -2,7 +2,8 @@
 ⚪ <b>NO TRADE — 10:33 IST</b>
 
 📈 Nifty 25,922 (−0.87%) · VIX 16.2
-🧱 Calls 25,950/26,000 · Puts 25,900/25,800
+🧱 Calls 25,950/26,000
+🛡 Puts 25,900/25,800
 PCR 0.80 · Expiry today (01 Dec)
 
 <b>Why not</b>
