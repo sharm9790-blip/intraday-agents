@@ -1,40 +1,6 @@
 {
  "date": "2026-12-01",
- "open": [
-  {
-   "symbol": "TIINDIA",
-   "yahoo": "TIINDIA.NS",
-   "price": 2276.5,
-   "sl": 2312.76,
-   "t1": 2222.11,
-   "t2": 2185.85,
-   "qty": 27,
-   "sector": "Automobile and Auto Components",
-   "at": "11:33"
-  },
-  {
-   "symbol": "RADICO",
-   "yahoo": "RADICO.NS",
-   "price": 4588.5,
-   "sl": 4621.16,
-   "t1": 4539.51,
-   "t2": 4506.85,
-   "qty": 21,
-   "sector": "Fast Moving Consumer Goods",
-   "at": "11:33"
-  },
-  {
-   "symbol": "ALKEM",
-   "yahoo": "ALKEM.NS",
-   "price": 5177.5,
-   "sl": 5230.08,
-   "t1": 5098.63,
-   "t2": 5046.05,
-   "qty": 19,
-   "sector": "Healthcare",
-   "at": "13:34"
-  }
- ],
+ "open": [],
  "days": {
   "2026-11-16": [
    {
@@ -408,6 +374,59 @@
     "steps": [
      "11:40 sold short 407.40",
      "12:45 SL"
+    ]
+   }
+  ],
+  "2026-12-01": [
+   {
+    "symbol": "TIINDIA",
+    "yahoo": "TIINDIA.NS",
+    "price": 2276.5,
+    "sl": 2312.76,
+    "t1": 2222.11,
+    "t2": 2185.85,
+    "qty": 27,
+    "sector": "Automobile and Auto Components",
+    "at": "11:33",
+    "entry": 2279.4,
+    "pnl": -568,
+    "steps": [
+     "11:40 sold short 2279.40",
+     "15:00 time stop 2297.70"
+    ]
+   },
+   {
+    "symbol": "RADICO",
+    "yahoo": "RADICO.NS",
+    "price": 4588.5,
+    "sl": 4621.16,
+    "t1": 4539.51,
+    "t2": 4506.85,
+    "qty": 21,
+    "sector": "Fast Moving Consumer Goods",
+    "at": "11:33",
+    "entry": 4588.1,
+    "pnl": -27,
+    "steps": [
+     "11:40 sold short 4588.10",
+     "15:00 time stop 4583.90"
+    ]
+   },
+   {
+    "symbol": "ALKEM",
+    "yahoo": "ALKEM.NS",
+    "price": 5177.5,
+    "sl": 5230.08,
+    "t1": 5098.63,
+    "t2": 5046.05,
+    "qty": 19,
+    "sector": "Healthcare",
+    "at": "13:34",
+    "entry": 5180.0,
+    "pnl": -213,
+    "steps": [
+     "13:40 sold short 5180.00",
+     "15:00 time stop 5185.00"
     ]
    }
   ]
