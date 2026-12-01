@@ -1,4 +1,19 @@
 {
  "date": "2026-12-01",
- "symbols": {}
+ "symbols": {
+  "ESCORTS": {
+   "at": "12:45",
+   "rejected_at": "12:42",
+   "level": 2.0,
+   "kind": "flip level",
+   "close": 2756.1
+  },
+  "TMPV": {
+   "at": "12:45",
+   "rejected_at": "12:42",
+   "level": 1.5,
+   "kind": "flip level",
+   "close": 271.6
+  }
+ }
 }

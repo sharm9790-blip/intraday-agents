@@ -22,6 +22,17 @@
    "qty": 21,
    "sector": "Fast Moving Consumer Goods",
    "at": "11:33"
+  },
+  {
+   "symbol": "ALKEM",
+   "yahoo": "ALKEM.NS",
+   "price": 5177.5,
+   "sl": 5230.08,
+   "t1": 5098.63,
+   "t2": 5046.05,
+   "qty": 19,
+   "sector": "Healthcare",
+   "at": "13:34"
   }
  ],
  "days": {
