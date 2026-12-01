@@ -1,19 +1,18 @@
-🔴 <b>NO TRADE — 13:43 IST</b>
-Nifty +1.3% · trend day
-SYRMA plan still live
+⚪ <b>NO TRADE — 10:35 IST</b>
+Nifty -0.14% · choppy
+Only 37% of stocks above VWAP
 
 <pre>Stock    Why not
-TIMEX    thin spike, R:R 1.0
-VIYASH   +3.3% chase, fading
-FORCEMOT +7% chase, R:R 1.2
-LTTS     breakout failed</pre>
+ESCORTS  dip missed, vol fading
+PIIND    R:R 1.33, 1700 call wall
+SWIGGY   +4.7% chase, R:R 1.36</pre>
 
 <b>Flips on</b>
-• TIMEX close above ₹766.9
-• VIYASH dip to ₹232 then ₹235.9
-• FORCEMOT hold ₹21,500
+• ESCORTS close above ₹2693
+  on volume, or VWAP hold ₹2642
+• PIIND close above ₹1664
+• SWIGGY hold VWAP ₹184.1
 
-💡 Rally is narrow and late. Wait for clean dips.
+💡 Spikes without pullbacks. Wait for clean dips.
 
-📡 Watcher checks every 5 min
 <i>Educational analysis from market data, not SEBI-registered investment advice. Intraday trading is high risk; you place and manage any order yourself.</i>
