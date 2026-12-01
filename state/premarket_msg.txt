@@ -1,11 +1,22 @@
-<b>🌅 Premarket 30 Nov</b>
+🌅 <b>PREMARKET WATCHLIST · 09:05</b>
 
-Cues: US up (S&amp;P +1.6%, Nasdaq +2.3%), Asia green, Brent -4.3%.
-Nifty closed -1.07% at 25607.
+🌍 US up (Nasdaq +1.4%) · Kospi +3%
+Nifty +2.1% yesterday at day high:
+gap-up-and-fade risk.
+📅 RBI is 4 Dec. Current a/c 12:00.
 
-⚠️ No watchlist today: the daily-candle data was stale, so no stock was verified.
+<b>Watchlist</b> (₹; buy only above)
+<pre>Stock      Above   SL    T1  Qty
+SUNPHARMA   1972 1948  2020   35
+BHARTIARTL  2174 2140  2240   26
+KOTAKBANK  522.0  516 538.0  143</pre>
+<b>Why</b>
+• SUNPHARMA — 52wk-high breakout, 2.6× vol
+• BHARTIARTL — above 20d high, 1.8× vol
+• KOTAKBANK — only bank, needs 1.5× vol
 
-Event: GDP 10:30.
-Intraday scan runs from 09:40.
+Dropped: HAL, ICICIBANK, SBIN (stretched).
+Final list follows ~09:12.
 
+⏳ <b>Don't buy before 09:20.</b>
 <i>Educational analysis from market data, not SEBI-registered investment advice. Intraday trading is high risk; you place and manage any order yourself.</i>
