@@ -1,15 +1,16 @@
-🧪 <b>PAPER</b> · Nifty premarket
-🌍 GIFT Nifty: positive start (news) · Yday +2.1% · VIX 16.5 (27 Nov, stale)
-📅 Expiry day (1 Dec weekly): NO paper trade today
-📅 Event: India current account 12:00 · RBI policy nearing (hike talk)
+🧪 <b>PAPER</b> · Nifty options
+⚪ <b>NO TRADE — 09:33 IST</b>
 
-<pre>Level        Nifty
-Call wall    26,500
-Yday high    26,150
-Yday close   26,150
-Max pain     25,950
-Yday low     25,730
-Put floor    25,800</pre>
-💡 Bias: up after close at day high, but expiry pin to 26,000–25,950 likely; 26,000 CE OI 11.5M (short covering), PCR 1.25
+📈 Nifty 26,033 (−0.45%) · VIX 16.2
+🧱 Calls 26,100/26,200 · Puts 26,000
+PCR 1.11 · Expiry today (01 Dec)
 
-<i>Paper trade for testing only, not SEBI-registered investment advice. Options trading is high risk.</i>
+<b>Why not</b>
+• Expiry day: rule + code block
+• No 5-min close above 26,077
+• Call walls at 26,100 and 26,200
+💡 Expiry decay ~₹13/hr vs buyers
+
+🔎 Next check: 02 Dec 09:45 IST
+(08 Dec weekly; RBI this week)
+<i>Paper trade only, not advice.</i>
