@@ -1,8 +1,10 @@
 {
  "date": "2026-12-01",
  "symbols": {
-  "PIIND": "10:35 net R:R 1.33, supply 1661-1664 + 1700 call wall; flips on 5-min close >1664 on >=40k volume, T1>=1690",
-  "SWIGGY": "10:35 +4.7% chase, RSI 75, net R:R 1.36, T1 = rejected day high; flips on hold of VWAP 184.1 then bounce, T1>=189",
-  "ESCORTS": "10:35 dip never came, volume dying, net R:R <1 at market; flips on 5-min close >2693 on >=15k volume (T1>=2755) or VWAP pullback 2642-2648 hold"
+  "PIIND": "11:38 retest failed, ask 79%, R:R 0.3; flips on 5-min close >1676 on >=30k volume, T1>=1700",
+  "SWIGGY": "11:38 +6.8% near circuit chase; flips on VWAP pullback hold and bounce",
+  "ESCORTS": "10:35 dip never came, volume dying, net R:R <1 at market; flips on 5-min close >2693 on >=15k volume (T1>=2755) or VWAP pullback 2642-2648 hold",
+  "BLSPOLY": "11:38 weak mode, breakout fading, net R:R 0.97 now; flips on 5-min close >276 on >=100k volume (T1>=282) or mode leaves weak then dip 272-272.8",
+  "WOCKPHARMA": "11:38 double top 2465, vol dry, ask-heavy; flips on 5-min close >2465 on >=2x volume"
  }
 }

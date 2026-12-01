@@ -1,18 +1,20 @@
-⚪ <b>NO TRADE — 10:35 IST</b>
-Nifty -0.14% · choppy
-Only 37% of stocks above VWAP
+⚪ <b>NO TRADE — 11:38 IST</b>
+Nifty -0.38% · weak
+Only 29% of stocks above VWAP
 
-<pre>Stock    Why not
-ESCORTS  dip missed, vol fading
-PIIND    R:R 1.33, 1700 call wall
-SWIGGY   +4.7% chase, R:R 1.36</pre>
+<pre>Stock       Why not
+BLSPOLY     fading, R:R 0.97
+WOCKPHARMA  double top, dry vol
+PIIND       retest failed
+SWIGGY      +6.8% chase</pre>
 
 <b>Flips on</b>
-• ESCORTS close above ₹2693
-  on volume, or VWAP hold ₹2642
-• PIIND close above ₹1664
-• SWIGGY hold VWAP ₹184.1
+• BLSPOLY close above ₹276
+  on 100k+ volume
+• WOCKPHARMA close above ₹2465
+  on 2x volume
+• PIIND close above ₹1676
 
-💡 Spikes without pullbacks. Wait for clean dips.
+💡 Weak tape, thin volume. 12:00 data risk. Sit out.
 
 <i>Educational analysis from market data, not SEBI-registered investment advice. Intraday trading is high risk; you place and manage any order yourself.</i>
