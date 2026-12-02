@@ -3,7 +3,7 @@
  "sent": [
   "12:20"
  ],
- "settled": false,
+ "settled": true,
  "ratio": 1.0,
  "src": "fut",
  "days": {
@@ -65,6 +65,26 @@
     ],
     "closed": true,
     "risk_pts": 66
+   }
+  ],
+  "2026-12-02": [
+   {
+    "at": "12:20",
+    "side": -1,
+    "pct": -1.49,
+    "vol_x": 1.55,
+    "entry": 25675.9,
+    "sl": 25763.769,
+    "t1": 25544.097,
+    "t2": 25412.294,
+    "risk": 87.869,
+    "risk_pct": 0.342,
+    "r": -1.12,
+    "steps": [
+     "12:45 SL"
+    ],
+    "closed": true,
+    "risk_pts": 88
    }
   ]
  }

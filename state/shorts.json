@@ -1,40 +1,6 @@
 {
  "date": "2026-12-02",
- "open": [
-  {
-   "symbol": "TCS",
-   "yahoo": "TCS.NS",
-   "price": 2540.5,
-   "sl": 2558.8,
-   "t1": 2513.05,
-   "t2": 2494.75,
-   "qty": 39,
-   "sector": "Information Technology",
-   "at": "10:30"
-  },
-  {
-   "symbol": "BPCL",
-   "yahoo": "BPCL.NS",
-   "price": 293.85,
-   "sl": 295.73,
-   "t1": 291.03,
-   "t2": 289.15,
-   "qty": 340,
-   "sector": "Oil Gas & Consumable Fuels",
-   "at": "10:30"
-  },
-  {
-   "symbol": "HINDPETRO",
-   "yahoo": "HINDPETRO.NS",
-   "price": 373.1,
-   "sl": 374.59,
-   "t1": 370.87,
-   "t2": 369.38,
-   "qty": 268,
-   "sector": "Oil Gas & Consumable Fuels",
-   "at": "11:37"
-  }
- ],
+ "open": [],
  "days": {
   "2026-11-16": [
    {
@@ -461,6 +427,62 @@
     "steps": [
      "13:40 sold short 5180.00",
      "15:00 time stop 5185.00"
+    ]
+   }
+  ],
+  "2026-12-02": [
+   {
+    "symbol": "TCS",
+    "yahoo": "TCS.NS",
+    "price": 2540.5,
+    "sl": 2558.8,
+    "t1": 2513.05,
+    "t2": 2494.75,
+    "qty": 39,
+    "sector": "Information Technology",
+    "at": "10:30",
+    "entry": 2529.0,
+    "pnl": 185,
+    "steps": [
+     "10:35 sold short 2529.00",
+     "11:55 T1",
+     "13:45 back at cost"
+    ]
+   },
+   {
+    "symbol": "BPCL",
+    "yahoo": "BPCL.NS",
+    "price": 293.85,
+    "sl": 295.73,
+    "t1": 291.03,
+    "t2": 289.15,
+    "qty": 340,
+    "sector": "Oil Gas & Consumable Fuels",
+    "at": "10:30",
+    "entry": 293.95,
+    "pnl": 1031,
+    "steps": [
+     "10:35 sold short 293.95",
+     "13:30 T1",
+     "15:00 time stop 290.10"
+    ]
+   },
+   {
+    "symbol": "HINDPETRO",
+    "yahoo": "HINDPETRO.NS",
+    "price": 373.1,
+    "sl": 374.59,
+    "t1": 370.87,
+    "t2": 369.38,
+    "qty": 268,
+    "sector": "Oil Gas & Consumable Fuels",
+    "at": "11:37",
+    "entry": 373.1,
+    "pnl": 594,
+    "steps": [
+     "11:45 sold short 373.10",
+     "13:55 T1",
+     "15:00 time stop 370.00"
     ]
    }
   ]
