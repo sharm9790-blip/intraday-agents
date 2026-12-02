@@ -1,26 +1,12 @@
 {
  "date": "2026-12-02",
  "symbols": {
-  "TECHNOCRAF": {
-   "at": "12:15",
-   "rejected_at": "10:38",
-   "level": 552.15,
-   "kind": "day high",
-   "close": 554.0
-  },
   "HEGAM": {
    "at": "11:45",
    "rejected_at": "10:38",
    "level": 342.7,
    "kind": "flip level",
    "close": 352.65
-  },
-  "IPCALAB": {
-   "at": "12:10",
-   "rejected_at": "11:45",
-   "level": 1805.0,
-   "kind": "flip level",
-   "close": 1810.3
   }
  }
 }
