@@ -14,6 +14,12 @@
   "HONASA": "12:40 +3.1% dead range 535-539.5, vol fading; flips on 5-min close >543.5 on candle vol >60k, T1>=552",
   "APLAPOLLO": "12:40 Tata Steel deal event risk, net R:R <1.5, RSI 76; flips on 5-min close >1676 on 2x vol",
   "GRAPHITE": "12:40 vol 1.8x <2x, breakout R:R <1, thin turnover; flips on 5-min close >834 on >=2x volume",
-  "MOBIKWIK": "12:40 R:R <1; flips on 5-min close >218.8 on >=2x volume"
+  "MOBIKWIK": "12:40 R:R <1; flips on 5-min close >218.8 on >=2x volume",
+  "MANIPALHOS": "13:18 net R:R 0.85; flips on 5-min close >709 on volume with T1>=716",
+  "INDGN": "13:18 net R:R 1.1, at 52w high; flips on 5-min close >679 on >=1.5x volume with T1>=686",
+  "ASHOKLEY": "13:18 RSI 80, net R:R 0.9; flips on VWAP 150.5 hold with RSI<70",
+  "UNIMECH": "13:18 +4% chase, R:R 0.6; flips on VWAP 1890 hold then bounce",
+  "NEOGEN": "13:18 illiquid, at 52w high, R:R<1",
+  "APLLTD": "13:18 dead range 1038-1047, R:R~1; flips on 5-min close >1058 on volume"
  }
 }

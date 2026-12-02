@@ -1,10 +1,32 @@
 {
  "date": "2026-12-02",
- "verdict_id": "2026-12-02_1240",
- "go_count": 0,
+ "verdict_id": "2026-12-02_1318",
+ "go_count": 1,
  "connectors": {
   "indmoney": true,
   "investsights": true
  },
- "plan": null
+ "plan": {
+  "symbol": "APARINDS",
+  "yahoo": "APARINDS.NS",
+  "name": "Apar Industries",
+  "side": "long",
+  "zone_low": 15050.0,
+  "zone_high": 15070.0,
+  "entry": 15055.0,
+  "max_entry": 15070.0,
+  "trigger_close_above": 15050.0,
+  "sl": 14940.0,
+  "t1": 15300.0,
+  "t2": 15480.0,
+  "qty": 6,
+  "atr5": 74.0,
+  "deadline": "14:00",
+  "cancel_if_high_reaches": 15300.0,
+  "cancel_if_close_below": 14940.0,
+  "exit_if_close_below_after_entry": 14945.0,
+  "time_stop": "15:00",
+  "entry_type": "now",
+  "confidence": 6
+ }
 }

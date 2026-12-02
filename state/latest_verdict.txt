@@ -1,25 +1,49 @@
-🔴 <b>NO TRADE</b>
-🕐 12:40 IST · weak day
+🟢 <b>GO — APARINDS</b>
+🕐 13:18 IST  ·  Confidence 6/10
 
-<b>Checked</b>
-<pre>Stock       Why not
-HONASA      dead range, vol gone
-IPCALAB     +4.4% chase, dbl top
-APLAPOLLO   deal risk, R:R 1.4
-GRAPHITE    vol 1.8x, R:R &lt;1
-TECHNOCRAF  failed breakout</pre>
+📥 Buy  <b>₹15,055</b>  (max ₹15,070)
+⚡ <b>BUY NOW</b> only after a 5-min
+close above ₹15,050 (breakout)
+🛑 Stop loss  <b>₹14,940</b>
+🎯 Target 1  <b>₹15,300</b>  (sell half)
+🎯 Target 2  <b>₹15,480</b>
+📦 Qty  <b>6</b> shares
 
-<b>Flip only if</b>
-• HONASA close &gt; ₹543.5
-  on 60k+ candle vol
-• IPCALAB close &gt; ₹1,815
-  on 26k+ vol, T1 ≥ ₹1,850
-• GRAPHITE close &gt; ₹834, 2× vol
-• APLAPOLLO close &gt; ₹1,676
+⚡ <b>HIGH CONFIDENCE 6/10</b>
+📝 <b>Draft order</b> (you place it)
+⏳ <b>Don't buy at ₹14,960 now</b>
+Wait for 🔔 BUY TRIGGER (5-min
+close above 15,050)
+Then: Qty <code>6</code> · Limit <code>15070</code>
+SL-M trigger  <code>14940</code>
+Sell half  <code>3</code> @ <code>15300</code>
+📲 INDmoney: search <code>APARINDS</code>
 
-Nifty -1.2%, 21% above VWAP.
-No fresh entries after 14:30.
+<b>✅ Buy only if</b>
+• 5-min close above ₹15,050
+• Fill between ₹15,050–15,070
+• Stays above VWAP ₹14,917
 
-💡 Weak tape, no clean setup: sitting out is the trade.
+<b>❌ Cancel if</b>
+• Not filled by 14:00
+• Hits ₹15,300 before fill
+• 5-min close below ₹14,940
 
-Educational analysis from market data, not SEBI-registered investment advice. Intraday trading is high risk; you place and manage any order yourself.
+<b>💰 Risk vs reward</b>
+Max loss ≈ ₹766
+Reward 1.8× the risk (T1)
+
+<b>Why this stock</b>
+• +2.7% vs Nifty −1.0%
+• Volume 5.6× usual, above VWAP
+• News clean, results Feb 2027
+⚠️ ₹15,000 call wall, IV 50%
+
+<b>Skipped</b>
+• MANIPALHOS — R:R 0.9
+• INDGN — R:R 1.1
+• ASHOKLEY — RSI 80, R:R 0.9
+• HEGAM — +9.5% chase
+
+📡 Watcher checks every 5 min
+<i>Educational analysis from market data, not SEBI-registered investment advice. Intraday trading is high risk; you place and manage any order yourself.</i>
