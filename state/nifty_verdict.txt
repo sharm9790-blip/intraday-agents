@@ -1,25 +1,22 @@
-🧪 <b>PAPER</b> · Nifty premarket
-🌍 US up (QQQ +1.8%) · VIX 15.8
-⚠️ GIFT/Asia n/a: cues stale
-📅 Event: RBI policy Fri 04 Dec
-Today: mid/small results only
+🧪 <b>PAPER</b> · Nifty options
+⚪ <b>NO TRADE — 09:35 IST</b>
 
-<pre>Level        Nifty
-Call wall    26,000
-Yday high    26,077
-Max pain     26,000
-Yday close   25,893
-Yday low     25,864
-Put floor    25,500</pre>
-PCR 0.91 · Expiry 08 Dec
+📈 Nifty 25,672 (−0.9%) · VIX 15.8
+🧱 Calls 25,700 · Puts 25,500
+PCR 0.75 · Expiry 08 Dec
 
-<b>Watch after 09:30</b>
-• CE only above 26,000 + VWAP
-• PE only below 25,864 + VWAP
-• 25,864–26,000: no trade zone
+<b>Why not</b>
+• Gap-down, but 25,648 low held
+• 09:30 candle closed back 25,676
+• PE stop over VWAP &gt; ₹2,500 cap
+• Put OI 25,600–25,500 below:
+  realistic R:R ~1.0 (need 1.5)
+• RSI 21 + strong US: bounce risk
 
-💡 Bias: neutral, range likely
-Weak close yday vs strong US;
-Bull 4/10 up · Bear 4/10 down
+<b>Watch</b>
+• PE if 25,700 rejects (5m &lt; 25,690)
+• PE if 5m close ≤ 25,635
+• CE only above VWAP 25,715
 
+🔎 Next check: ~10:33 IST
 <i>Paper trade only, not advice.</i>
