@@ -1,6 +1,29 @@
 {
- "date": "2026-12-01",
- "open": [],
+ "date": "2026-12-02",
+ "open": [
+  {
+   "symbol": "TCS",
+   "yahoo": "TCS.NS",
+   "price": 2540.5,
+   "sl": 2558.8,
+   "t1": 2513.05,
+   "t2": 2494.75,
+   "qty": 39,
+   "sector": "Information Technology",
+   "at": "10:30"
+  },
+  {
+   "symbol": "BPCL",
+   "yahoo": "BPCL.NS",
+   "price": 293.85,
+   "sl": 295.73,
+   "t1": 291.03,
+   "t2": 289.15,
+   "qty": 340,
+   "sector": "Oil Gas & Consumable Fuels",
+   "at": "10:30"
+  }
+ ],
  "days": {
   "2026-11-16": [
    {
