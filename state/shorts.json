@@ -22,6 +22,17 @@
    "qty": 340,
    "sector": "Oil Gas & Consumable Fuels",
    "at": "10:30"
+  },
+  {
+   "symbol": "HINDPETRO",
+   "yahoo": "HINDPETRO.NS",
+   "price": 373.1,
+   "sl": 374.59,
+   "t1": 370.87,
+   "t2": 369.38,
+   "qty": 268,
+   "sector": "Oil Gas & Consumable Fuels",
+   "at": "11:37"
   }
  ],
  "days": {
