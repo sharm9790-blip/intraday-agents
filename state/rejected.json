@@ -5,11 +5,15 @@
   "MKJEWELS": "11:45 micro-cap bounce off 52w low, T1=day high; flips on 5-min close >161.9 on >=2x volume",
   "FRACTAL": "11:45 net R:R 0.8, IT weak, ask-heavy; flips on 5-min close >839.1 on >=3x volume",
   "SKYGOLD": "10:38 net R:R 0.96, +3.3%, Rs1800cr raise overhang; flips on 5-min close >972.5 on volume",
-  "TECHNOCRAF": "10:38 +6.4% chase, event spike; flips on VWAP pullback hold above 542 and bounce",
+  "TECHNOCRAF": "12:40 failed breakout +6.3% chase; flips on reclaim of 562.85 on volume",
   "STEAMHOUSE": "10:38 +6.2% chase, fading; flips on VWAP 179.7 hold then reclaim 183 on volume",
   "MTARTECH": "10:38 gave back from 7497, wide ATR; flips on close >7497 after VWAP 7228 hold",
   "HEGAM": "10:38 +2.9% chase, weak sector; flips on 5-min close >342.7 on >=1.5x volume",
-  "IPCALAB": "11:45 +3.6% chase, net R:R 1.17, weak day; flips on 5-min close >1805 on >=2x volume with T1>=1860",
-  "AEGISLOG": "11:45 +5.5% chase, dip banned weak day, ask-heavy; flips on 5-min close >1352 after VWAP 1344 hold, T1>=1370"
+  "IPCALAB": "12:40 +4.4% chase, double top 1814.7, thin vol; flips on 5-min close >1815 on candle vol >26k with T1>=1850",
+  "AEGISLOG": "11:45 +5.5% chase, dip banned weak day, ask-heavy; flips on 5-min close >1352 after VWAP 1344 hold, T1>=1370",
+  "HONASA": "12:40 +3.1% dead range 535-539.5, vol fading; flips on 5-min close >543.5 on candle vol >60k, T1>=552",
+  "APLAPOLLO": "12:40 Tata Steel deal event risk, net R:R <1.5, RSI 76; flips on 5-min close >1676 on 2x vol",
+  "GRAPHITE": "12:40 vol 1.8x <2x, breakout R:R <1, thin turnover; flips on 5-min close >834 on >=2x volume",
+  "MOBIKWIK": "12:40 R:R <1; flips on 5-min close >218.8 on >=2x volume"
  }
 }
