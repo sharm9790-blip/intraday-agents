@@ -1,24 +1,23 @@
 🔴 <b>NO TRADE</b>
-🕐 10:38 IST · weak day
+🕐 11:45 IST · weak day
 
 <b>Checked</b>
 <pre>Stock       Why not
-KRBL        net R:R 1.2, +3%
-MKJEWELS    net R:R 0.5
-FRACTAL     thin vol, IT weak
-SKYGOLD     R:R 0.96, raise
-TECHNOCRAF  +6% chase
-STEAMHOUSE  +6% chase</pre>
+IPCALAB     +3.6%, net R:R 1.2
+AEGISLOG    +5.5% chase, ask-heavy
+FRACTAL     R:R 0.8, IT weak
+MKJEWELS    micro-cap bounce</pre>
 
 <b>Flip only if</b>
-• KRBL 5-min close &gt; ₹426.8
-  on 1.5× volume
-• FRACTAL close &gt; ₹834, 1.5× vol
-• MKJEWELS close &gt; ₹156, 2× vol
+• IPCALAB close &gt; ₹1,805
+  on 2× vol, T1 ≥ ₹1,860
+• AEGISLOG close &gt; ₹1,352
+  after VWAP ₹1,344 holds
+• FRACTAL close &gt; ₹839, 3× vol
 
-Nifty -1.07%, 28% above VWAP.
+Nifty -1.08%, 24% above VWAP.
 No fresh entries after 14:30.
 
-💡 Weak breadth, no clean R:R: sitting out is the trade.
+💡 Weak tape, no news behind the movers: sitting out is the trade.
 
 Educational analysis from market data, not SEBI-registered investment advice. Intraday trading is high risk; you place and manage any order yourself.

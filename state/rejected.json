@@ -2,12 +2,14 @@
  "date": "2026-12-02",
  "symbols": {
   "KRBL": "10:38 net R:R ~1.2 to T1, dip banned on weak day, +3%; flips on 5-min close >426.8 on >=1.5x volume or VWAP 419.2 retest hold with R:R>=1.5",
-  "MKJEWELS": "10:38 net R:R 0.5 at LTP, daily downtrend, PDH 156 overhead; flips on 5-min close >156 on >=2x volume",
-  "FRACTAL": "10:38 thin vol, ask 62%, IT weak; flips on 5-min close >834 on >=1.5x volume",
+  "MKJEWELS": "11:45 micro-cap bounce off 52w low, T1=day high; flips on 5-min close >161.9 on >=2x volume",
+  "FRACTAL": "11:45 net R:R 0.8, IT weak, ask-heavy; flips on 5-min close >839.1 on >=3x volume",
   "SKYGOLD": "10:38 net R:R 0.96, +3.3%, Rs1800cr raise overhang; flips on 5-min close >972.5 on volume",
   "TECHNOCRAF": "10:38 +6.4% chase, event spike; flips on VWAP pullback hold above 542 and bounce",
   "STEAMHOUSE": "10:38 +6.2% chase, fading; flips on VWAP 179.7 hold then reclaim 183 on volume",
   "MTARTECH": "10:38 gave back from 7497, wide ATR; flips on close >7497 after VWAP 7228 hold",
-  "HEGAM": "10:38 +2.9% chase, weak sector; flips on 5-min close >342.7 on >=1.5x volume"
+  "HEGAM": "10:38 +2.9% chase, weak sector; flips on 5-min close >342.7 on >=1.5x volume",
+  "IPCALAB": "11:45 +3.6% chase, net R:R 1.17, weak day; flips on 5-min close >1805 on >=2x volume with T1>=1860",
+  "AEGISLOG": "11:45 +5.5% chase, dip banned weak day, ask-heavy; flips on 5-min close >1352 after VWAP 1344 hold, T1>=1370"
  }
 }
