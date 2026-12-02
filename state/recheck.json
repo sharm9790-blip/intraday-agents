@@ -1,19 +1,4 @@
 {
  "date": "2026-12-02",
- "symbols": {
-  "MKJEWELS": {
-   "at": "11:10",
-   "rejected_at": "10:38",
-   "level": 156.0,
-   "kind": "flip level",
-   "close": 158.27
-  },
-  "FRACTAL": {
-   "at": "10:45",
-   "rejected_at": "10:38",
-   "level": 834.0,
-   "kind": "flip level",
-   "close": 838.4
-  }
- }
+ "symbols": {}
 }
