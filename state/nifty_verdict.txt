@@ -1,22 +1,24 @@
 🧪 <b>PAPER</b> · Nifty options
-⚪ <b>NO TRADE — 09:35 IST</b>
+⚪ <b>NO TRADE — 10:38 IST</b>
 
-📈 Nifty 25,672 (−0.9%) · VIX 15.8
-🧱 Calls 25,700 · Puts 25,500
-PCR 0.75 · Expiry 08 Dec
+📈 Nifty 25,615 (−1.1%) · VIX 15.8
+🧱 Calls 25,700 · Puts 25,600
+PCR 0.67 · Expiry 08 Dec
 
 <b>Why not</b>
-• Gap-down, but 25,648 low held
-• 09:30 candle closed back 25,676
-• PE stop over VWAP &gt; ₹2,500 cap
-• Put OI 25,600–25,500 below:
-  realistic R:R ~1.0 (need 1.5)
-• RSI 21 + strong US: bounce risk
+• OR break at 09:50 already gone
+• Stalled 25,594–25,634 on support
+• RSI 24, momentum fading
+• T1 25,510 needs 105 pts
+  through 25,566 + 25,500 puts
+• Best PE R:R 1.2–1.48 (need 1.5)
 
 <b>Watch</b>
-• PE if 25,700 fails (5m &lt;25,690)
-• PE if 5m close ≤ 25,635
-• CE only above VWAP 25,715
+• PE: bounce 25,640–665, then
+  5m close &lt; 25,620
+• PE: 5m close &lt; 25,566
+• CE only 5m close &gt; VWAP 25,675
+• Band holds to 12:30 → stand down
 
-🔎 Next check: ~10:33 IST
+🔎 Next check: ~11:35 IST
 <i>Paper trade only, not advice.</i>
