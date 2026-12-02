@@ -14,7 +14,7 @@ PCR 0.75 · Expiry 08 Dec
 • RSI 21 + strong US: bounce risk
 
 <b>Watch</b>
-• PE if 25,700 rejects (5m &lt; 25,690)
+• PE if 25,700 fails (5m • PE if 25,700 rejects (5m &lt; 25,690)lt;25,690)
 • PE if 5m close ≤ 25,635
 • CE only above VWAP 25,715
 
