@@ -9,13 +9,14 @@
   "pinger": true,
   "gap_10:37": true,
   "gap_11:41": true,
-  "gap_12:40": true
+  "gap_12:40": true,
+  "gap_13:39": true
  },
- "last_run": "13:39",
+ "last_run": "15:13",
  "taken": [],
  "trades": 0,
  "day_trades": 0,
- "nifty_id": "2026-12-02_1334",
+ "nifty_id": "2026-12-02_1512_eod",
  "open_slots": [
   "09:35"
  ],
@@ -41,6 +42,7 @@
  "pre_done": {},
  "scan_slot": "13:30",
  "last_fire": "13:30",
- "fired_at": "13:35",
- "verdicts": 5
+ "fired_at": null,
+ "verdicts": 5,
+ "done_sent": true
 }
