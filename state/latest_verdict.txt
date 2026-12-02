@@ -1,49 +1,19 @@
-🟢 <b>GO — APARINDS</b>
-🕐 13:18 IST  ·  Confidence 6/10
+🔴 <b>NO TRADE</b>
+🕐 13:38 IST  ·  weak day
 
-📥 Buy  <b>₹15,055</b>  (max ₹15,070)
-⚡ <b>BUY NOW</b> only after a 5-min
-close above ₹15,050 (breakout)
-🛑 Stop loss  <b>₹14,940</b>
-🎯 Target 1  <b>₹15,300</b>  (sell half)
-🎯 Target 2  <b>₹15,480</b>
-📦 Qty  <b>6</b> shares
+Nifty -1.0%, only 34% of
+stocks above VWAP.
 
-⚡ <b>HIGH CONFIDENCE 6/10</b>
-📝 <b>Draft order</b> (you place it)
-⏳ <b>Don't buy at ₹14,960 now</b>
-Wait for 🔔 BUY TRIGGER (5-min
-close above 15,050)
-Then: Qty <code>6</code> · Limit <code>15070</code>
-SL-M trigger  <code>14940</code>
-Sell half  <code>3</code> @ <code>15300</code>
-📲 INDmoney: search <code>APARINDS</code>
+<b>Skipped</b> (₹ levels)
+<pre>Stock     Why        Flips&gt;
+APARINDS  chase,R:R  15300
+KIRLOSENG chase,R:R  1779
+KANOHAR   new list   1083
+MARINE    R:R 1.1    453.5
+ABB       RSI 80     7522</pre>
 
-<b>✅ Buy only if</b>
-• 5-min close above ₹15,050
-• Fill between ₹15,050–15,070
-• Stays above VWAP ₹14,917
+💡 All ran 3%+ already; no entry
+gives net R:R 1.5. Dips banned
+on weak days.
 
-<b>❌ Cancel if</b>
-• Not filled by 14:00
-• Hits ₹15,300 before fill
-• 5-min close below ₹14,940
-
-<b>💰 Risk vs reward</b>
-Max loss ≈ ₹766
-Reward 1.8× the risk (T1)
-
-<b>Why this stock</b>
-• +2.7% vs Nifty −1.0%
-• Volume 5.6× usual, above VWAP
-• News clean, results Feb 2027
-⚠️ ₹15,000 call wall, IV 50%
-
-<b>Skipped</b>
-• MANIPALHOS — R:R 0.9
-• INDGN — R:R 1.1
-• ASHOKLEY — RSI 80, R:R 0.9
-• HEGAM — +9.5% chase
-
-📡 Watcher checks every 5 min
 <i>Educational analysis from market data, not SEBI-registered investment advice. Intraday trading is high risk; you place and manage any order yourself.</i>

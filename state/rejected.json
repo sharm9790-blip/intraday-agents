@@ -20,6 +20,11 @@
   "ASHOKLEY": "13:18 RSI 80, net R:R 0.9; flips on VWAP 150.5 hold with RSI<70",
   "UNIMECH": "13:18 +4% chase, R:R 0.6; flips on VWAP 1890 hold then bounce",
   "NEOGEN": "13:18 illiquid, at 52w high, R:R<1",
-  "APLLTD": "13:18 dead range 1038-1047, R:R~1; flips on 5-min close >1058 on volume"
+  "APLLTD": "13:18 dead range 1038-1047, R:R~1; flips on 5-min close >1058 on volume",
+  "APARINDS": "13:38 +3.3% chase, net R:R<1.5, call wall capping; flips on 5-min close >15300 on >=1.5x volume",
+  "KIRLOSENG": "13:38 +3.9% chase at day high, R2 1779 overhead; flips on 5-min close >1779 on >=1.5x volume",
+  "KANOHAR": "13:38 +5.4% chase, new listing, net R:R<1.5; flips on 5-min close >1083 on >=2x volume",
+  "MARINE": "13:38 +5.9% chase, R:R ~1.1; flips on 5-min close >453.5 on >=2x volume",
+  "ABB": "13:38 RSI 80, 7500 call wall; flips on 5-min close >7522 on >=2x volume"
  }
 }
