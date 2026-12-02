@@ -1,25 +1,27 @@
 🧪 <b>PAPER</b> · Nifty options
-⚪ <b>NO TRADE — 11:36 IST</b>
+⚪ <b>NO TRADE — 12:36 IST</b>
 
-📈 Nifty 25,613 (−1.1%) · VIX 15.8
-🧱 Calls 25,700 · Puts 25,600
-PCR 0.65 · Expiry 08 Dec
+📈 Nifty 25,588 (−1.2%) · VIX 15.8
+🧱 Calls 25,700 · Puts 25,500
+PCR 0.64 · Expiry 08 Dec
 
 <b>Why not</b>
-• Chop 25,574–25,620 since 10:55
-• Volume dried up (4k vs 162k)
-• 25,600 OI building both sides
-• Put floor 25,500 before T1
-• Now: R:R 1.44 (need 1.5)
+• 12:00 break of 25,546 failed
+  (29k vol); low 25,537 held
+• Paper fill can't check vol
+  → 1 wick = trap entry
+• Put wall 25,500 (7.05M)
+  just below the trigger
+• R:R 1.54 at best, decaying
 
 <b>Watch</b>
-• PE: 5m close &lt; 25,546
+• PE: 5m close &lt; 25,500
   on ≥ 60k volume
-• PE: tag 25,640–665, then
-  5m close &lt; 25,630
+• PE: tag 25,630–665, then
+  5m close &lt; 25,610
 • CE only 5m close &gt; 25,675
-• Still 25,560–640 at 12:30
-  → stand down
+• Still 25,530–620 at 13:35
+  → stand down for the day
 
-🔎 Next check: ~12:35 IST
-<i>Paper trade only, not advice.</i>
+🔎 Next check: ~13:35 IST
+<i>Paper trade for testing only, not SEBI-registered investment advice. Options trading is high risk.</i>
