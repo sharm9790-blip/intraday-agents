@@ -1,22 +1,24 @@
 🔴 <b>NO TRADE</b>
-🕐 13:47 IST · choppy day
+🕐 10:38 IST · weak day
 
 <b>Checked</b>
 <pre>Stock       Why not
-JSWENERGY   +4% chase, cap 500
-FRACTAL     R:R 1.0, thin vol
-TVSSCS      net R:R 1.36
-ESCORTS     chase, ask-heavy
-TMPV        results 2 Dec</pre>
+KRBL        net R:R 1.2, +3%
+MKJEWELS    net R:R 0.5
+FRACTAL     thin vol, IT weak
+SKYGOLD     R:R 0.96, raise
+TECHNOCRAF  +6% chase
+STEAMHOUSE  +6% chase</pre>
 
 <b>Flip only if</b>
-• JSWENERGY green 5-min close
-  ≥ ₹494.9 after VWAP hold
-• FRACTAL close &gt; ₹830.5, 2× vol
+• KRBL 5-min close &gt; ₹426.8
+  on 1.5× volume
+• FRACTAL close &gt; ₹834, 1.5× vol
+• MKJEWELS close &gt; ₹156, 2× vol
 
-Nifty -0.23%, 33% above VWAP.
+Nifty -1.07%, 28% above VWAP.
 No fresh entries after 14:30.
 
-💡 Weak breadth, capped stocks: sitting out is the trade.
+💡 Weak breadth, no clean R:R: sitting out is the trade.
 
-<i>Educational analysis from market data, not SEBI-registered investment advice. Intraday trading is high risk; you place and manage any order yourself.</i>
+Educational analysis from market data, not SEBI-registered investment advice. Intraday trading is high risk; you place and manage any order yourself.
