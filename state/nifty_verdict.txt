@@ -1,24 +1,25 @@
 🧪 <b>PAPER</b> · Nifty options
-⚪ <b>NO TRADE — 10:38 IST</b>
+⚪ <b>NO TRADE — 11:36 IST</b>
 
-📈 Nifty 25,615 (−1.1%) · VIX 15.8
+📈 Nifty 25,613 (−1.1%) · VIX 15.8
 🧱 Calls 25,700 · Puts 25,600
-PCR 0.67 · Expiry 08 Dec
+PCR 0.65 · Expiry 08 Dec
 
 <b>Why not</b>
-• OR break at 09:50 already gone
-• Stalled 25,594–25,634 on support
-• RSI 24, momentum fading
-• T1 25,510 needs 105 pts
-  through 25,566 + 25,500 puts
-• Best PE R:R 1.2–1.48 (need 1.5)
+• Chop 25,574–25,620 since 10:55
+• Volume dried up (4k vs 162k)
+• 25,600 OI building both sides
+• Put floor 25,500 before T1
+• Now: R:R 1.44 (need 1.5)
 
 <b>Watch</b>
-• PE: bounce 25,640–665, then
-  5m close &lt; 25,620
-• PE: 5m close &lt; 25,566
-• CE only 5m close &gt; VWAP 25,675
-• Band holds to 12:30 → stand down
+• PE: 5m close &lt; 25,546
+  on ≥ 60k volume
+• PE: tag 25,640–665, then
+  5m close &lt; 25,630
+• CE only 5m close &gt; 25,675
+• Still 25,560–640 at 12:30
+  → stand down
 
-🔎 Next check: ~11:35 IST
+🔎 Next check: ~12:35 IST
 <i>Paper trade only, not advice.</i>
