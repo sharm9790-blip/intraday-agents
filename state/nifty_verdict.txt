@@ -1,26 +1,23 @@
-🧪 <b>PAPER</b> · Nifty premarket
-🌍 US flat · Nasdaq −0.6%
-GIFT: weak start (news)
-VIX 16.1 (+2.3%) · Exp 08 Dec
+🧪 <b>PAPER</b> · Nifty options
+⚪ <b>NO TRADE — 09:34 IST</b>
 
-📅 RBI MPC day 2 today
-📅 Policy Fri 04 Dec 10:00
-(25 bp hike expected)
+📈 Nifty 25,756 (+0.3%) · VIX 16.1
+🧱 Calls 25,800 · Puts 25,700
+PCR 0.75 · Max pain n/a
 
-<pre>Level        Nifty
-Call wall    26,000
-Call wall    25,700
-Yday high    25,814
-Yday close   25,670
-Yday low     25,537
-Put floor    25,500
-Put floor    25,300</pre>
-PCR 0.68 · Max pain 25,700
+<b>Why not</b>
+• Inside opening range
+  25,723–25,820, on VWAP
+• Call and put writing both rising
+• CE R:R to 25,900 only ~1.1
+• RBI policy tomorrow 10:00
+💡 Range day: buyers lose to decay
 
-💡 Bias: down / range
-CE only on 5-min close &gt; 25,700
-PE only on 5-min close &lt; 25,500
-Inside range: no trade (decay)
+<b>Flip to GO if</b>
+• CE: 5m close &gt; 25,820 with
+  25,800/850 calls covering
+• PE: 5m close &lt; 25,700 with
+  25,700 puts unwinding
 
-🔎 Next check: 09:30 IST
+🔎 Next check: 10:30 IST
 <i>Paper trade for testing only, not SEBI-registered investment advice. Options trading is high risk.</i>
