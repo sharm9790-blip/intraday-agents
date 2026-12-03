@@ -1,33 +1,4 @@
 {
  "date": "2026-12-03",
- "symbols": {
-  "INDGN": {
-   "at": "10:45",
-   "rejected_at": "10:45",
-   "level": 690.0,
-   "kind": "flip level",
-   "close": 692.8
-  },
-  "AARTIIND": {
-   "at": "13:10",
-   "rejected_at": "11:45",
-   "level": 460.0,
-   "kind": "flip level",
-   "close": 462.1
-  },
-  "MEDANTA": {
-   "at": "12:50",
-   "rejected_at": "12:39",
-   "level": 1495.0,
-   "kind": "flip level",
-   "close": 1498.2
-  },
-  "ASTERDM": {
-   "at": "12:50",
-   "rejected_at": "12:39",
-   "level": 760.0,
-   "kind": "flip level",
-   "close": 762.0
-  }
- }
+ "symbols": {}
 }
