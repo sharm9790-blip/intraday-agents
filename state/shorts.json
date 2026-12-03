@@ -1,6 +1,29 @@
 {
- "date": "2026-12-02",
- "open": [],
+ "date": "2026-12-03",
+ "open": [
+  {
+   "symbol": "CROMPTON",
+   "yahoo": "CROMPTON.NS",
+   "price": 199.28,
+   "sl": 202.75,
+   "t1": 194.07,
+   "t2": 190.61,
+   "qty": 288,
+   "sector": "Consumer Durables",
+   "at": "10:34"
+  },
+  {
+   "symbol": "MPHASIS",
+   "yahoo": "MPHASIS.NS",
+   "price": 2401.8,
+   "sl": 2433.84,
+   "t1": 2353.74,
+   "t2": 2321.7,
+   "qty": 31,
+   "sector": "Information Technology",
+   "at": "10:34"
+  }
+ ],
  "days": {
   "2026-11-16": [
    {
