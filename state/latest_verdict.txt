@@ -1,16 +1,18 @@
-🔴 <b>NO TRADE — 10:45 scan</b>
-🕐 10:45 IST
+⚪ <b>NO TRADE — 11:45 scan</b>
+🕐 11:45 IST
 
-<pre>Stock    Why not
-SANSERA  R:R 1.1, wick at 5130
-INDGN    R:R 1.1, parabolic</pre>
+<pre>Stock       Why not
+AARTIIND    dip barred, top 460
+DEEPAKNTR   fading vol, ask wall
+SHRINGARMS  triple top, R:R 1.4
+ICICIGI     RSI 79, PCR 0.53</pre>
 
 <b>Flips on</b>
-• SANSERA 5-min close &gt; ₹5130
-  on 1.5× volume
-• INDGN 5-min close &gt; ₹690
-  on 50k+ volume
+• AARTIIND 5-min close &gt; ₹460
+  on 1.5× vol, breadth 35%+
+• DEEPAKNTR 5-min close &gt; ₹1610
+  on fresh volume
 
-💡 Weak breadth (33% above VWAP), no dips today. Sit out.
+💡 Weak breadth (33% above VWAP), RBI tomorrow. Sit out.
 
 <i>Analysis only, not advice. You place orders yourself.</i>

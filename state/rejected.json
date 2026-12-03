@@ -2,6 +2,10 @@
  "date": "2026-12-03",
  "symbols": {
   "SANSERA": "10:45 breakout net R:R 1.11, rejection wick at 5130, dip banned on weak day; flips on 5-min close >5130 on >=1.5x volume, entry ~5135, SL 5110, T1 5200",
-  "INDGN": "10:45 net R:R 1.13, parabolic +66%, block-volume risk; flips on 5-min close >690 on >=50k volume, SL 685.5, T1>=701"
+  "INDGN": "10:45 net R:R 1.13, parabolic +66%, block-volume risk; flips on 5-min close >690 on >=50k volume, SL 685.5, T1>=701",
+  "AARTIIND": "11:45 weak-day rule bars dip (33% above VWAP); triple top 460; flips on 5-min close >460 on >=1.5x volume with breadth >=35%",
+  "DEEPAKNTR": "11:45 fading volume, ask wall 1600, MACD neg; flips on 5-min close >1610 on fresh volume",
+  "SHRINGARMS": "11:45 triple top 278, distribution, net R:R 1.4; flips on 5-min close >278 on >=2x volume",
+  "ICICIGI": "11:45 RSI 79, unexplained spike, PCR 0.53; flips on 5-min close >1729 on volume"
  }
 }
