@@ -1,40 +1,6 @@
 {
  "date": "2026-12-03",
- "open": [
-  {
-   "symbol": "CROMPTON",
-   "yahoo": "CROMPTON.NS",
-   "price": 199.28,
-   "sl": 202.75,
-   "t1": 194.07,
-   "t2": 190.61,
-   "qty": 288,
-   "sector": "Consumer Durables",
-   "at": "10:34"
-  },
-  {
-   "symbol": "MPHASIS",
-   "yahoo": "MPHASIS.NS",
-   "price": 2401.8,
-   "sl": 2433.84,
-   "t1": 2353.74,
-   "t2": 2321.7,
-   "qty": 31,
-   "sector": "Information Technology",
-   "at": "10:34"
-  },
-  {
-   "symbol": "INDUSINDBK",
-   "yahoo": "INDUSINDBK.NS",
-   "price": 922.3,
-   "sl": 928.21,
-   "t1": 913.43,
-   "t2": 907.52,
-   "qty": 108,
-   "sector": "Financial Services",
-   "at": "11:35"
-  }
- ],
+ "open": [],
  "days": {
   "2026-11-16": [
    {
@@ -517,6 +483,60 @@
      "11:45 sold short 373.10",
      "13:55 T1",
      "15:00 time stop 370.00"
+    ]
+   }
+  ],
+  "2026-12-03": [
+   {
+    "symbol": "CROMPTON",
+    "yahoo": "CROMPTON.NS",
+    "price": 199.28,
+    "sl": 202.75,
+    "t1": 194.07,
+    "t2": 190.61,
+    "qty": 288,
+    "sector": "Consumer Durables",
+    "at": "10:34",
+    "entry": 199.19,
+    "pnl": 1407,
+    "steps": [
+     "10:40 sold short 199.19",
+     "12:35 T1",
+     "15:00 time stop 194.06"
+    ]
+   },
+   {
+    "symbol": "MPHASIS",
+    "yahoo": "MPHASIS.NS",
+    "price": 2401.8,
+    "sl": 2433.84,
+    "t1": 2353.74,
+    "t2": 2321.7,
+    "qty": 31,
+    "sector": "Information Technology",
+    "at": "10:34",
+    "entry": 2401.5,
+    "pnl": 1219,
+    "steps": [
+     "10:40 sold short 2401.50",
+     "15:00 time stop 2359.30"
+    ]
+   },
+   {
+    "symbol": "INDUSINDBK",
+    "yahoo": "INDUSINDBK.NS",
+    "price": 922.3,
+    "sl": 928.21,
+    "t1": 913.43,
+    "t2": 907.52,
+    "qty": 108,
+    "sector": "Financial Services",
+    "at": "11:35",
+    "entry": 919.9,
+    "pnl": -281,
+    "steps": [
+     "11:40 sold short 919.90",
+     "15:00 time stop 921.40"
     ]
    }
   ]
