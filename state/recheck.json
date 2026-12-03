@@ -1,12 +1,12 @@
 {
- "date": "2026-12-02",
+ "date": "2026-12-03",
  "symbols": {
-  "HEGAM": {
-   "at": "11:45",
-   "rejected_at": "10:38",
-   "level": 342.7,
+  "INDGN": {
+   "at": "10:45",
+   "rejected_at": "10:45",
+   "level": 690.0,
    "kind": "flip level",
-   "close": 352.65
+   "close": 692.8
   }
  }
 }

@@ -22,6 +22,17 @@
    "qty": 31,
    "sector": "Information Technology",
    "at": "10:34"
+  },
+  {
+   "symbol": "INDUSINDBK",
+   "yahoo": "INDUSINDBK.NS",
+   "price": 922.3,
+   "sl": 928.21,
+   "t1": 913.43,
+   "t2": 907.52,
+   "qty": 108,
+   "sector": "Financial Services",
+   "at": "11:35"
   }
  ],
  "days": {
