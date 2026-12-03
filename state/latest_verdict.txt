@@ -1,18 +1,19 @@
-⚪ <b>NO TRADE — 11:45 scan</b>
-🕐 11:45 IST
+⚪ <b>NO TRADE — 12:30 scan</b>
+🕐 12:39 IST
 
-<pre>Stock       Why not
-AARTIIND    dip barred, top 460
-DEEPAKNTR   fading vol, ask wall
-SHRINGARMS  triple top, R:R 1.4
-ICICIGI     RSI 79, PCR 0.53</pre>
+<pre>Stock     Why not
+KAYNES    +4.7%, R:R 1.35
+MEDANTA   R:R 1.0 on breakout
+TATACOMM  R:R 1.0, MACD neg
+NH        illiquid, flat
+ASTERDM   no clear setup</pre>
 
 <b>Flips on</b>
-• AARTIIND 5-min close &gt; ₹460
-  on 1.5× vol, breadth 35%+
-• DEEPAKNTR 5-min close &gt; ₹1610
-  on fresh volume
+• KAYNES 5-min close &gt; ₹2860
+  on 1.5× vol, Nifty &gt; VWAP
+• MEDANTA 5-min close &gt; ₹1495
+  on 1.5× vol
 
-💡 Weak breadth (33% above VWAP), RBI tomorrow. Sit out.
+💡 Weak tape (25% above VWAP), RBI tomorrow. Sit out.
 
-<i>Analysis only, not advice. You place orders yourself.</i>
+<i>Educational analysis from market data, not SEBI-registered investment advice. Intraday trading is high risk; you place and manage any order yourself.</i>

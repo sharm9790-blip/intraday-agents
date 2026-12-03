@@ -6,6 +6,11 @@
   "AARTIIND": "11:45 weak-day rule bars dip (33% above VWAP); triple top 460; flips on 5-min close >460 on >=1.5x volume with breadth >=35%",
   "DEEPAKNTR": "11:45 fading volume, ask wall 1600, MACD neg; flips on 5-min close >1610 on fresh volume",
   "SHRINGARMS": "11:45 triple top 278, distribution, net R:R 1.4; flips on 5-min close >278 on >=2x volume",
-  "ICICIGI": "11:45 RSI 79, unexplained spike, PCR 0.53; flips on 5-min close >1729 on volume"
+  "ICICIGI": "11:45 RSI 79, unexplained spike, PCR 0.53; flips on 5-min close >1729 on volume",
+  "KAYNES": "12:39 up 4.7% no-chase, 3 rejections at 2858, net R:R 1.35, ban unverified; flips on 5-min close >2860 on 1.5x vol, Nifty above VWAP",
+  "MEDANTA": "12:39 breakout net R:R 1.0, dip barred on weak day; flips on 5-min close >1495 on 1.5x vol, sector above VWAP",
+  "TATACOMM": "12:39 breakout R:R 1.0, MACD neg, thin ask-heavy depth; flips on 5-min close >1776 on 3x vol with MACD positive",
+  "NH": "12:39 illiquid flat range, ask-heavy; flips on 5-min close >2042 on 3x vol",
+  "ASTERDM": "12:39 no defined plan; flips on 5-min close >760 on 2x vol"
  }
 }
