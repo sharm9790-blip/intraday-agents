@@ -1,30 +1,7 @@
 {
- "date": "2026-12-02",
+ "date": "2026-12-03",
  "symbols": {
-  "KRBL": "10:38 net R:R ~1.2 to T1, dip banned on weak day, +3%; flips on 5-min close >426.8 on >=1.5x volume or VWAP 419.2 retest hold with R:R>=1.5",
-  "MKJEWELS": "11:45 micro-cap bounce off 52w low, T1=day high; flips on 5-min close >161.9 on >=2x volume",
-  "FRACTAL": "11:45 net R:R 0.8, IT weak, ask-heavy; flips on 5-min close >839.1 on >=3x volume",
-  "SKYGOLD": "10:38 net R:R 0.96, +3.3%, Rs1800cr raise overhang; flips on 5-min close >972.5 on volume",
-  "TECHNOCRAF": "12:40 failed breakout +6.3% chase; flips on reclaim of 562.85 on volume",
-  "STEAMHOUSE": "10:38 +6.2% chase, fading; flips on VWAP 179.7 hold then reclaim 183 on volume",
-  "MTARTECH": "10:38 gave back from 7497, wide ATR; flips on close >7497 after VWAP 7228 hold",
-  "HEGAM": "10:38 +2.9% chase, weak sector; flips on 5-min close >342.7 on >=1.5x volume",
-  "IPCALAB": "12:40 +4.4% chase, double top 1814.7, thin vol; flips on 5-min close >1815 on candle vol >26k with T1>=1850",
-  "AEGISLOG": "11:45 +5.5% chase, dip banned weak day, ask-heavy; flips on 5-min close >1352 after VWAP 1344 hold, T1>=1370",
-  "HONASA": "12:40 +3.1% dead range 535-539.5, vol fading; flips on 5-min close >543.5 on candle vol >60k, T1>=552",
-  "APLAPOLLO": "12:40 Tata Steel deal event risk, net R:R <1.5, RSI 76; flips on 5-min close >1676 on 2x vol",
-  "GRAPHITE": "12:40 vol 1.8x <2x, breakout R:R <1, thin turnover; flips on 5-min close >834 on >=2x volume",
-  "MOBIKWIK": "12:40 R:R <1; flips on 5-min close >218.8 on >=2x volume",
-  "MANIPALHOS": "13:18 net R:R 0.85; flips on 5-min close >709 on volume with T1>=716",
-  "INDGN": "13:18 net R:R 1.1, at 52w high; flips on 5-min close >679 on >=1.5x volume with T1>=686",
-  "ASHOKLEY": "13:18 RSI 80, net R:R 0.9; flips on VWAP 150.5 hold with RSI<70",
-  "UNIMECH": "13:18 +4% chase, R:R 0.6; flips on VWAP 1890 hold then bounce",
-  "NEOGEN": "13:18 illiquid, at 52w high, R:R<1",
-  "APLLTD": "13:18 dead range 1038-1047, R:R~1; flips on 5-min close >1058 on volume",
-  "APARINDS": "13:38 +3.3% chase, net R:R<1.5, call wall capping; flips on 5-min close >15300 on >=1.5x volume",
-  "KIRLOSENG": "13:38 +3.9% chase at day high, R2 1779 overhead; flips on 5-min close >1779 on >=1.5x volume",
-  "KANOHAR": "13:38 +5.4% chase, new listing, net R:R<1.5; flips on 5-min close >1083 on >=2x volume",
-  "MARINE": "13:38 +5.9% chase, R:R ~1.1; flips on 5-min close >453.5 on >=2x volume",
-  "ABB": "13:38 RSI 80, 7500 call wall; flips on 5-min close >7522 on >=2x volume"
+  "SANSERA": "10:45 breakout net R:R 1.11, rejection wick at 5130, dip banned on weak day; flips on 5-min close >5130 on >=1.5x volume, entry ~5135, SL 5110, T1 5200",
+  "INDGN": "10:45 net R:R 1.13, parabolic +66%, block-volume risk; flips on 5-min close >690 on >=50k volume, SL 685.5, T1>=701"
  }
 }

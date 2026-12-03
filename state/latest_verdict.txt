@@ -1,19 +1,16 @@
-🔴 <b>NO TRADE</b>
-🕐 13:38 IST  ·  weak day
+🔴 <b>NO TRADE — 10:45 scan</b>
+🕐 10:45 IST
 
-Nifty -1.0%, only 34% of
-stocks above VWAP.
+<pre>Stock    Why not
+SANSERA  R:R 1.1, wick at 5130
+INDGN    R:R 1.1, parabolic</pre>
 
-<b>Skipped</b> (₹ levels)
-<pre>Stock     Why        Flips&gt;
-APARINDS  chase,R:R  15300
-KIRLOSENG chase,R:R  1779
-KANOHAR   new list   1083
-MARINE    R:R 1.1    453.5
-ABB       RSI 80     7522</pre>
+<b>Flips on</b>
+• SANSERA 5-min close &gt; ₹5130
+  on 1.5× volume
+• INDGN 5-min close &gt; ₹690
+  on 50k+ volume
 
-💡 All ran 3%+ already; no entry
-gives net R:R 1.5. Dips banned
-on weak days.
+💡 Weak breadth (33% above VWAP), no dips today. Sit out.
 
-<i>Educational analysis from market data, not SEBI-registered investment advice. Intraday trading is high risk; you place and manage any order yourself.</i>
+<i>Analysis only, not advice. You place orders yourself.</i>
