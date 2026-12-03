@@ -5,13 +5,16 @@
   "INDGN": "13:21 net R:R 0.9, volume fading, block risk; flips on 5-min close >700.2 on >=50k vol",
   "AARTIIND": "13:21 chase 1.7% above VWAP, breadth 34%, ask-heavy; flips on 5-min close >464.95 on 2x vol with breadth >=35%",
   "DEEPAKNTR": "11:45 fading volume, ask wall 1600, MACD neg; flips on 5-min close >1610 on fresh volume",
-  "SHRINGARMS": "11:45 triple top 278, distribution, net R:R 1.4; flips on 5-min close >278 on >=2x volume",
+  "SHRINGARMS": "13:42 weak volume on break, 1.1% below upper circuit 282.15, up 3.8%; flips on 5-min close >282 not possible (circuit)",
   "ICICIGI": "11:45 RSI 79, unexplained spike, PCR 0.53; flips on 5-min close >1729 on volume",
   "KAYNES": "12:39 up 4.7% no-chase, 3 rejections at 2858, net R:R 1.35, ban unverified; flips on 5-min close >2860 on 1.5x vol, Nifty above VWAP",
   "MEDANTA": "13:21 net R:R 1.4, 3 rejections at 1495-1499.7; flips on 5-min close >1499.8 on >=15k vol",
   "TATACOMM": "12:39 breakout R:R 1.0, MACD neg, thin ask-heavy depth; flips on 5-min close >1776 on 3x vol with MACD positive",
   "NH": "12:39 illiquid flat range, ask-heavy; flips on 5-min close >2042 on 3x vol",
   "ASTERDM": "13:21 net R:R 1.2 at T1 771, ask-heavy; flips on 5-min close >764.6 on 2x vol with net R:R >=1.5",
-  "BIOCON": "13:21 net R:R ~1.0 blended, PDH 375.45 and 373.8 block T1, 380 call wall, conf 4.5-5.5; flips on 5-min close >375.5 on >=60k vol, SL 370.3, T1 379.5"
+  "BIOCON": "13:21 net R:R ~1.0 blended, PDH 375.45 and 373.8 block T1, 380 call wall, conf 4.5-5.5; flips on 5-min close >375.5 on >=60k vol, SL 370.3, T1 379.5",
+  "BLSPOLY": "13:42 net R:R 1.34, up 5.3% no-chase, ask 68%, wall 298.65; flips on 5-min close >298.7 on volume, SL 296, T1 303.5",
+  "YATHARTH": "13:42 net R:R 1.16, chase at day high, ask 62%, thin; flips on 5-min close >1138 on >=6k vol with bid-heavy book, T1>=1148",
+  "APOLLO": "13:42 retest entry 455 not on offer (LTP 459), unexplained spike, RSI 73; flips on 5-min close >459.9 on sustained 6x vol, SL 456.5"
  }
 }
