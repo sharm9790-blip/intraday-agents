@@ -1,12 +1,14 @@
 {
- "date": "2026-12-02",
+ "date": "2026-12-03",
  "stage": "overnight",
- "id": "2026-12-02_0855",
+ "id": "2026-12-03_0855",
  "connectors": {
   "indmoney": true,
   "investsights": true
  },
- "cues": "US up (S&P +0.8%, Nasdaq +1.3%), Nikkei +1.7%, HSI -1.4%, Brent -2.5%, INR 92.49; Nifty -1.0% yesterday: relief gap-up likely",
- "events": [],
+ "cues": "S&P flat, Nasdaq -0.5%, Dow +0.6%, Nikkei +1.4%, Kospi +2.5%, HSI -0.7%, Brent -3.1%, INR 92.97; Nifty -0.9% yesterday: mixed, flat-to-mild gap-up",
+ "events": [
+  "RBI policy 4 Dec (not today)"
+ ],
  "stocks": []
 }
