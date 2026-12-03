@@ -1,24 +1,15 @@
-🧪 <b>PAPER</b> · Nifty options
-⚪ <b>NO TRADE — 13:34 IST</b>
+🧪 <b>PAPER</b> · Nifty day report
 
-📈 Nifty 25,575 (−0.4%) · VIX 16.1
-🧱 Calls 25,600/700/800 · Puts 25,500
-PCR 0.67 · Max pain n/a
+<b>Today</b>
+<pre>Contract   Result      P&amp;L
+—          No trade        0</pre>
+6 runs, all NO TRADE (range day,
+below VWAP, RBI tomorrow)
 
-<b>Why not</b>
-• Range day: 25,481–25,657 box,
-  below VWAP 25,642, EMAs flat
-• 25,500 puts still adding
-  (7.53M, +49%) blocks a PE
-• 25500 PE net R:R ~0.9 &lt; 1.5
-• Puts −13–20% on −0.4% move,
-  RBI tomorrow
-💡 Theta wins a chop day
+<b>Last 20 days</b> (after costs)
+Trades 0 · Win rate n/a
+Net ₹0 · Profit factor n/a
+Not filled: 0
 
-<b>Flip to PE if</b> (by 14:15)
-• 5m close &lt; 25,478 on 50k+ vol
-• 25,500 put OI flat or falling
-• 25500 PE ≤ ₹155, net R:R ≥ 1.5
-
-🔎 Nothing by 14:15 → done today
+💡 No paper trades yet: too early
 <i>Paper trade for testing only, not SEBI-registered investment advice. Options trading is high risk.</i>
