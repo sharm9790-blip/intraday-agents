@@ -1,4 +1,12 @@
 {
  "date": "2026-12-03",
- "symbols": {}
+ "symbols": {
+  "SHRINGARMS": {
+   "at": "13:30",
+   "rejected_at": "11:45",
+   "level": 278.0,
+   "kind": "flip level",
+   "close": 279.2
+  }
+ }
 }
