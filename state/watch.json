@@ -1,49 +1,21 @@
 {
- "date": "2026-12-02",
- "verdict_id": "2026-12-02_1338",
+ "date": "2026-12-03",
+ "verdict_id": null,
  "live": [],
  "log": [],
- "health": {
-  "ready": true,
-  "gap_09:36": true,
-  "pinger": true,
-  "gap_10:37": true,
-  "gap_11:41": true,
-  "gap_12:40": true,
-  "gap_13:39": true
- },
- "last_run": "18:11",
+ "health": {},
+ "last_run": "08:45",
  "taken": [],
  "trades": 0,
  "day_trades": 0,
- "nifty_id": "2026-12-02_1512_eod",
- "open_slots": [
-  "09:35"
- ],
- "ema_slots": [
-  "10:30",
-  "10:35",
-  "11:35",
-  "11:40",
-  "12:35",
-  "12:40",
-  "13:10",
-  "13:15",
-  "13:35"
- ],
+ "nifty_id": "2026-12-03_0844_pre",
+ "open_slots": [],
+ "ema_slots": [],
  "cues": [
   "pre"
  ],
  "pre_fired": [
   "pre"
  ],
- "fire_error": null,
- "pre_id": "2026-12-02_0855",
- "pre_done": {},
- "scan_slot": "13:30",
- "last_fire": "13:30",
- "fired_at": null,
- "verdicts": 5,
- "done_sent": true,
- "scorecard_sent": true
+ "fire_error": null
 }
