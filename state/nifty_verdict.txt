@@ -1,23 +1,24 @@
 🧪 <b>PAPER</b> · Nifty options
-⚪ <b>NO TRADE — 12:32 IST</b>
+⚪ <b>NO TRADE — 13:34 IST</b>
 
-📈 Nifty 25,513 (−0.6%) · VIX 16.1
+📈 Nifty 25,575 (−0.4%) · VIX 16.1
 🧱 Calls 25,600/700/800 · Puts 25,500
-PCR 0.63 · Max pain n/a
+PCR 0.67 · Max pain n/a
 
 <b>Why not</b>
-• Down day, but 25,517 low broke
-  by 6 pts on thin volume (17k)
+• Range day: 25,481–25,657 box,
+  below VWAP 25,642, EMAs flat
 • 25,500 puts still adding
-  (7.58M, +50%) right before T1
-• 25550 PE R:R ~1:1 &lt; 1.5
-• Stretched (RSI ~30), RBI tmrw
-💡 Trend down, entry too late
+  (7.53M, +49%) blocks a PE
+• 25500 PE net R:R ~0.9 &lt; 1.5
+• Puts −13–20% on −0.4% move,
+  RBI tomorrow
+💡 Theta wins a chop day
 
-<b>Flip to PE if</b> (by 13:00)
-• 5m close &lt; 25,495 on 40k+ vol
-• 25,500 put OI falling
-• Net R:R ≥ 1.5 (25500 PE ~₹157)
+<b>Flip to PE if</b> (by 14:15)
+• 5m close &lt; 25,478 on 50k+ vol
+• 25,500 put OI flat or falling
+• 25500 PE ≤ ₹155, net R:R ≥ 1.5
 
-🔎 Nothing by 13:00 → done today
+🔎 Nothing by 14:15 → done today
 <i>Paper trade for testing only, not SEBI-registered investment advice. Options trading is high risk.</i>
