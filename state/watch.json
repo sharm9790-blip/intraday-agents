@@ -41,7 +41,8 @@
   "11:35 BANKBARODA 284.20 VWAP \u20b9279.65 status waiting",
   "11:38 BANKBARODA 283.75 VWAP \u20b9279.82 status waiting",
   "12:34 BANKBARODA 283.80 VWAP \u20b9280.39 status waiting",
-  "12:38 BANKBARODA 284.80 VWAP \u20b9280.49 status waiting"
+  "12:38 BANKBARODA 284.80 VWAP \u20b9280.49 status waiting",
+  "12:39 BANKBARODA 284.95 VWAP \u20b9280.5 status waiting"
  ],
  "health": {
   "ready": true,
@@ -51,7 +52,7 @@
   "gap_11:13": true,
   "gap_11:38": true
  },
- "last_run": "12:38",
+ "last_run": "12:39",
  "taken": [],
  "trades": 0,
  "day_trades": 0,
