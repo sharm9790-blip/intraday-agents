@@ -1,4 +1,12 @@
 {
- "date": "2026-12-03",
- "symbols": {}
+ "date": "2026-12-04",
+ "symbols": {
+  "BANKBARODA": {
+   "at": "10:45",
+   "rejected_at": "10:40",
+   "level": 281.7,
+   "kind": "flip level",
+   "close": 283.0
+  }
+ }
 }
