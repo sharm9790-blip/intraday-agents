@@ -1,15 +1,51 @@
 {
  "date": "2026-12-04",
- "verdict_id": "2026-12-04_1040",
- "live": [],
- "log": [],
+ "verdict_id": "2026-12-04_1114",
+ "live": [
+  {
+   "symbol": "BANKBARODA",
+   "vid": "2026-12-04_1114",
+   "plan": {
+    "symbol": "BANKBARODA",
+    "yahoo": "BANKBARODA.NS",
+    "name": "Bank of Baroda",
+    "side": "long",
+    "zone_low": 281.8,
+    "zone_high": 282.3,
+    "entry": 282.2,
+    "max_entry": 282.3,
+    "trigger_close_above": 281.8,
+    "sl": 279.8,
+    "t1": 288.5,
+    "t2": 289.8,
+    "qty": 354,
+    "atr5": 1.7,
+    "deadline": "12:45",
+    "cancel_if_high_reaches": 285.0,
+    "cancel_if_close_below": 279.5,
+    "exit_if_close_below_after_entry": 280.0,
+    "time_stop": "15:00",
+    "entry_type": "dip",
+    "confidence": 5,
+    "sector": "Banks",
+    "rules_v": "2026-11-16",
+    "start": "11:14"
+   },
+   "status": "waiting",
+   "since": "11:14",
+   "paper_booked": 0
+  }
+ ],
+ "log": [
+  "11:13 BANKBARODA 284.05 VWAP \u20b9279.27 status waiting"
+ ],
  "health": {
   "ready": true,
   "pinger": true,
   "gap_09:42": true,
   "gap_10:38": true
  },
- "last_run": "11:09",
+ "last_run": "11:13",
  "taken": [],
  "trades": 0,
  "day_trades": 0,
@@ -21,7 +57,8 @@
  "ema_slots": [
   "10:30",
   "10:35",
-  "11:05"
+  "11:05",
+  "11:10"
  ],
  "cues": [
   "pre"
@@ -35,5 +72,33 @@
  "scan_slot": "11:00",
  "last_fire": "11:00",
  "fired_at": "11:09",
- "verdicts": 2
+ "verdicts": 3,
+ "plans": [
+  {
+   "symbol": "BANKBARODA",
+   "yahoo": "BANKBARODA.NS",
+   "name": "Bank of Baroda",
+   "side": "long",
+   "zone_low": 281.8,
+   "zone_high": 282.3,
+   "entry": 282.2,
+   "max_entry": 282.3,
+   "trigger_close_above": 281.8,
+   "sl": 279.8,
+   "t1": 288.5,
+   "t2": 289.8,
+   "qty": 354,
+   "atr5": 1.7,
+   "deadline": "12:45",
+   "cancel_if_high_reaches": 285.0,
+   "cancel_if_close_below": 279.5,
+   "exit_if_close_below_after_entry": 280.0,
+   "time_stop": "15:00",
+   "entry_type": "dip",
+   "confidence": 5,
+   "sector": "Banks",
+   "rules_v": "2026-11-16",
+   "start": "11:14"
+  }
+ ]
 }
