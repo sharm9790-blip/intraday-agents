@@ -1,6 +1,6 @@
 {
  "date": "2026-12-04",
- "verdict_id": "2026-12-04_1052",
+ "verdict_id": "2026-12-04_1040",
  "live": [],
  "log": [],
  "health": {
@@ -33,5 +33,5 @@
  "scan_slot": "10:30",
  "last_fire": "10:30",
  "fired_at": "10:34",
- "verdicts": 1
+ "verdicts": 2
 }
