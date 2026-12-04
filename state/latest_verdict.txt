@@ -1,14 +1,14 @@
-🔴 <b>NO TRADE</b>
-🕐 13:36 IST
+🔴 <b>NO TRADE — 14:20 scan</b>
+🕐 14:20 IST  ·  Confidence 9/10
 
-Choppy market: Nifty +0.37%,
-only 31% stocks above VWAP.
+<pre>Stock       Why out
+VIKRAMSOLR  +5.4% chase, RR 0.9
+CANBK       T1 only 0.35 away
+PETRONET    unverified, RR 0.9</pre>
 
-Banks lead but are stretched:
-• RBLBANK +4.6%, 410 call wall
-• CANBK, PNB, UNIONBANK: R:R &lt; 1
+Choppy market, late slot,
+entry cutoff 14:30.
 
-Nothing clears net R:R 1.5
-before the 14:30 deadline.
+💡 No trade clears net R:R 1.5 today.
 
 <i>Educational analysis from market data, not SEBI-registered investment advice. Intraday trading is high risk; you place and manage any order yourself.</i>
