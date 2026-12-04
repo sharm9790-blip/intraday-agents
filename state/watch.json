@@ -53,9 +53,10 @@
   "gap_10:38": true,
   "gap_11:13": true,
   "gap_11:38": true,
-  "gap_12:39": true
+  "gap_12:39": true,
+  "gap_13:36": true
  },
- "last_run": "13:36",
+ "last_run": "14:18",
  "taken": [],
  "trades": 0,
  "day_trades": 0,
@@ -84,9 +85,9 @@
  "fire_error": null,
  "pre_id": "2026-12-04_0856",
  "pre_done": {},
- "scan_slot": "13:30",
- "last_fire": "13:30",
- "fired_at": "13:34",
+ "scan_slot": "14:15",
+ "last_fire": "14:15",
+ "fired_at": "14:18",
  "verdicts": 6,
  "plans": [
   {
