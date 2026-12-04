@@ -1,20 +1,46 @@
-🔴 <b>NO TRADE — 10:40 IST</b>
-Choppy day, banks one correlated bet
+🟢 <b>GO — BANKBARODA</b>
+🕐 11:14 IST  ·  Confidence 5/10
 
-<b>Rejected</b>
-<pre>Stock      Why
-AXISBANK   R:R 1.3, at 52w high
-LICHSGFIN  call wall 620
-RBLBANK    call wall 400
-BANKBARODA R:R 1.3, day high</pre>
+📥 Buy  <b>₹282.2</b>  (max ₹282.3)
+⏳ <b>Wait for dip</b>
+🛑 Stop loss  <b>₹279.8</b>
+🎯 Target 1  <b>₹288.5</b>  (sell half)
+🎯 Target 2  <b>₹289.8</b>
+📦 Qty  <b>354</b> shares
+📝 <b>Draft order</b> (you place it)
+⏳ <b>Don't place the buy yet</b>
+Wait for 🔔 BUY TRIGGER (green
+5-min close back above 281.8)
+Then: Qty <code>354</code> · Limit <code>282.3</code>
+SL-M trigger  <code>279.8</code>
+Sell half  <code>177</code> @ <code>288.5</code>
+📲 INDmoney: search <code>BANKBARODA</code>
 
-<b>Flips if 5-min close above</b>
-• AXISBANK ₹1,459.5 on volume
-• LICHSGFIN ₹620.5 on volume
-• RBLBANK ₹403 on volume
-• BANKBARODA ₹281.7 on volume
+<b>✅ Buy only if</b>
+• Dips to ₹281.8–282.3
+• Green 5-min close above ₹281.8
+• Banks stay above VWAP
 
-💡 Banks +1.2% but capped, RBI day needs R:R 2.
+<b>❌ Cancel if</b>
+• Not triggered by 12:45
+• Hits ₹285 before the dip
+• 5-min close below ₹279.5
+
+<b>💰 Risk vs reward</b>
+Max loss ≈ ₹930
+Profit ≈ ₹2,200 (T1 all)
+Reward 2.3× the risk
+
+<b>Why this stock</b>
+• Banks +1.6%, 89% above VWAP
+• Puts written at 280 floor
+• Retest of 281.7 flip level
+
+<b>Skipped</b>
+• ROLEXRINGS — thin, R:R &lt; 2
+• SMSPHARMA — R:R 1.3
+
+⚠️ RBI day: exit if banks lose VWAP
 
 📡 Watcher checks every 5 min
 <i>Educational analysis from market data, not SEBI-registered investment advice. Intraday trading is high risk; you place and manage any order yourself.</i>
