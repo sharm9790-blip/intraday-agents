@@ -1,27 +1,24 @@
-🧪 <b>PAPER</b> · Nifty premarket
-🌍 Cues file stale (03 Dec)
-GIFT: firm start (news)
-VIX 16.1 · Exp 08 Dec (Tue)
+🧪 <b>PAPER</b> · Nifty options
+⚪ <b>NO TRADE — 09:33 IST</b>
 
-📅 <b>RBI policy today 10:00</b>
-⚠️ Big swing risk 10:00–10:30
+📈 Nifty 25,640 (+0.0%) · VIX 16.1
+🧱 Calls 25,700 · Puts 25,600
+PCR 0.87 · Exp 08 Dec
 
-<pre>Level        Nifty
-Call wall    26,000
-Call wall    25,800
-Call wall    25,700
-Yday high    25,820
-Yday close   25,649
-Yday low     25,481
-Put floor    25,500
-Put floor    25,300</pre>
-PCR 0.75 · Max pain 25,700
+<b>Why not</b>
+• RBI policy at 10:00
+• Mid-box after V from 25,567
+• Writers adding both sides
+• Net R:R 1.3 &lt; 1.5 minimum
 
-💡 Bias: range 25,500–25,800
-No trade before RBI settles (~10:15)
-CE only on 5-min close &gt; 25,820
-PE only on 5-min close &lt; 25,480
-Inside range: no trade (decay)
+<b>Flip to GO</b> (after 10:20)
+CE: 15-min close &gt; 25,720
+ + 25700 CE OI unwinding
+ + premium ≤ ₹200
+PE: 15-min close &lt; 25,560
+ + 25600 PE unwinding
+💡 Inside 25,600–25,700 by
+11:00 → stand down
 
-🔎 Next check: 09:30 IST
+🔎 Next check: 10:20 IST
 <i>Paper trade for testing only, not SEBI-registered investment advice. Options trading is high risk.</i>
