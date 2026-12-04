@@ -1,25 +1,15 @@
-🧪 <b>PAPER</b> · Nifty options
-⚪ <b>NO TRADE — 13:32 IST</b>
+🧪 <b>PAPER</b> · Nifty day report
 
-📈 Nifty 25,696 (+0.2%) · VIX 15.3
-🧱 Calls 25,800 · Puts 25,500
-PCR 0.98 · Exp 08 Dec
+<b>Today</b>
+<pre>Contract   Result      P&amp;L
+—          No trade        0</pre>
+5 runs, all NO TRADE (tight range
+25,668–25,737, failed breakout)
 
-<b>Why not</b>
-• Range 25,668–25,737 since 11:55
-• 13:10 breakout failed in 5 min
-• Put walls 25,650/25,600/25,500
-• Stall at 25,600 → net R:R 0.6
-• IV falling, theta ₹172/lot/hr
+<b>Last 20 days</b> (after costs)
+Trades 0 · Win rate n/a
+Net ₹0 · Profit factor n/a
+Not filled: 0
 
-<b>Flip to GO</b> (by 14:15)
-PE: 5-min close &lt; 25,640
- + vol &gt; 50k
- + 25650/25600 PE OI falling
- + premium ≤ ₹152, IV ≥ 12.5
- + net R:R ≥ 1.5 (code)
-CE only on close ≥ 25,822
-💡 Range day: buyers lose to decay
-
-🔎 Next check: 14:34 IST
+💡 No paper trades yet: too early
 <i>Paper trade for testing only, not SEBI-registered investment advice. Options trading is high risk.</i>
