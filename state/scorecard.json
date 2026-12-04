@@ -2295,5 +2295,80 @@
    "trail": 0,
    "targets": 0
   }
+ },
+ {
+  "date": "2026-12-04",
+  "plans": [
+   {
+    "symbol": "BANKBARODA",
+    "start": "11:14",
+    "rules_v": "2026-11-16",
+    "sector": "Banks",
+    "entry": 282.2,
+    "qty": 354,
+    "sl": 279.8,
+    "t1": 288.5,
+    "t2": 289.8,
+    "close": 289.0,
+    "rules": {
+     "pnl": 0,
+     "steps": [
+      "not triggered by 12:45"
+     ]
+    },
+    "trail": {
+     "pnl": 0,
+     "steps": [
+      "not triggered by 12:45"
+     ]
+    },
+    "limit": {
+     "pnl": 2163,
+     "steps": [
+      "12:00 filled",
+      "14:40 T1",
+      "15:00 time stop 288.80"
+     ]
+    },
+    "price_at_plan": 284.25,
+    "targets": {
+     "cash": 100000,
+     "qty": 354,
+     "half": 177,
+     "rest": 177,
+     "pf1": 1115,
+     "pf2": 1345,
+     "total": 2460,
+     "t1_hit": true,
+     "t2_hit": false,
+     "entry_hit": true,
+     "high": 289.0
+    },
+    "market": {
+     "pnl": 1437,
+     "steps": [
+      "bought 284.25",
+      "14:40 T1",
+      "15:00 time stop 288.80"
+     ]
+    },
+    "lock": {
+     "pnl": 1437,
+     "steps": [
+      "bought 284.25",
+      "14:40 T1",
+      "15:00 time stop 288.80"
+     ]
+    }
+   }
+  ],
+  "totals": {
+   "rules": 0,
+   "limit": 2163,
+   "market": 1437,
+   "lock": 1437,
+   "trail": 0,
+   "targets": 1115
+  }
  }
 ]

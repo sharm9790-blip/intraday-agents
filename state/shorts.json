@@ -1,40 +1,6 @@
 {
  "date": "2026-12-04",
- "open": [
-  {
-   "symbol": "CUB",
-   "yahoo": "CUB.NS",
-   "price": 217.91,
-   "sl": 219.59,
-   "t1": 215.39,
-   "t2": 213.71,
-   "qty": 458,
-   "sector": "Financial Services",
-   "at": "11:35"
-  },
-  {
-   "symbol": "BANDHANBNK",
-   "yahoo": "BANDHANBNK.NS",
-   "price": 156.45,
-   "sl": 158.16,
-   "t1": 153.88,
-   "t2": 152.17,
-   "qty": 584,
-   "sector": "Financial Services",
-   "at": "11:35"
-  },
-  {
-   "symbol": "LTF",
-   "yahoo": "LTF.NS",
-   "price": 261.0,
-   "sl": 263.13,
-   "t1": 257.81,
-   "t2": 255.68,
-   "qty": 383,
-   "sector": "Financial Services",
-   "at": "12:34"
-  }
- ],
+ "open": [],
  "days": {
   "2026-11-16": [
    {
@@ -571,6 +537,60 @@
     "steps": [
      "11:40 sold short 919.90",
      "15:00 time stop 921.40"
+    ]
+   }
+  ],
+  "2026-12-04": [
+   {
+    "symbol": "CUB",
+    "yahoo": "CUB.NS",
+    "price": 217.91,
+    "sl": 219.59,
+    "t1": 215.39,
+    "t2": 213.71,
+    "qty": 458,
+    "sector": "Financial Services",
+    "at": "11:35",
+    "entry": 217.52,
+    "pnl": 1241,
+    "steps": [
+     "11:40 sold short 217.52",
+     "12:20 T1",
+     "12:30 T2"
+    ]
+   },
+   {
+    "symbol": "BANDHANBNK",
+    "yahoo": "BANDHANBNK.NS",
+    "price": 156.45,
+    "sl": 158.16,
+    "t1": 153.88,
+    "t2": 152.17,
+    "qty": 584,
+    "sector": "Financial Services",
+    "at": "11:35",
+    "entry": 156.23,
+    "pnl": -933,
+    "steps": [
+     "11:40 sold short 156.23",
+     "15:00 time stop 157.64"
+    ]
+   },
+   {
+    "symbol": "LTF",
+    "yahoo": "LTF.NS",
+    "price": 261.0,
+    "sl": 263.13,
+    "t1": 257.81,
+    "t2": 255.68,
+    "qty": 383,
+    "sector": "Financial Services",
+    "at": "12:34",
+    "entry": 260.8,
+    "pnl": -1012,
+    "steps": [
+     "12:40 sold short 260.80",
+     "14:50 SL"
     ]
    }
   ]
