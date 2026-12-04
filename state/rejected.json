@@ -6,6 +6,9 @@
   "RBLBANK": "10:40 rejected at 400 call wall (OI 3.97M), net R:R 1.3; flips on 5-min close >403 on >200k vol",
   "BANKBARODA": "10:40 net R:R 1.33, at day high 281.55; flips on 5-min close >281.7 on >200k vol",
   "ROLEXRINGS": "11:14 net R:R 1.5-2.0, thin, vol<2x; flips on 5-min close >192.5 on vol_x>2.5",
-  "SMSPHARMA": "11:14 net R:R ~1.3, rejecting day high; flips on 5-min close >519 on vol_x>2.5"
+  "SMSPHARMA": "11:14 net R:R ~1.3, rejecting day high; flips on 5-min close >519 on vol_x>2.5",
+  "PRESTIGE": "11:38 conf 5/10, net R:R <1 at market, 1.5% above VWAP, volume faded; flips on 5-min close >1806 on vol_x>1.5",
+  "HINDUNILVR": "11:38 day high 2224.8 rejected 3x, asks 65%, net R:R 0.7; flips on 5-min close >2226 on vol_x>1.5",
+  "HCLTECH": "11:38 up 3.7% fails no-chase, net R:R <0.9, IT sector weak"
  }
 }

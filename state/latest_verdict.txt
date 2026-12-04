@@ -1,46 +1,17 @@
-🟢 <b>GO — BANKBARODA</b>
-🕐 11:14 IST  ·  Confidence 5/10
+🔴 <b>NO TRADE</b> (new)
+🕐 11:38 IST · scan 11:30
 
-📥 Buy  <b>₹282.2</b>  (max ₹282.3)
-⏳ <b>Wait for dip</b>
-🛑 Stop loss  <b>₹279.8</b>
-🎯 Target 1  <b>₹288.5</b>  (sell half)
-🎯 Target 2  <b>₹289.8</b>
-📦 Qty  <b>354</b> shares
-📝 <b>Draft order</b> (you place it)
-⏳ <b>Don't place the buy yet</b>
-Wait for 🔔 BUY TRIGGER (green
-5-min close back above 281.8)
-Then: Qty <code>354</code> · Limit <code>282.3</code>
-SL-M trigger  <code>279.8</code>
-Sell half  <code>177</code> @ <code>288.5</code>
-📲 INDmoney: search <code>BANKBARODA</code>
+BANKBARODA plan stays live
+(dip ₹281.8–282.3, till 12:45)
 
-<b>✅ Buy only if</b>
-• Dips to ₹281.8–282.3
-• Green 5-min close above ₹281.8
-• Banks stay above VWAP
+<pre>Stock    Why not    Flips &gt;
+PRESTIGE 1.5% &gt;VWAP  1806
+HINDUNILV asks 65%   2226
+HCLTECH  +3.7% chase  -
+</pre>
+• PRESTIGE: R:R &lt;1 now, 1792–94 dip only
+• Flip needs vol 1.5× on 5-min close
 
-<b>❌ Cancel if</b>
-• Not triggered by 12:45
-• Hits ₹285 before the dip
-• 5-min close below ₹279.5
+💡 Choppy day, only banks strong. Wait.
 
-<b>💰 Risk vs reward</b>
-Max loss ≈ ₹930
-Profit ≈ ₹2,200 (T1 all)
-Reward 2.3× the risk
-
-<b>Why this stock</b>
-• Banks +1.6%, 89% above VWAP
-• Puts written at 280 floor
-• Retest of 281.7 flip level
-
-<b>Skipped</b>
-• ROLEXRINGS — thin, R:R &lt; 2
-• SMSPHARMA — R:R 1.3
-
-⚠️ RBI day: exit if banks lose VWAP
-
-📡 Watcher checks every 5 min
 <i>Educational analysis from market data, not SEBI-registered investment advice. Intraday trading is high risk; you place and manage any order yourself.</i>

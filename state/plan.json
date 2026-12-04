@@ -1,32 +1,10 @@
 {
  "date": "2026-12-04",
- "verdict_id": "2026-12-04_1114",
+ "verdict_id": "2026-12-04_1138",
  "go_count": 1,
  "connectors": {
-  "indmoney": null,
+  "indmoney": true,
   "investsights": true
  },
- "plan": {
-  "symbol": "BANKBARODA",
-  "yahoo": "BANKBARODA.NS",
-  "name": "Bank of Baroda",
-  "side": "long",
-  "zone_low": 281.8,
-  "zone_high": 282.3,
-  "entry": 282.2,
-  "max_entry": 282.3,
-  "trigger_close_above": 281.8,
-  "sl": 279.8,
-  "t1": 288.5,
-  "t2": 289.8,
-  "qty": 354,
-  "atr5": 2.01,
-  "deadline": "12:45",
-  "cancel_if_high_reaches": 285.0,
-  "cancel_if_close_below": 279.5,
-  "exit_if_close_below_after_entry": 280.0,
-  "time_stop": "15:00",
-  "entry_type": "dip",
-  "confidence": 5
- }
+ "plan": null
 }
