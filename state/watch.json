@@ -1,6 +1,6 @@
 {
  "date": "2026-12-04",
- "verdict_id": "2026-12-04_1114",
+ "verdict_id": "2026-12-04_1138",
  "live": [
   {
    "symbol": "BANKBARODA",
@@ -38,7 +38,8 @@
  ],
  "log": [
   "11:13 BANKBARODA 284.05 VWAP \u20b9279.27 status waiting",
-  "11:35 BANKBARODA 284.20 VWAP \u20b9279.65 status waiting"
+  "11:35 BANKBARODA 284.20 VWAP \u20b9279.65 status waiting",
+  "11:38 BANKBARODA 283.75 VWAP \u20b9279.82 status waiting"
  ],
  "health": {
   "ready": true,
@@ -47,7 +48,7 @@
   "gap_10:38": true,
   "gap_11:13": true
  },
- "last_run": "11:35",
+ "last_run": "11:38",
  "taken": [],
  "trades": 0,
  "day_trades": 0,
@@ -75,7 +76,7 @@
  "scan_slot": "11:30",
  "last_fire": "11:30",
  "fired_at": "11:35",
- "verdicts": 3,
+ "verdicts": 4,
  "plans": [
   {
    "symbol": "BANKBARODA",
