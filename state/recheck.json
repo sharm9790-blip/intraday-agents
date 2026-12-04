@@ -1,12 +1,12 @@
 {
  "date": "2026-12-04",
  "symbols": {
-  "RBLBANK": {
-   "at": "12:30",
+  "BANKBARODA": {
+   "at": "10:45",
    "rejected_at": "10:40",
-   "level": 403.0,
+   "level": 281.7,
    "kind": "flip level",
-   "close": 403.9
+   "close": 283.05
   }
  }
 }
