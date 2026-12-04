@@ -1,13 +1,18 @@
-🌅 <b>PREMARKET WATCHLIST · 08:55</b>
+🌅 <b>PREMARKET WATCHLIST · 08:57</b>
 
-🌍 Nasdaq -0.5% · Nikkei +1.4%
-HSI -0.7% · Brent -3.1%
-Nifty -0.9% yesterday: mixed open.
+🌍 US flat · Asia weak
+Kospi -1% · Brent -3.7%
+📅 RBI policy 10:00 (hike seen)
 
 <b>Watchlist: none</b>
-Daily-candle scan gave no data
-(0 scanned), so no safe levels
-or ATR to size a plan.
+5 breakouts checked, all fail
+the event-day R:R ≥ 2.0 rule
+(walls close above, R:R ~1.0).
+
+<b>Flip levels</b>
+• MANKIND — close &gt; 2800
+• AUROPHARMA — close &gt; 1900
+• SONACOMS — dip holds 950
 
 Final check follows ~09:08.
 <i>Analysis only, not advice. You place orders yourself.</i>
