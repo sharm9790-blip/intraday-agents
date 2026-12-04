@@ -1,26 +1,22 @@
 🧪 <b>PAPER</b> · Nifty options
-⚪ <b>NO TRADE — 10:32 IST</b>
+⚪ <b>NO TRADE — 11:34 IST</b>
 
-📈 Nifty 25,676 (+0.1%) · VIX 15.3
-🧱 Calls 25,700 · Puts 25,600
-PCR 0.94 · Exp 08 Dec
+📈 Nifty 25,785 (+0.5%) · VIX 15.3
+🧱 Calls 25,800 · Puts 25,600
+PCR 1.12 · Exp 08 Dec
 
 <b>Why not</b>
-• RBI dip to 25,457 bought back,
-  but 25,732 rejected
-• 15-min close 25,681 &lt; 25,720
-• Writers adding both sides
-• Net R:R 1.39 &lt; 1.5, IV falling
+• RBI dip bought, 25,732 cleared
+• But 4 rejections at 25,800
+• 25800 CE OI still rising
+• Net R:R &lt; 1.5 at real fill
 
 <b>Flip to GO</b>
-CE: 15-min close &gt; 25,720
- + 5-min close &gt; 25,732
- + 25700/25800 CE OI unwinding
- + premium ≤ ₹195
-PE: 15-min close &lt; 25,560
- + 25600 PE unwinding
-💡 Still 25,600–25,720 at
-12:32 → stand down
+CE 25750: 5-min close 25,822
+ to 25,840, vol &gt; 40k
+ + 25800 CE OI &lt; 11.0M
+ + premium ≤ ₹206
+💡 Lose 25,700 → drop CE idea
 
-🔎 Next check: 11:32 IST
+🔎 Next check: 12:34 IST
 <i>Paper trade for testing only, not SEBI-registered investment advice. Options trading is high risk.</i>
