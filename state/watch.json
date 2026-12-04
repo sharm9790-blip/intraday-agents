@@ -1,6 +1,6 @@
 {
  "date": "2026-12-04",
- "verdict_id": null,
+ "verdict_id": "2026-12-04_1052",
  "live": [],
  "log": [],
  "health": {
@@ -8,7 +8,7 @@
   "pinger": true,
   "gap_09:42": true
  },
- "last_run": "10:34",
+ "last_run": "10:38",
  "taken": [],
  "trades": 0,
  "day_trades": 0,
@@ -18,7 +18,8 @@
   "09:40"
  ],
  "ema_slots": [
-  "10:30"
+  "10:30",
+  "10:35"
  ],
  "cues": [
   "pre"
@@ -31,5 +32,6 @@
  "pre_done": {},
  "scan_slot": "10:30",
  "last_fire": "10:30",
- "fired_at": "10:34"
+ "fired_at": "10:34",
+ "verdicts": 1
 }
