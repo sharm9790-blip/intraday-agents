@@ -22,6 +22,17 @@
    "qty": 584,
    "sector": "Financial Services",
    "at": "11:35"
+  },
+  {
+   "symbol": "LTF",
+   "yahoo": "LTF.NS",
+   "price": 261.0,
+   "sl": 263.13,
+   "t1": 257.81,
+   "t2": 255.68,
+   "qty": 383,
+   "sector": "Financial Services",
+   "at": "12:34"
   }
  ],
  "days": {
