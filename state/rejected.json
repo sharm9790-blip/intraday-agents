@@ -3,7 +3,7 @@
  "symbols": {
   "AXISBANK": "10:40 net R:R 1.27, up 2.8%, rejected at 1452.7, volume drying; flips on 5-min close >1459.5 on >300k vol",
   "LICHSGFIN": "10:40 net R:R 1.64, capped by 620 call wall, call writing > put; flips on 5-min close >620.5 on >300k vol",
-  "RBLBANK": "10:40 rejected at 400 call wall (OI 3.97M), net R:R 1.3; flips on 5-min close >403 on >200k vol",
+  "RBLBANK": "13:36 up 4.6% chase, 410 call wall 2.26M OI, net R:R ~1.3, volume fading; flips on 5-min close >410.2 on vol>150k",
   "BANKBARODA": "10:40 net R:R 1.33, at day high 281.55; flips on 5-min close >281.7 on >200k vol",
   "ROLEXRINGS": "11:14 net R:R 1.5-2.0, thin, vol<2x; flips on 5-min close >192.5 on vol_x>2.5",
   "SMSPHARMA": "11:14 net R:R ~1.3, rejecting day high; flips on 5-min close >519 on vol_x>2.5",
@@ -12,6 +12,11 @@
   "HCLTECH": "11:38 up 3.7% fails no-chase, net R:R <0.9, IT sector weak",
   "FLUOROCHEM": "12:40 chase net R:R 1.3, MACD neg, chemicals weak; flips on 5-min close >5152 with MACD hist >0 or hold 5100-5110",
   "IDFCFIRSTB": "12:40 bank duplicate of BANKBARODA, flat, supply 87.84/88.65; flips on 5-min close >88.0 on volume",
-  "PNBHOUSING": "12:40 RBI hike hurts NBFC, stalling; flips on 5-min close >1187 on volume"
+  "PNBHOUSING": "12:40 RBI hike hurts NBFC, stalling; flips on 5-min close >1187 on volume",
+  "CANBK": "13:36 range 129-130.4, R:R <1",
+  "UNIONBANK": "13:36 on VWAP, no momentum",
+  "PNB": "13:36 150 call wall, R:R ~0.5",
+  "FEDERALBNK": "13:36 light volume, R:R ~1",
+  "DCBBANK": "13:36 R:R 0.85, +2.9%"
  }
 }
