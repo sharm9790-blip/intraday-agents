@@ -1,17 +1,46 @@
-🔴 <b>NO TRADE</b> (new)
-🕐 11:38 IST · scan 11:30
+🟢 <b>GO — ECLERX</b>
+🕐 12:40 IST  ·  Confidence 6/10
 
-BANKBARODA plan stays live
-(dip ₹281.8–282.3, till 12:45)
+📥 Buy  <b>₹1,555</b>  (max ₹1,558)
+⏳ <b>Wait for dip</b>
+🛑 Stop loss  <b>₹1,541</b>
+🎯 Target 1  <b>₹1,585</b>  (sell half)
+🎯 Target 2  <b>₹1,610</b>
+📦 Qty  <b>64</b> shares
+⚡ <b>HIGH CONFIDENCE 6/10</b>
+📝 <b>Draft order</b> (you place it)
+⏳ <b>Don't place the buy yet</b>
+Wait for 🔔 BUY TRIGGER (green
+5-min close above 1552)
+Then: Qty <code>64</code> · Limit <code>1558</code>
+SL-M trigger  <code>1541</code>
+Sell half  <code>32</code> @ <code>1585</code>
+📲 INDmoney: search <code>ECLERX</code>
 
-<pre>Stock    Why not    Flips &gt;
-PRESTIGE 1.5% &gt;VWAP  1806
-HINDUNILV asks 65%   2226
-HCLTECH  +3.7% chase  -
-</pre>
-• PRESTIGE: R:R &lt;1 now, 1792–94 dip only
-• Flip needs vol 1.5× on 5-min close
+<b>✅ Buy only if</b>
+• Dips to ₹1,552–1,558
+• Green 5-min close above ₹1,552
+• Stays above VWAP ₹1,545
 
-💡 Choppy day, only banks strong. Wait.
+<b>❌ Cancel if</b>
+• Not triggered by 14:00
+• Hits ₹1,580 before the dip
+• 5-min close below ₹1,545
 
+<b>💰 Risk vs reward</b>
+Max loss ≈ ₹976
+Profit ≈ ₹960 (T1) · ₹2,720 (T2)
+Reward 1.9× the risk
+
+<b>Why this stock</b>
+• +3.2%, above VWAP and all EMAs
+• Volume 2.5× usual, MACD positive
+• Weak sector: lone mover, size small
+
+<b>Skipped</b>
+• FLUOROCHEM — chase R:R 1.3
+• IDFCFIRSTB — bank, same as BoB
+• PNBHOUSING — RBI hike, stalling
+
+📡 Watcher checks every 5 min
 <i>Educational analysis from market data, not SEBI-registered investment advice. Intraday trading is high risk; you place and manage any order yourself.</i>

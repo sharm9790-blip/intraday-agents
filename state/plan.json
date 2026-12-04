@@ -1,10 +1,33 @@
 {
  "date": "2026-12-04",
- "verdict_id": "2026-12-04_1138",
- "go_count": 1,
+ "verdict_id": "2026-12-04_1240",
+ "go_count": 2,
  "connectors": {
-  "indmoney": true,
+  "indmoney": null,
   "investsights": true
  },
- "plan": null
+ "plan": {
+  "symbol": "ECLERX",
+  "yahoo": "ECLERX.NS",
+  "name": "eClerx Services",
+  "side": "long",
+  "zone_low": 1552,
+  "zone_high": 1558,
+  "entry": 1555,
+  "max_entry": 1558,
+  "trigger_close_above": 1552,
+  "sl": 1541,
+  "t1": 1585,
+  "t2": 1610,
+  "qty": 64,
+  "atr5": 7.2,
+  "deadline": "14:00",
+  "cancel_if_high_reaches": 1580,
+  "cancel_if_close_below": 1545,
+  "exit_if_close_below_after_entry": 1545,
+  "time_stop": "15:00",
+  "entry_type": "dip",
+  "confidence": 6,
+  "sector": "Services"
+ }
 }
