@@ -1,15 +1,27 @@
-🧪 <b>PAPER</b> · Nifty day report
+🧪 <b>PAPER</b> · Nifty premarket
+🌍 Cues file stale (03 Dec)
+GIFT: firm start (news)
+VIX 16.1 · Exp 08 Dec (Tue)
 
-<b>Today</b>
-<pre>Contract   Result      P&amp;L
-—          No trade        0</pre>
-6 runs, all NO TRADE (range day,
-below VWAP, RBI tomorrow)
+📅 <b>RBI policy today 10:00</b>
+⚠️ Big swing risk 10:00–10:30
 
-<b>Last 20 days</b> (after costs)
-Trades 0 · Win rate n/a
-Net ₹0 · Profit factor n/a
-Not filled: 0
+<pre>Level        Nifty
+Call wall    26,000
+Call wall    25,800
+Call wall    25,700
+Yday high    25,820
+Yday close   25,649
+Yday low     25,481
+Put floor    25,500
+Put floor    25,300</pre>
+PCR 0.75 · Max pain 25,700
 
-💡 No paper trades yet: too early
+💡 Bias: range 25,500–25,800
+No trade before RBI settles (~10:15)
+CE only on 5-min close &gt; 25,820
+PE only on 5-min close &lt; 25,480
+Inside range: no trade (decay)
+
+🔎 Next check: 09:30 IST
 <i>Paper trade for testing only, not SEBI-registered investment advice. Options trading is high risk.</i>
