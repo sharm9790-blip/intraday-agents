@@ -1,6 +1,29 @@
 {
- "date": "2026-12-03",
- "open": [],
+ "date": "2026-12-04",
+ "open": [
+  {
+   "symbol": "CUB",
+   "yahoo": "CUB.NS",
+   "price": 217.91,
+   "sl": 219.59,
+   "t1": 215.39,
+   "t2": 213.71,
+   "qty": 458,
+   "sector": "Financial Services",
+   "at": "11:35"
+  },
+  {
+   "symbol": "BANDHANBNK",
+   "yahoo": "BANDHANBNK.NS",
+   "price": 156.45,
+   "sl": 158.16,
+   "t1": 153.88,
+   "t2": 152.17,
+   "qty": 584,
+   "sector": "Financial Services",
+   "at": "11:35"
+  }
+ ],
  "days": {
   "2026-11-16": [
    {
