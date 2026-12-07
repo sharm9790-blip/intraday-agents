@@ -1,10 +1,32 @@
 {
  "date": "2026-12-07",
- "verdict_id": "2026-12-07_1040",
- "go_count": 0,
+ "verdict_id": "2026-12-07_1140",
+ "go_count": 1,
  "connectors": {
   "indmoney": true,
   "investsights": true
  },
- "plan": null
+ "plan": {
+  "symbol": "HCLTECH",
+  "yahoo": "HCLTECH.NS",
+  "name": "HCL Technologies",
+  "side": "long",
+  "zone_low": 1488.0,
+  "zone_high": 1491.0,
+  "entry": 1489.0,
+  "max_entry": 1492.0,
+  "trigger_close_above": 1488.0,
+  "sl": 1481.0,
+  "t1": 1504.0,
+  "t2": 1513.0,
+  "qty": 67,
+  "deadline": "12:30",
+  "cancel_if_high_reaches": 1504.0,
+  "cancel_if_close_below": 1484.0,
+  "exit_if_close_below_after_entry": 1483.0,
+  "time_stop": "15:00",
+  "entry_type": "dip",
+  "confidence": 6,
+  "atr5": 4.13
+ }
 }

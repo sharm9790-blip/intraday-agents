@@ -1,23 +1,48 @@
-🔴 <b>NO TRADE — 10:40 IST</b>
-Choppy tape. Nifty +0.18%,
-only 32% stocks above VWAP.
+🟢 <b>GO — HCLTECH</b>
+🕐 11:40 IST  ·  Confidence 6/10
 
-<b>Looked at</b>
-<pre>₹      Stock     Net R:R
-BSOFT      0.75 (mkt)
-GRANULES   0.93
-ANTHEM     0.87</pre>
+📥 Buy  <b>₹1,489</b>  (max ₹1,492)
+⏳ <b>Wait for dip</b>
+🛑 Stop loss  <b>₹1,481</b>
+🎯 Target 1  <b>₹1,504</b>  (sell half)
+🎯 Target 2  <b>₹1,513</b>
+📦 Qty  <b>67</b> shares
 
-<b>Why not</b>
-• BSOFT +5.2%, volume faded
-• GRANULES: one block print
-• ANTHEM: RSI 74, thin volume
+⚡ <b>HIGH CONFIDENCE 6/10</b>
+📝 <b>Draft order</b> (you place it)
+⏳ <b>Don't place the buy yet</b>
+Wait for 🔔 BUY TRIGGER (green
+5-min close above ₹1,488)
+Then: Qty <code>67</code> · Limit <code>1492</code>
+SL-M trigger  <code>1481</code>
+Sell half  <code>33</code> @ <code>1504</code>
+📲 INDmoney: search <code>HCLTECH</code>
 
-<b>Flips on 5-min close</b>
-• BSOFT above ₹306.2 (vol 150k)
-• GRANULES above ₹847
-• ANTHEM above ₹1,086
+<b>✅ Buy only if</b>
+• Dips to ₹1,488–1,491
+• Green 5-min close above ₹1,488
+• IT stocks still above VWAP
 
-💡 Weak breadth: sit out, wait for a real breakout.
+<b>❌ Cancel if</b>
+• Not triggered by 12:30
+• Hits ₹1,504 before the dip
+• 5-min close below ₹1,484
+
+<b>💰 Risk vs reward</b>
+Max loss ≈ ₹616
+Reward 1.5× the risk
+
+<b>Why this stock</b>
+• IT sector +3%, 81% above VWAP
+• Bounced off VWAP, vol 2×
+• No results till 10 Dec
+
+<b>Skipped</b>
+• TECHM — MACD weak, 2nd IT
+• GAIL — rejected at 198.4
+• KPITTECH — ran past entry
+• ANTHEM — thin volume
+
+💡 Choppy market, IT-only rally. One IT bet, small size.
 
 <i>Educational analysis from market data, not SEBI-registered investment advice. Intraday trading is high risk; you place and manage any order yourself.</i>
