@@ -1,24 +1,13 @@
-🧪 <b>PAPER</b> · Nifty options
-⚪ <b>NO TRADE — 13:41 IST</b>
+🧪 <b>PAPER</b> · Nifty day report
 
-📈 Nifty 25,745 (+0.2%) · VIX 15.1
-🧱 Calls 25,800 · Puts 25,700
-PCR 0.96 · Max pain ~25,750 (est)
+<b>Today</b>
+No paper trades · P&amp;L ₹0
+5 checks, no plan passed
 
-<b>Why not</b>
-• Still pinned on VWAP 25,749
-• Both walls ~24m, 50 pts away
-• ATM CE 105 → 100 in 6 min
-• Stop 57 pts &gt; 52 pts to wall
-• Best R:R only 1:0.83
+<b>Last 20 days</b> (after costs)
+Trades 0 · Win rate n/a
+Net ₹0 · Profit factor n/a
+Not filled: 0
 
-💡 Implied 235 pts, real 119
-💡 Expiry tomorrow: −32%/day
-
-<b>Watch</b> (5-min close)
-• Down: below 25,677 on 40k+
-• Up: hold above 25,800
-
-📊 Paper record: 0 trades
-🔎 Next check: ~14:30 IST
+💡 No trades yet: nothing to judge
 <i>Paper trade for testing only, not SEBI-registered investment advice. Options trading is high risk.</i>
