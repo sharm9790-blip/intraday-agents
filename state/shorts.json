@@ -1,6 +1,29 @@
 {
- "date": "2026-12-04",
- "open": [],
+ "date": "2026-12-07",
+ "open": [
+  {
+   "symbol": "ANGELONE",
+   "yahoo": "ANGELONE.NS",
+   "price": 380.2,
+   "sl": 385.29,
+   "t1": 372.56,
+   "t2": 367.47,
+   "qty": 196,
+   "sector": "Financial Services",
+   "at": "10:34"
+  },
+  {
+   "symbol": "PREMIERENE",
+   "yahoo": "PREMIERENE.NS",
+   "price": 807.0,
+   "sl": 811.4,
+   "t1": 800.4,
+   "t2": 796.0,
+   "qty": 123,
+   "sector": "Capital Goods",
+   "at": "10:34"
+  }
+ ],
  "days": {
   "2026-11-16": [
    {
