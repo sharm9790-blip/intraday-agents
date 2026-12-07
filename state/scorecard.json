@@ -2370,5 +2370,137 @@
    "trail": 0,
    "targets": 1115
   }
+ },
+ {
+  "date": "2026-12-07",
+  "plans": [
+   {
+    "symbol": "HCLTECH",
+    "start": "11:40",
+    "rules_v": "2026-11-16",
+    "sector": "Information Technology",
+    "entry": 1489.0,
+    "qty": 67,
+    "sl": 1481.0,
+    "t1": 1504.0,
+    "t2": 1513.0,
+    "close": 1512.0,
+    "rules": {
+     "pnl": 0,
+     "steps": [
+      "ran up without the dip"
+     ]
+    },
+    "trail": {
+     "pnl": 0,
+     "steps": [
+      "ran up without the dip"
+     ]
+    },
+    "limit": {
+     "pnl": 0,
+     "steps": [
+      "never filled"
+     ]
+    },
+    "price_at_plan": 1495.4,
+    "targets": {
+     "cash": 100000,
+     "qty": 67,
+     "half": 33,
+     "rest": 34,
+     "pf1": 495,
+     "pf2": 816,
+     "total": 1311,
+     "t1_hit": true,
+     "t2_hit": true,
+     "entry_hit": false,
+     "high": 1516.3
+    },
+    "market": {
+     "pnl": 762,
+     "steps": [
+      "bought 1495.40",
+      "12:10 T1",
+      "13:30 T2"
+     ]
+    },
+    "lock": {
+     "pnl": 762,
+     "steps": [
+      "bought 1495.40",
+      "12:10 T1",
+      "12:45 SL to T1",
+      "13:30 T2"
+     ]
+    }
+   },
+   {
+    "symbol": "DRREDDY",
+    "start": "12:40",
+    "rules_v": "2026-11-16",
+    "sector": "Healthcare",
+    "entry": 1423.0,
+    "qty": 70,
+    "sl": 1416.0,
+    "t1": 1441.0,
+    "t2": 1450.0,
+    "close": 1437.0,
+    "rules": {
+     "pnl": 0,
+     "steps": [
+      "ran up without the dip"
+     ]
+    },
+    "trail": {
+     "pnl": 0,
+     "steps": [
+      "ran up without the dip"
+     ]
+    },
+    "limit": {
+     "pnl": 0,
+     "steps": [
+      "never filled"
+     ]
+    },
+    "price_at_plan": 1426.5,
+    "targets": {
+     "cash": 100000,
+     "qty": 70,
+     "half": 35,
+     "rest": 35,
+     "pf1": 630,
+     "pf2": 945,
+     "total": 1575,
+     "t1_hit": false,
+     "t2_hit": false,
+     "entry_hit": false,
+     "high": 1440.3
+    },
+    "market": {
+     "pnl": 594,
+     "steps": [
+      "bought 1426.50",
+      "15:00 time stop 1436.70"
+     ]
+    },
+    "lock": {
+     "pnl": 594,
+     "steps": [
+      "bought 1426.50",
+      "15:00 time stop 1436.70"
+     ]
+    }
+   }
+  ],
+  "totals": {
+   "rules": 0,
+   "limit": 0,
+   "market": 1356,
+   "lock": 1356,
+   "trail": 0,
+   "targets": 1311
+  }
  }
 ]
