@@ -1,123 +1,21 @@
 {
- "date": "2026-12-04",
- "verdict_id": "2026-12-04_1420",
- "live": [
-  {
-   "symbol": "BANKBARODA",
-   "vid": "2026-12-04_1114",
-   "plan": {
-    "symbol": "BANKBARODA",
-    "yahoo": "BANKBARODA.NS",
-    "name": "Bank of Baroda",
-    "side": "long",
-    "zone_low": 281.8,
-    "zone_high": 282.3,
-    "entry": 282.2,
-    "max_entry": 282.3,
-    "trigger_close_above": 281.8,
-    "sl": 279.8,
-    "t1": 288.5,
-    "t2": 289.8,
-    "qty": 354,
-    "atr5": 1.7,
-    "deadline": "12:45",
-    "cancel_if_high_reaches": 285.0,
-    "cancel_if_close_below": 279.5,
-    "exit_if_close_below_after_entry": 280.0,
-    "time_stop": "15:00",
-    "entry_type": "dip",
-    "confidence": 5,
-    "sector": "Banks",
-    "rules_v": "2026-11-16",
-    "start": "11:14"
-   },
-   "status": "cancelled",
-   "since": "11:14",
-   "paper_booked": 0
-  }
- ],
- "log": [
-  "11:13 BANKBARODA 284.05 VWAP \u20b9279.27 status waiting",
-  "11:35 BANKBARODA 284.20 VWAP \u20b9279.65 status waiting",
-  "11:38 BANKBARODA 283.75 VWAP \u20b9279.82 status waiting",
-  "12:34 BANKBARODA 283.80 VWAP \u20b9280.39 status waiting",
-  "12:38 BANKBARODA 284.80 VWAP \u20b9280.49 status waiting",
-  "12:39 BANKBARODA 284.95 VWAP \u20b9280.5 status waiting",
-  "13:34 BANKBARODA 285.10 VWAP \u20b9281.19 status cancelled",
-  "13:36 BANKBARODA 284.80 VWAP \u20b9281.25 status cancelled"
- ],
- "health": {
-  "ready": true,
-  "pinger": true,
-  "gap_09:42": true,
-  "gap_10:38": true,
-  "gap_11:13": true,
-  "gap_11:38": true,
-  "gap_12:39": true,
-  "gap_13:36": true,
-  "gap_14:20": true
- },
- "last_run": "16:58",
+ "date": "2026-12-07",
+ "verdict_id": null,
+ "live": [],
+ "log": [],
+ "health": {},
+ "last_run": "08:50",
  "taken": [],
  "trades": 0,
  "day_trades": 0,
- "nifty_id": "2026-12-04_1512_eod",
- "open_slots": [
-  "09:30",
-  "09:40"
- ],
- "ema_slots": [
-  "10:30",
-  "10:35",
-  "11:05",
-  "11:10",
-  "11:35",
-  "12:30",
-  "12:35",
-  "13:30",
-  "13:35"
- ],
+ "nifty_id": "2026-12-07_0850_pre",
+ "open_slots": [],
+ "ema_slots": [],
  "cues": [
   "pre"
  ],
  "pre_fired": [
   "pre"
  ],
- "fire_error": null,
- "pre_id": "2026-12-04_0856",
- "pre_done": {},
- "scan_slot": "14:15",
- "last_fire": "14:15",
- "fired_at": null,
- "verdicts": 7,
- "plans": [
-  {
-   "symbol": "BANKBARODA",
-   "yahoo": "BANKBARODA.NS",
-   "name": "Bank of Baroda",
-   "side": "long",
-   "zone_low": 281.8,
-   "zone_high": 282.3,
-   "entry": 282.2,
-   "max_entry": 282.3,
-   "trigger_close_above": 281.8,
-   "sl": 279.8,
-   "t1": 288.5,
-   "t2": 289.8,
-   "qty": 354,
-   "atr5": 1.7,
-   "deadline": "12:45",
-   "cancel_if_high_reaches": 285.0,
-   "cancel_if_close_below": 279.5,
-   "exit_if_close_below_after_entry": 280.0,
-   "time_stop": "15:00",
-   "entry_type": "dip",
-   "confidence": 5,
-   "sector": "Banks",
-   "rules_v": "2026-11-16",
-   "start": "11:14"
-  }
- ],
- "done_sent": true,
- "scorecard_sent": true
+ "fire_error": null
 }
