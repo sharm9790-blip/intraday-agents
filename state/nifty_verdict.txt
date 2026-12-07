@@ -1,20 +1,20 @@
 🧪 <b>PAPER</b> · Nifty options
-⚪ <b>NO TRADE — 09:34 IST</b>
+⚪ <b>NO TRADE — 10:34 IST</b>
 
-📈 Nifty 25,763 (+0.2%) · VIX 15.1
-🧱 Calls 26,000 · Puts 25,700
-PCR 0.97 · Max pain ~25,700 (est)
+📈 Nifty 25,748 (+0.2%) · VIX 15.1
+🧱 Calls 25,800 · Puts 25,700
+PCR 0.90 · Max pain ~25,750 (est)
 
 <b>Why not</b>
-• Inside range 25,688–25,789
+• Mid-range, right on VWAP
 • Calls and puts both being sold
 • Expiry tomorrow: fast decay
-• Breakout R:R only 1.3–1.5
-💡 Range so far: decay hurts
+• R:R now only 0.9–1.0
+💡 Range day: buyers lose to decay
 
 <b>Watch</b> (5-min close)
-• Up: above 25,820, then holds
-• Down: below 25,688
+• Up: above 25,820
+• Down: below 25,688, then holds
 
-🔎 Next check: ~10:32 IST
+🔎 Next check: ~11:32 IST
 <i>Paper trade for testing only, not SEBI-registered investment advice. Options trading is high risk.</i>
