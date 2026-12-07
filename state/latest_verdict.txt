@@ -1,14 +1,23 @@
-🔴 <b>NO TRADE — 14:20 scan</b>
-🕐 14:20 IST  ·  Confidence 9/10
+🔴 <b>NO TRADE — 10:40 IST</b>
+Choppy tape. Nifty +0.18%,
+only 32% stocks above VWAP.
 
-<pre>Stock       Why out
-VIKRAMSOLR  +5.4% chase, RR 0.9
-CANBK       T1 only 0.35 away
-PETRONET    unverified, RR 0.9</pre>
+<b>Looked at</b>
+<pre>₹      Stock     Net R:R
+BSOFT      0.75 (mkt)
+GRANULES   0.93
+ANTHEM     0.87</pre>
 
-Choppy market, late slot,
-entry cutoff 14:30.
+<b>Why not</b>
+• BSOFT +5.2%, volume faded
+• GRANULES: one block print
+• ANTHEM: RSI 74, thin volume
 
-💡 No trade clears net R:R 1.5 today.
+<b>Flips on 5-min close</b>
+• BSOFT above ₹306.2 (vol 150k)
+• GRANULES above ₹847
+• ANTHEM above ₹1,086
+
+💡 Weak breadth: sit out, wait for a real breakout.
 
 <i>Educational analysis from market data, not SEBI-registered investment advice. Intraday trading is high risk; you place and manage any order yourself.</i>

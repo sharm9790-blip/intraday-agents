@@ -1,24 +1,8 @@
 {
- "date": "2026-12-04",
+ "date": "2026-12-07",
  "symbols": {
-  "AXISBANK": "10:40 net R:R 1.27, up 2.8%, rejected at 1452.7, volume drying; flips on 5-min close >1459.5 on >300k vol",
-  "LICHSGFIN": "10:40 net R:R 1.64, capped by 620 call wall, call writing > put; flips on 5-min close >620.5 on >300k vol",
-  "RBLBANK": "13:36 up 4.6% chase, 410 call wall 2.26M OI, net R:R ~1.3, volume fading; flips on 5-min close >410.2 on vol>150k",
-  "BANKBARODA": "10:40 net R:R 1.33, at day high 281.55; flips on 5-min close >281.7 on >200k vol",
-  "ROLEXRINGS": "11:14 net R:R 1.5-2.0, thin, vol<2x; flips on 5-min close >192.5 on vol_x>2.5",
-  "SMSPHARMA": "11:14 net R:R ~1.3, rejecting day high; flips on 5-min close >519 on vol_x>2.5",
-  "PRESTIGE": "11:38 conf 5/10, net R:R <1 at market, 1.5% above VWAP, volume faded; flips on 5-min close >1806 on vol_x>1.5",
-  "HINDUNILVR": "11:38 day high 2224.8 rejected 3x, asks 65%, net R:R 0.7; flips on 5-min close >2226 on vol_x>1.5",
-  "HCLTECH": "11:38 up 3.7% fails no-chase, net R:R <0.9, IT sector weak",
-  "FLUOROCHEM": "12:40 chase net R:R 1.3, MACD neg, chemicals weak; flips on 5-min close >5152 with MACD hist >0 or hold 5100-5110",
-  "IDFCFIRSTB": "12:40 bank duplicate of BANKBARODA, flat, supply 87.84/88.65; flips on 5-min close >88.0 on volume",
-  "PNBHOUSING": "12:40 RBI hike hurts NBFC, stalling; flips on 5-min close >1187 on volume",
-  "CANBK": "14:20 T1 PDH only 0.35 away, net R:R ~0.2; flips on 5-min close >131.2 on volume",
-  "UNIONBANK": "13:36 on VWAP, no momentum",
-  "PNB": "13:36 150 call wall, R:R ~0.5",
-  "FEDERALBNK": "13:36 light volume, R:R ~1",
-  "DCBBANK": "13:36 R:R 0.85, +2.9%",
-  "VIKRAMSOLR": "14:20 up 5.4% chase, T1=day high, net R:R ~0.9; flips on 5-min close >150.9 on vol_x>2",
-  "PETRONET": "14:20 unverified, net R:R <1; flips on 5-min close >340.3 with data"
+  "BSOFT": "10:40 weak-day (32% above VWAP) no dip plans; net R:R 0.75 at market, volume faded; flips on 5-min close >306.2 on vol>150k",
+  "GRANULES": "10:40 net R:R 0.93, 12.5x vol is one block print; flips on 5-min close >847 on real volume",
+  "ANTHEM": "10:40 net R:R 0.87, 52w high RSI 74, volume collapsed; flips on 5-min close >1086 on volume"
  }
 }
