@@ -3,10 +3,12 @@
  "symbols": {
   "BSOFT": "10:40 weak-day (32% above VWAP) no dip plans; net R:R 0.75 at market, volume faded; flips on 5-min close >306.2 on vol>150k",
   "GRANULES": "10:40 net R:R 0.93, 12.5x vol is one block print; flips on 5-min close >847 on real volume",
-  "ANTHEM": "10:40 net R:R 0.87, 52w high RSI 74, volume collapsed; flips on 5-min close >1086 on volume",
-  "TECHM": "11:40 2nd IT name, MACD divergence, fading volume; flips on 5-min close >957.7 on volume",
+  "ANTHEM": "12:40 net R:R 1.2, volume dead; flips on 5-min close >1094.2 on vol>25k",
+  "TECHM": "12:40 2nd IT name, fading volume; flips on 5-min close >964.2 on vol>150k",
   "GAIL": "11:40 triple rejection 198.3-198.5, block prints, 67% asks; flips on 5-min close >198.5 on real volume",
   "KPITTECH": "11:40 ran to 549 past entry, 550 call wall; flips on 5-min close >550.5 on volume",
-  "TATAELXSI": "11:40 +8% RSI 72 overextended"
+  "TATAELXSI": "11:40 +8% RSI 72 overextended",
+  "ACUTAAS": "12:40 spiked to 4318, chase net R:R 0.3, thin; flips on 5-min close >4320 on vol>=30k",
+  "LTM": "12:40 pinned at 4500 call wall, net R:R 0.95; flips on 5-min close >4515 on vol>20k"
  }
 }

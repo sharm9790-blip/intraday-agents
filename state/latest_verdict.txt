@@ -1,48 +1,48 @@
-🟢 <b>GO — HCLTECH</b>
-🕐 11:40 IST  ·  Confidence 6/10
+🟢 <b>GO — DRREDDY</b>
+🕐 12:40 IST  ·  Confidence 6/10
 
-📥 Buy  <b>₹1,489</b>  (max ₹1,492)
+📥 Buy  <b>₹1,423</b>  (max ₹1,424)
 ⏳ <b>Wait for dip</b>
-🛑 Stop loss  <b>₹1,481</b>
-🎯 Target 1  <b>₹1,504</b>  (sell half)
-🎯 Target 2  <b>₹1,513</b>
-📦 Qty  <b>67</b> shares
+🛑 Stop loss  <b>₹1,416</b>
+🎯 Target 1  <b>₹1,441</b>  (sell half)
+🎯 Target 2  <b>₹1,450</b>
+📦 Qty  <b>70</b> shares
 
 ⚡ <b>HIGH CONFIDENCE 6/10</b>
 📝 <b>Draft order</b> (you place it)
 ⏳ <b>Don't place the buy yet</b>
 Wait for 🔔 BUY TRIGGER (green
-5-min close above ₹1,488)
-Then: Qty <code>67</code> · Limit <code>1492</code>
-SL-M trigger  <code>1481</code>
-Sell half  <code>33</code> @ <code>1504</code>
-📲 INDmoney: search <code>HCLTECH</code>
+5-min close above 1,421.5)
+Then: Qty <code>70</code> · Limit <code>1424</code>
+SL-M trigger  <code>1416</code>
+Sell half  <code>35</code> @ <code>1441</code>
+📲 INDmoney: search <code>DRREDDY</code>
 
 <b>✅ Buy only if</b>
-• Dips to ₹1,488–1,491
-• Green 5-min close above ₹1,488
-• IT stocks still above VWAP
+• Dips to ₹1,421.5–1,424
+• Green 5-min close above VWAP
+• Not a green bar under 10k vol
 
 <b>❌ Cancel if</b>
-• Not triggered by 12:30
-• Hits ₹1,504 before the dip
-• 5-min close below ₹1,484
+• Not triggered by 14:00
+• Hits ₹1,434 before the dip
+• 5-min close below ₹1,420
 
 <b>💰 Risk vs reward</b>
-Max loss ≈ ₹616
-Reward 1.5× the risk
+Max loss ≈ ₹570
+Profit ≈ ₹1,260 (T1) · ₹1,890 (T2)
+Reward 2.1× the risk
 
 <b>Why this stock</b>
-• IT sector +3%, 81% above VWAP
-• Bounced off VWAP, vol 2×
-• No results till 10 Dec
+• USFDA nod, 2 biosimilars
+• Above VWAP, +3.1% on day
+• Pharma sector green
 
 <b>Skipped</b>
-• TECHM — MACD weak, 2nd IT
-• GAIL — rejected at 198.4
-• KPITTECH — ran past entry
-• ANTHEM — thin volume
+• ACUTAAS — spiked, chase fails
+• TECHM — fading volume
+• ANTHEM — R:R 1.2
+• LTM — 4500 call wall
 
-💡 Choppy market, IT-only rally. One IT bet, small size.
-
-<i>Educational analysis from market data, not SEBI-registered investment advice. Intraday trading is high risk; you place and manage any order yourself.</i>
+📡 Watcher checks every 5 min
+<i>Analysis only, not advice. You place orders yourself.</i>
