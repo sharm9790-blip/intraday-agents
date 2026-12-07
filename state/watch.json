@@ -1,6 +1,6 @@
 {
  "date": "2026-12-07",
- "verdict_id": "2026-12-07_1240",
+ "verdict_id": "2026-12-07_1349",
  "live": [
   {
    "symbol": "HCLTECH",
@@ -73,7 +73,8 @@
   "11:39 HCLTECH 1494.50 VWAP \u20b91,478.98 status waiting",
   "12:35 HCLTECH 1505.50 VWAP \u20b91,485.05 status cancelled",
   "12:39 DRREDDY 1426.10 VWAP \u20b91,421.69 status waiting",
-  "13:42 DRREDDY 1428.90 VWAP \u20b91,422.81 status waiting"
+  "13:42 DRREDDY 1428.90 VWAP \u20b91,422.81 status waiting",
+  "13:45 DRREDDY 1429.50 VWAP \u20b91,422.88 status waiting"
  ],
  "health": {
   "pinger": true,
@@ -83,7 +84,7 @@
   "gap_11:39": true,
   "gap_12:39": true
  },
- "last_run": "13:42",
+ "last_run": "13:45",
  "taken": [],
  "trades": 0,
  "day_trades": 0,
@@ -97,7 +98,8 @@
   "11:30",
   "11:35",
   "12:35",
-  "13:40"
+  "13:40",
+  "13:45"
  ],
  "cues": [
   "pre"
@@ -108,10 +110,10 @@
  "fire_error": null,
  "pre_id": "2026-12-07_0902",
  "pre_done": {},
- "scan_slot": "13:30",
- "last_fire": "13:30",
- "fired_at": "13:42",
- "verdicts": 3,
+ "scan_slot": "13:45",
+ "last_fire": "13:45",
+ "fired_at": "13:45",
+ "verdicts": 4,
  "plans": [
   {
    "symbol": "HCLTECH",
