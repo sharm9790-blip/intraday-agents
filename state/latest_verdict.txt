@@ -1,48 +1,18 @@
-🟢 <b>GO — DRREDDY</b>
-🕐 12:40 IST  ·  Confidence 6/10
+<b>🔎 Scan 13:45 — NO TRADE</b>
 
-📥 Buy  <b>₹1,423</b>  (max ₹1,424)
-⏳ <b>Wait for dip</b>
-🛑 Stop loss  <b>₹1,416</b>
-🎯 Target 1  <b>₹1,441</b>  (sell half)
-🎯 Target 2  <b>₹1,450</b>
-📦 Qty  <b>70</b> shares
+Bull: no setup at 6/10.
+Bear: rejects all ideas.
 
-⚡ <b>HIGH CONFIDENCE 6/10</b>
-📝 <b>Draft order</b> (you place it)
-⏳ <b>Don't place the buy yet</b>
-Wait for 🔔 BUY TRIGGER (green
-5-min close above 1,421.5)
-Then: Qty <code>70</code> · Limit <code>1424</code>
-SL-M trigger  <code>1416</code>
-Sell half  <code>35</code> @ <code>1441</code>
-📲 INDmoney: search <code>DRREDDY</code>
+❌ <b>ACUTAAS</b>
+Chase, volume fading, R:R ~1.0
 
-<b>✅ Buy only if</b>
-• Dips to ₹1,421.5–1,424
-• Green 5-min close above VWAP
-• Not a green bar under 10k vol
+❌ <b>SYNGENE</b>
+Net R:R 0.7, +4.4% already
 
-<b>❌ Cancel if</b>
-• Not triggered by 14:00
-• Hits ₹1,434 before the dip
-• 5-min close below ₹1,420
+❌ <b>WOCKPHARMA</b>
+Net R:R 0.67, rejected at high
 
-<b>💰 Risk vs reward</b>
-Max loss ≈ ₹570
-Profit ≈ ₹1,260 (T1) · ₹1,890 (T2)
-Reward 2.1× the risk
+⏳ DRREDDY plan still waiting.
+Market choppy, Nifty +0.18%.
 
-<b>Why this stock</b>
-• USFDA nod, 2 biosimilars
-• Above VWAP, +3.1% on day
-• Pharma sector green
-
-<b>Skipped</b>
-• ACUTAAS — spiked, chase fails
-• TECHM — fading volume
-• ANTHEM — R:R 1.2
-• LTM — 4500 call wall
-
-📡 Watcher checks every 5 min
-<i>Analysis only, not advice. You place orders yourself.</i>
+<i>Educational analysis from market data, not SEBI-registered investment advice. Intraday trading is high risk; you place and manage any order yourself.</i>

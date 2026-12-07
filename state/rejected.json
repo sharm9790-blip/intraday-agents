@@ -8,7 +8,9 @@
   "GAIL": "11:40 triple rejection 198.3-198.5, block prints, 67% asks; flips on 5-min close >198.5 on real volume",
   "KPITTECH": "11:40 ran to 549 past entry, 550 call wall; flips on 5-min close >550.5 on volume",
   "TATAELXSI": "11:40 +8% RSI 72 overextended",
-  "ACUTAAS": "12:40 spiked to 4318, chase net R:R 0.3, thin; flips on 5-min close >4320 on vol>=30k",
-  "LTM": "12:40 pinned at 4500 call wall, net R:R 0.95; flips on 5-min close >4515 on vol>20k"
+  "ACUTAAS": "13:45 +3.6% chase ~1.5% above VWAP, volume fading, net R:R ~1.0; flips on 5-min close >4338 on vol>30k",
+  "LTM": "12:40 pinned at 4500 call wall, net R:R 0.95; flips on 5-min close >4515 on vol>20k",
+  "SYNGENE": "13:45 net R:R 0.7, +4.4% day, flat MACD, same sector as live DRREDDY; flips on 5-min close >472 on vol>40k",
+  "WOCKPHARMA": "13:45 net R:R 0.67, rejected at 52w high 2596, MACD negative; flips on 5-min close >2550 on vol>60k"
  }
 }
