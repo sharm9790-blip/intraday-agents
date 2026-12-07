@@ -1,15 +1,30 @@
-🧪 <b>PAPER</b> · Nifty day report
+🧪 <b>PAPER</b> · Nifty premarket
+🌍 US: S&amp;P −1.5%, Nasdaq −2.4%
+Nikkei −0.3% · Kospi −1.4%
+GIFT Nifty +0.2% · VIX 15.0 (Fri)
+📅 No big India event today
+⚠️ Weekly expiry tomorrow (8 Dec)
+Fed decision Wed · US CPI Thu
 
-<b>Today</b>
-<pre>Contract   Result      P&amp;L
-—          No trade        0</pre>
-5 runs, all NO TRADE (tight range
-25,668–25,737, failed breakout)
+<pre>Level        Nifty
+Call wall    26,000
+Yday high    25,803
+Near calls   25,800
+Yday close   25,699
+Near puts    25,500
+Yday low     25,457
+Put floor    25,000</pre>
+PCR 0.91 · Max pain ~25,700
+(Friday's chain; yday = Fri 4 Dec)
 
-<b>Last 20 days</b> (after costs)
-Trades 0 · Win rate n/a
-Net ₹0 · Profit factor n/a
-Not filled: 0
+<b>Watch</b> (5-min close)
+• Up: above 25,820
+• Down: below 25,600
+• Between: range, decay hurts
 
-💡 No paper trades yet: too early
+💡 Bias: neutral, wait for 09:30
+Gap est. +30 to +70, may fade
+ℹ️ cues.json was old (4 Dec);
+global cues are from news sites
+
 <i>Paper trade for testing only, not SEBI-registered investment advice. Options trading is high risk.</i>
