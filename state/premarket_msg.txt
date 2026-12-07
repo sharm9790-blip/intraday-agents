@@ -1,18 +1,20 @@
-🌅 <b>PREMARKET WATCHLIST · 08:57</b>
+🌅 <b>PREMARKET WATCHLIST · 09:02</b>
 
-🌍 US flat · Asia weak
-Kospi -1% · Brent -3.7%
-📅 RBI policy 10:00 (hike seen)
+🌍 US down (Nasdaq -2.4%)
+Crude +1.3% · INR weaker
+📅 RBI hiked 50bp on Fri
 
 <b>Watchlist: none</b>
 5 breakouts checked, all fail
-the event-day R:R ≥ 2.0 rule
-(walls close above, R:R ~1.0).
+net R:R 1.5 (about 0.75–0.95).
+Gap-down risk at the open.
 
 <b>Flip levels</b>
-• MANKIND — close &gt; 2800
-• AUROPHARMA — close &gt; 1900
-• SONACOMS — dip holds 950
+• AXISBANK — close &gt; 1463, holds
+• HCLTECH — close &gt; 1469
+• OBEROIRLTY — close &gt; 1950
+
+💡 Risk-off open: wait, no chasing.
 
 Final check follows ~09:08.
 <i>Analysis only, not advice. You place orders yourself.</i>
