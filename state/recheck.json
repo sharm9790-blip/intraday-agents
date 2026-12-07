@@ -1,19 +1,4 @@
 {
  "date": "2026-12-07",
- "symbols": {
-  "ANTHEM": {
-   "at": "11:05",
-   "rejected_at": "10:40",
-   "level": 1086.0,
-   "kind": "flip level",
-   "close": 1089.5
-  },
-  "TECHM": {
-   "at": "12:00",
-   "rejected_at": "11:40",
-   "level": 957.7,
-   "kind": "flip level",
-   "close": 963.0
-  }
- }
+ "symbols": {}
 }

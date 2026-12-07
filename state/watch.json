@@ -1,6 +1,6 @@
 {
  "date": "2026-12-07",
- "verdict_id": "2026-12-07_1140",
+ "verdict_id": "2026-12-07_1240",
  "live": [
   {
    "symbol": "HCLTECH",
@@ -34,11 +34,45 @@
    "status": "cancelled",
    "since": "11:40",
    "paper_booked": 0
+  },
+  {
+   "symbol": "DRREDDY",
+   "vid": "2026-12-07_1240",
+   "plan": {
+    "symbol": "DRREDDY",
+    "yahoo": "DRREDDY.NS",
+    "name": "Dr Reddys Laboratories",
+    "side": "long",
+    "zone_low": 1421.5,
+    "zone_high": 1424.0,
+    "entry": 1423.0,
+    "max_entry": 1424.0,
+    "trigger_close_above": 1421.5,
+    "sl": 1416.0,
+    "t1": 1441.0,
+    "t2": 1450.0,
+    "qty": 70,
+    "deadline": "14:00",
+    "cancel_if_high_reaches": 1434.0,
+    "cancel_if_close_below": 1420.0,
+    "exit_if_close_below_after_entry": 1419.0,
+    "time_stop": "15:00",
+    "entry_type": "dip",
+    "confidence": 6,
+    "atr5": 3.67,
+    "sector": "Healthcare",
+    "rules_v": "2026-11-16",
+    "start": "12:40"
+   },
+   "status": "waiting",
+   "since": "12:40",
+   "paper_booked": 0
   }
  ],
  "log": [
   "11:39 HCLTECH 1494.50 VWAP \u20b91,478.98 status waiting",
-  "12:35 HCLTECH 1505.50 VWAP \u20b91,485.05 status cancelled"
+  "12:35 HCLTECH 1505.50 VWAP \u20b91,485.05 status cancelled",
+  "12:39 DRREDDY 1426.10 VWAP \u20b91,421.69 status waiting"
  ],
  "health": {
   "pinger": true,
@@ -47,7 +81,7 @@
   "gap_10:38": true,
   "gap_11:39": true
  },
- "last_run": "12:35",
+ "last_run": "12:39",
  "taken": [],
  "trades": 0,
  "day_trades": 0,
@@ -74,7 +108,7 @@
  "scan_slot": "12:30",
  "last_fire": "12:30",
  "fired_at": "12:35",
- "verdicts": 2,
+ "verdicts": 3,
  "plans": [
   {
    "symbol": "HCLTECH",
@@ -101,6 +135,32 @@
    "sector": "Information Technology",
    "rules_v": "2026-11-16",
    "start": "11:40"
+  },
+  {
+   "symbol": "DRREDDY",
+   "yahoo": "DRREDDY.NS",
+   "name": "Dr Reddys Laboratories",
+   "side": "long",
+   "zone_low": 1421.5,
+   "zone_high": 1424.0,
+   "entry": 1423.0,
+   "max_entry": 1424.0,
+   "trigger_close_above": 1421.5,
+   "sl": 1416.0,
+   "t1": 1441.0,
+   "t2": 1450.0,
+   "qty": 70,
+   "deadline": "14:00",
+   "cancel_if_high_reaches": 1434.0,
+   "cancel_if_close_below": 1420.0,
+   "exit_if_close_below_after_entry": 1419.0,
+   "time_stop": "15:00",
+   "entry_type": "dip",
+   "confidence": 6,
+   "atr5": 3.67,
+   "sector": "Healthcare",
+   "rules_v": "2026-11-16",
+   "start": "12:40"
   }
  ]
 }
