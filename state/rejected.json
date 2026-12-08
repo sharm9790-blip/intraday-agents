@@ -3,6 +3,10 @@
  "symbols": {
   "GODREJPROP": "10:37 +3.9% past no-chase, net R:R 1.4 after costs, T1 = 09:20 day-high supply; flips on 5-min close >1879 on real volume",
   "ASIANPAINT": "10:37 +3.05% RSI 78 no dip, net R:R 1.4; flips on 5-min close >2638 on vol>35k",
-  "BEML": "10:37 +5% triple rejection 2597-2607 at 52w high, no catalyst; flips on 5-min close >2608 on vol>100k"
+  "BEML": "10:37 +5% triple rejection 2597-2607 at 52w high, no catalyst; flips on 5-min close >2608 on vol>100k",
+  "ATHERENERG": "11:41 +4.5% no-chase, 2nd Auto, net R:R ~1.5, call wall 2100; flips on 5-min close >2042 on vol>=2x",
+  "FIRSTCRY": "11:41 late spike RSI 71, T1 172 untested supply; flips on 5-min close >172.2 on vol>=2x",
+  "AARTIDRUGS": "11:41 +4.2% net R:R 1.3; flips on 5-min close >535.5 on vol>=2x",
+  "MAHABANK": "11:41 net R:R 1.25, banks weak, offer-heavy"
  }
 }
