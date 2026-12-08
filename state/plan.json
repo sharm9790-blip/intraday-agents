@@ -1,10 +1,32 @@
 {
  "date": "2026-12-08",
- "verdict_id": "2026-12-08_1238",
- "go_count": 1,
+ "verdict_id": "2026-12-08_1338",
+ "go_count": 2,
  "connectors": {
   "indmoney": true,
   "investsights": true
  },
- "plan": null
+ "plan": {
+  "symbol": "SRF",
+  "yahoo": "SRF.NS",
+  "name": "SRF",
+  "side": "long",
+  "entry_type": "dip",
+  "confidence": 5,
+  "zone_low": 2729,
+  "zone_high": 2738,
+  "entry": 2735,
+  "max_entry": 2738,
+  "trigger_close_above": 2732,
+  "sl": 2721,
+  "t1": 2778,
+  "t2": 2800,
+  "qty": 36,
+  "atr5": 6.74,
+  "deadline": "14:30",
+  "cancel_if_high_reaches": 2760,
+  "cancel_if_close_below": 2722,
+  "exit_if_close_below_after_entry": 2725,
+  "time_stop": "15:00"
+ }
 }

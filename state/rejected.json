@@ -8,7 +8,8 @@
   "FIRSTCRY": "11:41 late spike RSI 71, T1 172 untested supply; flips on 5-min close >172.2 on vol>=2x",
   "AARTIDRUGS": "12:37 +5.4% no-chase, 3 rejections at 542.7, net R:R ~1.1; flips on 5-min close >543.2 on vol>=40k",
   "MAHABANK": "11:41 net R:R 1.25, banks weak, offer-heavy",
-  "JINDALSTEL": "12:37 net R:R ~1.0, call walls 1160/1180, metals weak, pledge-surveillance item; flips on 5-min close >1141.5 on vol>=1.5x",
-  "HCLTECH": "12:37 chase, net R:R 0.87, call walls 1560/1600; flips on 5-min close >1560 on volume"
+  "JINDALSTEL": "13:38 failed 12:40 day-high test, volume dead, net R:R ~1.2 at 1157 wall; flips on 5-min close >1145.5 on vol>=40k",
+  "HCLTECH": "12:37 chase, net R:R 0.87, call walls 1560/1600; flips on 5-min close >1560 on volume",
+  "GOKEX": "13:38 one-candle spike, fading vol, ask-heavy, net R:R 1.48; flips on 5-min close >806 on vol>=2x after hold of 800.5"
  }
 }
