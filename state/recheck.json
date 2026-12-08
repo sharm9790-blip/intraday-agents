@@ -1,12 +1,4 @@
 {
  "date": "2026-12-08",
- "symbols": {
-  "AARTIDRUGS": {
-   "at": "11:45",
-   "rejected_at": "11:41",
-   "level": 535.5,
-   "kind": "flip level",
-   "close": 541.2
-  }
- }
+ "symbols": {}
 }

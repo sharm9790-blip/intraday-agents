@@ -1,6 +1,6 @@
 {
  "date": "2026-12-08",
- "verdict_id": "2026-12-08_1141",
+ "verdict_id": "2026-12-08_1238",
  "live": [
   {
    "symbol": "HEROMOTOCO",
@@ -43,7 +43,8 @@
   "10:38 HEROMOTOCO 5571.50 VWAP \u20b95,519.76 status waiting",
   "11:33 HEROMOTOCO 5582.50 VWAP \u20b95,533.28 status in_zone",
   "11:37 HEROMOTOCO 5575.00 VWAP \u20b95,533.79 status in_zone",
-  "12:33 HEROMOTOCO 5578.00 VWAP \u20b95,541.29 status in_zone"
+  "12:33 HEROMOTOCO 5578.00 VWAP \u20b95,541.29 status in_zone",
+  "12:37 HEROMOTOCO 5571.00 VWAP \u20b95,541.52 status in_zone"
  ],
  "health": {
   "ready": true,
@@ -51,7 +52,7 @@
   "gap_10:38": true,
   "gap_11:37": true
  },
- "last_run": "12:33",
+ "last_run": "12:37",
  "taken": [],
  "trades": 0,
  "day_trades": 0,
@@ -64,7 +65,8 @@
   "10:35",
   "11:30",
   "11:35",
-  "12:30"
+  "12:30",
+  "12:35"
  ],
  "cues": [
   "pre"
@@ -78,7 +80,7 @@
  "scan_slot": "12:30",
  "last_fire": "12:30",
  "fired_at": "12:33",
- "verdicts": 2,
+ "verdicts": 3,
  "plans": [
   {
    "symbol": "HEROMOTOCO",
