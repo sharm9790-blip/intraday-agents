@@ -1,21 +1,21 @@
-⚪ <b>NO TRADE — 11:41 IST</b>
+⚪ <b>NO TRADE — 12:38 IST</b>
 
-📈 Nifty +1.1%  ·  trend day
-Only 46% of stocks above VWAP
-🚗 Hero plan still live
+📈 Nifty +0.8%  ·  choppy day
+Only 35% of stocks above VWAP
+🚗 Hero plan live, missed
 
 <b>Why nothing passed</b>
 <pre>Stock      R:R  Reason
-ATHERENERG 1.5  +4.5%, 2nd auto
-FIRSTCRY   2.2  late spike, RSI71
-AARTIDRUGS 1.3  net R:R &lt; 1.5
-MAHABANK   1.25 weak banks</pre>
-💡 Runners already up 3-4%, no dips
+AARTIDRUGS 1.1  3 fails at 542.7
+JINDALSTEL 1.0  call wall 1160
+HCLTECH    0.9  chase, 1560 wall</pre>
+
+💡 Thin breadth, net R:R under 1.5
 
 <b>Flips on 5-min close above</b>
-• ATHERENERG ₹2,042
-• FIRSTCRY ₹172.2
-• AARTIDRUGS ₹535.5
+• AARTIDRUGS ₹543.2 (vol 40k+)
+• JINDALSTEL ₹1,141.5
+• HCLTECH ₹1,560
 
-🔎 Next scan: 11:45 IST
+🔎 Next scan: 12:45 IST
 <i>Analysis only, not advice. You place orders yourself.</i>
