@@ -1,17 +1,18 @@
 🧪 <b>PAPER</b> · Nifty options
-⚪ <b>NO TRADE — 11:33 IST</b>
+⚪ <b>NO TRADE — 12:33 IST</b>
 
-📈 Nifty 26,140 (+0.8%) · VIX 14.5
-🧱 Calls 26,200 · Puts 26,000
-PCR 1.66 · Max pain ~26,100
+📈 Nifty 26,041 (+0.5%) · VIX 14.5
+🧱 Calls 26,100 · Puts 26,000
+PCR 1.16 · Max pain ~26,000
 
 <b>Why not</b>
 • Weekly expiry today (rule)
-• Net R:R only 0.7 after decay
-• Call walls 26,150 and 26,200
-• Decay ~₹12/hour on an ₹87 CE
-💡 Up-move is real, but no paper
-trades for the rest of today
+• Back near VWAP, 100 off high
+• Call wall at 26,100 caps a CE
+• Put floor at 26,000 blocks a PE
+• Net R:R only 0.4 after decay
+💡 Stuck in a range: buyers lose
+to decay
 
 🔎 Next setup: Wed 9 Dec
 <i>Paper trade for testing only, not SEBI-registered investment advice. Options trading is high risk.</i>
