@@ -1,10 +1,32 @@
 {
- "date": "2026-12-07",
- "verdict_id": "2026-12-07_1349",
- "go_count": 2,
+ "date": "2026-12-08",
+ "verdict_id": "2026-12-08_1037",
+ "go_count": 1,
  "connectors": {
   "indmoney": true,
-  "investsights": null
+  "investsights": true
  },
- "plan": null
+ "plan": {
+  "symbol": "HEROMOTOCO",
+  "yahoo": "HEROMOTOCO.NS",
+  "name": "Hero MotoCorp",
+  "side": "long",
+  "entry_type": "dip",
+  "confidence": 6,
+  "zone_low": 5532,
+  "zone_high": 5548,
+  "entry": 5540,
+  "max_entry": 5548,
+  "trigger_close_above": 5537,
+  "sl": 5503,
+  "t1": 5610,
+  "t2": 5680,
+  "qty": 18,
+  "atr5": 26.1,
+  "deadline": "12:00",
+  "cancel_if_high_reaches": 5595,
+  "cancel_if_close_below": 5512,
+  "exit_if_close_below_after_entry": 5515,
+  "time_stop": "15:00"
+ }
 }

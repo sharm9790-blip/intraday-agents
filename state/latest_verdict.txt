@@ -1,18 +1,50 @@
-<b>🔎 Scan 13:45 — NO TRADE</b>
+🟢 <b>GO — HEROMOTOCO</b>
+🕐 10:37 IST  ·  Confidence 6/10
 
-Bull: no setup at 6/10.
-Bear: rejects all ideas.
+📥 Buy  <b>₹5,540</b>  (max ₹5,548)
+⏳ <b>Wait for dip</b>
+🛑 Stop loss  <b>₹5,503</b>
+🎯 Target 1  <b>₹5,610</b>  (sell half)
+🎯 Target 2  <b>₹5,680</b>
+📦 Qty  <b>18</b> shares
 
-❌ <b>ACUTAAS</b>
-Chase, volume fading, R:R ~1.0
+⚡ <b>HIGH CONFIDENCE 6/10</b>
+📝 <b>Draft order</b> (you place it)
+⏳ <b>Don't place the buy yet</b>
+Wait for 🔔 BUY TRIGGER (green
+5-min close back above 5537)
+Then: Qty <code>18</code> · Limit <code>5548</code>
+SL-M trigger  <code>5503</code>
+Sell half  <code>9</code> @ <code>5610</code>
+📲 INDmoney: search <code>HEROMOTOCO</code>
 
-❌ <b>SYNGENE</b>
-Net R:R 0.7, +4.4% already
+<b>✅ Buy only if</b>
+• Dips to ₹5,532–5,548
+• Green 5-min close above ₹5,537
+• Volume ≥ 15k on that candle
 
-❌ <b>WOCKPHARMA</b>
-Net R:R 0.67, rejected at high
+<b>❌ Cancel if</b>
+• Not triggered by 12:00
+• Hits ₹5,595 before the dip
+• 5-min close below ₹5,512
 
-⏳ DRREDDY plan still waiting.
-Market choppy, Nifty +0.18%.
+<b>💰 Risk vs reward</b>
+Max loss ≈ ₹750
+Profit ≈ ₹1,190 (T1)
+Reward 1.6× the risk
 
-<i>Educational analysis from market data, not SEBI-registered investment advice. Intraday trading is high risk; you place and manage any order yourself.</i>
+<b>Why this stock</b>
+• Auto sector +1.6%, trend day
+• Above VWAP, EMAs stacked
+• Puts written, floor ₹5,300
+
+<b>Skipped</b>
+• GODREJPROP — R:R 1.4, chased
+• ASIANPAINT — RSI 78, no dip
+• BEML — +5%, rejected at high
+
+⚠️ US fell overnight, volume fading
+💡 Dip entry only; no chase.
+
+📡 Watcher checks every 5 min
+<i>Educational analysis, not SEBI-registered advice. Intraday is high risk; you place orders yourself.</i>

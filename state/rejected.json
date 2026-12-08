@@ -1,16 +1,8 @@
 {
- "date": "2026-12-07",
+ "date": "2026-12-08",
  "symbols": {
-  "BSOFT": "10:40 weak-day (32% above VWAP) no dip plans; net R:R 0.75 at market, volume faded; flips on 5-min close >306.2 on vol>150k",
-  "GRANULES": "10:40 net R:R 0.93, 12.5x vol is one block print; flips on 5-min close >847 on real volume",
-  "ANTHEM": "12:40 net R:R 1.2, volume dead; flips on 5-min close >1094.2 on vol>25k",
-  "TECHM": "12:40 2nd IT name, fading volume; flips on 5-min close >964.2 on vol>150k",
-  "GAIL": "11:40 triple rejection 198.3-198.5, block prints, 67% asks; flips on 5-min close >198.5 on real volume",
-  "KPITTECH": "11:40 ran to 549 past entry, 550 call wall; flips on 5-min close >550.5 on volume",
-  "TATAELXSI": "11:40 +8% RSI 72 overextended",
-  "ACUTAAS": "13:45 +3.6% chase ~1.5% above VWAP, volume fading, net R:R ~1.0; flips on 5-min close >4338 on vol>30k",
-  "LTM": "12:40 pinned at 4500 call wall, net R:R 0.95; flips on 5-min close >4515 on vol>20k",
-  "SYNGENE": "13:45 net R:R 0.7, +4.4% day, flat MACD, same sector as live DRREDDY; flips on 5-min close >472 on vol>40k",
-  "WOCKPHARMA": "13:45 net R:R 0.67, rejected at 52w high 2596, MACD negative; flips on 5-min close >2550 on vol>60k"
+  "GODREJPROP": "10:37 +3.9% past no-chase, net R:R 1.4 after costs, T1 = 09:20 day-high supply; flips on 5-min close >1879 on real volume",
+  "ASIANPAINT": "10:37 +3.05% RSI 78 no dip, net R:R 1.4; flips on 5-min close >2638 on vol>35k",
+  "BEML": "10:37 +5% triple rejection 2597-2607 at 52w high, no catalyst; flips on 5-min close >2608 on vol>100k"
  }
 }
