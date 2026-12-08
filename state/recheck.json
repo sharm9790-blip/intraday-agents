@@ -1,4 +1,12 @@
 {
  "date": "2026-12-08",
- "symbols": {}
+ "symbols": {
+  "JINDALSTEL": {
+   "at": "13:00",
+   "rejected_at": "12:37",
+   "level": 1141.5,
+   "kind": "flip level",
+   "close": 1143.8
+  }
+ }
 }
