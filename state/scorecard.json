@@ -2502,5 +2502,138 @@
    "trail": 0,
    "targets": 1311
   }
+ },
+ {
+  "date": "2026-12-08",
+  "plans": [
+   {
+    "symbol": "HEROMOTOCO",
+    "start": "10:37",
+    "rules_v": "2026-11-16",
+    "sector": "Automobile and Auto Components",
+    "entry": 5540,
+    "qty": 18,
+    "sl": 5503,
+    "t1": 5610,
+    "t2": 5680,
+    "close": 5575.0,
+    "rules": {
+     "pnl": -93,
+     "steps": [
+      "15:00 time stop 5541.50"
+     ],
+     "bought": true
+    },
+    "trail": {
+     "pnl": -93,
+     "steps": [
+      "15:00 time stop 5541.50"
+     ]
+    },
+    "limit": {
+     "pnl": -93,
+     "steps": [
+      "10:40 filled",
+      "15:00 time stop 5541.50"
+     ]
+    },
+    "price_at_plan": 5566.5,
+    "targets": {
+     "cash": 100000,
+     "qty": 18,
+     "half": 9,
+     "rest": 9,
+     "pf1": 630,
+     "pf2": 1260,
+     "total": 1890,
+     "t1_hit": false,
+     "t2_hit": false,
+     "entry_hit": true,
+     "high": 5598.5
+    },
+    "market": {
+     "pnl": -570,
+     "steps": [
+      "bought 5566.50",
+      "15:00 time stop 5541.50"
+     ]
+    },
+    "lock": {
+     "pnl": -570,
+     "steps": [
+      "bought 5566.50",
+      "15:00 time stop 5541.50"
+     ]
+    }
+   },
+   {
+    "symbol": "SRF",
+    "start": "13:38",
+    "rules_v": "2026-11-16",
+    "sector": "Chemicals",
+    "entry": 2735,
+    "qty": 36,
+    "sl": 2721,
+    "t1": 2778,
+    "t2": 2800,
+    "close": 2722.4,
+    "rules": {
+     "pnl": -550,
+     "steps": [
+      "15:00 time stop 2723.00"
+     ],
+     "bought": true
+    },
+    "trail": {
+     "pnl": -550,
+     "steps": [
+      "15:00 time stop 2723.00"
+     ]
+    },
+    "limit": {
+     "pnl": -550,
+     "steps": [
+      "13:40 filled",
+      "15:00 time stop 2723.00"
+     ]
+    },
+    "price_at_plan": 2736.1,
+    "targets": {
+     "cash": 100000,
+     "qty": 36,
+     "half": 18,
+     "rest": 18,
+     "pf1": 774,
+     "pf2": 1170,
+     "total": 1944,
+     "t1_hit": false,
+     "t2_hit": false,
+     "entry_hit": true,
+     "high": 2740.2
+    },
+    "market": {
+     "pnl": -590,
+     "steps": [
+      "bought 2736.10",
+      "15:00 time stop 2723.00"
+     ]
+    },
+    "lock": {
+     "pnl": -590,
+     "steps": [
+      "bought 2736.10",
+      "15:00 time stop 2723.00"
+     ]
+    }
+   }
+  ],
+  "totals": {
+   "rules": -643,
+   "limit": -643,
+   "market": -1160,
+   "lock": -1160,
+   "trail": -643,
+   "targets": 0
+  }
  }
 ]
