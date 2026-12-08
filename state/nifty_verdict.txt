@@ -1,16 +1,16 @@
 🧪 <b>PAPER</b> · Nifty options
-⚪ <b>NO TRADE — 09:33 IST</b>
+⚪ <b>NO TRADE — 10:33 IST</b>
 
-📈 Nifty 25,950 (+0.1%) · VIX 14.4
-🧱 Calls 26,000 · Puts 25,700
-PCR 1.10 · Max pain ~25,900
+📈 Nifty 26,107 (+0.7%) · VIX 14.4
+🧱 Calls 26,200 · Puts 25,900
+PCR 1.76 · Max pain ~26,050
 
 <b>Why not</b>
 • Weekly expiry today (rule)
-• No 5-min close over 25,944 yet
-• 26,000 call wall 50 pts away
-• Decay ~₹5/hour on a ₹60 CE
-💡 Mild up bias, but no paper
+• No 5-min close over 26,130 yet
+• Call walls 26,150 and 26,200
+• Decay ~₹14/hour on a ₹75 CE
+💡 Up-move is real, but no paper
 trades for the rest of today
 
 🔎 Next setup: Wed 9 Dec
