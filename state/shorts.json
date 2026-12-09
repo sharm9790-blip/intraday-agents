@@ -1,40 +1,6 @@
 {
  "date": "2026-12-09",
- "open": [
-  {
-   "symbol": "PIIND",
-   "yahoo": "PIIND.NS",
-   "price": 1600.2,
-   "sl": 1616.66,
-   "t1": 1575.51,
-   "t2": 1559.05,
-   "qty": 60,
-   "sector": "Chemicals",
-   "at": "10:35"
-  },
-  {
-   "symbol": "ADANIENSOL",
-   "yahoo": "ADANIENSOL.NS",
-   "price": 1326.0,
-   "sl": 1342.04,
-   "t1": 1301.94,
-   "t2": 1285.9,
-   "qty": 62,
-   "sector": "Power",
-   "at": "10:35"
-  },
-  {
-   "symbol": "UPL",
-   "yahoo": "UPL.NS",
-   "price": 550.8,
-   "sl": 556.58,
-   "t1": 542.13,
-   "t2": 536.35,
-   "qty": 173,
-   "sector": "Chemicals",
-   "at": "11:33"
-  }
- ],
+ "open": [],
  "days": {
   "2026-11-16": [
    {
@@ -661,6 +627,61 @@
     "steps": [
      "10:40 sold short 809.05",
      "11:00 SL"
+    ]
+   }
+  ],
+  "2026-12-09": [
+   {
+    "symbol": "PIIND",
+    "yahoo": "PIIND.NS",
+    "price": 1600.2,
+    "sl": 1616.66,
+    "t1": 1575.51,
+    "t2": 1559.05,
+    "qty": 60,
+    "sector": "Chemicals",
+    "at": "10:35",
+    "entry": 1598.6,
+    "pnl": -223,
+    "steps": [
+     "10:40 sold short 1598.60",
+     "15:00 time stop 1600.40"
+    ]
+   },
+   {
+    "symbol": "ADANIENSOL",
+    "yahoo": "ADANIENSOL.NS",
+    "price": 1326.0,
+    "sl": 1342.04,
+    "t1": 1301.94,
+    "t2": 1285.9,
+    "qty": 62,
+    "sector": "Power",
+    "at": "10:35",
+    "entry": 1324.0,
+    "pnl": 1528,
+    "steps": [
+     "10:40 sold short 1324.00",
+     "10:45 T1",
+     "15:00 time stop 1293.60"
+    ]
+   },
+   {
+    "symbol": "UPL",
+    "yahoo": "UPL.NS",
+    "price": 550.8,
+    "sl": 556.58,
+    "t1": 542.13,
+    "t2": 536.35,
+    "qty": 173,
+    "sector": "Chemicals",
+    "at": "11:33",
+    "entry": 551.75,
+    "pnl": 982,
+    "steps": [
+     "11:40 sold short 551.75",
+     "13:20 T1",
+     "15:00 time stop 548.65"
     ]
    }
   ]
