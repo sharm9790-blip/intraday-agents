@@ -1,18 +1,22 @@
 🔴 <b>NO TRADE</b>
-🕐 12:43 IST
+🕐 13:42 IST
 
-Choppy day: only 31% of stocks
-above VWAP.
+Choppy day: only 27% of stocks
+above VWAP, Nifty -0.2%.
 
 <b>Why nothing</b>
-• TEGA: +5%, chase. Net R:R ~1.1
-  (need 1.5). No news.
-• MOBIKWIK: net R:R 0.7
-• HFCL: next to upper circuit
+• HCLTECH: stalled at 1600 call
+  wall. Net R:R 0.7 (need 1.5)
+• ZYDUSLIFE: net R:R 1.2, dead tape
+• NYKAA: net R:R 0.7, range-bound
 
 <b>Watching</b>
-• TEGA dip to 1630-1634 that
-  holds VWAP, or close above 1659
-  on volume
+• HCLTECH close above 1606 on
+  volume
+• ZYDUSLIFE close above 1235
+• NYKAA close above 384.5
+
+Fed event after hours: IT
+rotation may unwind.
 
 <i>Educational analysis from market data, not SEBI-registered investment advice. Intraday trading is high risk; you place and manage any order yourself.</i>

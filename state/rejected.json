@@ -1,18 +1,21 @@
 {
  "date": "2026-12-09",
  "symbols": {
-  "NYKAA": "10:52 RSI 81.7, net R:R ~1.0, T1 pinned at 380 call wall + 52w high; flips on 5-min close >380.5 on volume",
+  "NYKAA": "13:42 net R:R 0.68, range 376-383; flips on 5-min close >384.5 on vol>=250k",
   "DHOOTTRANS": "10:52 +4.6% no-chase, net R:R 1.3, high set at open; flips on 5-min close >1794 on vol>=1.5x",
   "GODREJIND": "10:52 +6.3% chase, wide stop, no catalyst",
-  "GOKEX": "10:52 +4.7% chase; flips only on VWAP pullback bounce",
+  "GOKEX": "13:42 +7.8% chase, fading volume",
   "ASTRAMICRO": "10:52 +3.4% over no-chase, no fresh breakout",
-  "YATRA": "10:52 extended, RSI 74, weak volume",
-  "KMCSHIL": "10:52 extended, thin turnover",
+  "YATRA": "13:42 failed breakout, lower highs; flips on 5-min close >97.5",
+  "KMCSHIL": "13:42 failed spike 198, thin volume; flips on 5-min close >198",
   "SCI": "11:41 weak flat base, volume fading, RSI 70; flips on 5-min close >254.9 on vol>=1.5x",
   "DMART": "11:41 +2.9% gap exhaustion, MACD negative; flips on 5-min close >3620 on volume",
   "MAHABANK": "11:41 +5% chase, at 52w high",
   "HFCL": "12:42 0.4% from upper circuit 181.34, distribution volume",
   "TEGA": "12:42 +5% chase, net R:R ~1.0-1.25, no catalyst; flips on 5-min close >1659 on vol>=1.5x",
-  "MOBIKWIK": "12:42 net R:R 0.73; flips on 5-min close >227 on 2x vol"
+  "MOBIKWIK": "12:42 net R:R 0.73; flips on 5-min close >227 on 2x vol",
+  "HCLTECH": "13:42 stalled at 1600 call wall, net R:R 0.7; flips on 5-min close >1606 on vol>=100k",
+  "ZYDUSLIFE": "13:42 net R:R 1.16, dead tape; flips on 5-min close >1235 on vol>=40k",
+  "SANSERA": "13:42 +4.6% chase, MACD negative"
  }
 }
