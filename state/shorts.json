@@ -1,6 +1,29 @@
 {
- "date": "2026-12-07",
- "open": [],
+ "date": "2026-12-09",
+ "open": [
+  {
+   "symbol": "PIIND",
+   "yahoo": "PIIND.NS",
+   "price": 1600.2,
+   "sl": 1616.66,
+   "t1": 1575.51,
+   "t2": 1559.05,
+   "qty": 60,
+   "sector": "Chemicals",
+   "at": "10:35"
+  },
+  {
+   "symbol": "ADANIENSOL",
+   "yahoo": "ADANIENSOL.NS",
+   "price": 1326.0,
+   "sl": 1342.04,
+   "t1": 1301.94,
+   "t2": 1285.9,
+   "qty": 62,
+   "sector": "Power",
+   "at": "10:35"
+  }
+ ],
  "days": {
   "2026-11-16": [
    {
