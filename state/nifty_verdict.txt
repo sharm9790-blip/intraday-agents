@@ -1,32 +1,24 @@
-🧪 <b>PAPER</b> · Nifty premarket
-🌍 US: S&amp;P +0.5%, Nasdaq +0.8%
-Asia early: Nikkei ~−1%
-Kospi ~−1% · Hang Seng −0.8%
-GIFT ~26,070 (sources differ:
-+0.2% or −0.2%)
-VIX 14.4 (Tue close, −3.5%)
-📅 Event: Fed Thu 00:30 IST
-(after today's close)
+🧪 <b>PAPER</b> · Nifty options
+⚪ <b>NO TRADE — 09:34 IST</b>
 
-<pre>Level        Nifty
-Yday high    26,142
-Near calls   26,000
-Yday close   25,935
-Yday low     25,874
-Near puts    25,800</pre>
-PCR 0.90 · Max pain ~26,000
-(15 Dec expiry, Tue close)
-26,000 has heavy calls + puts
+📈 Nifty 25,971 (+0.14%) · VIX 14.4
+🧱 Calls 26,000 · Puts 26,000/25,800
+PCR 0.93 · Max pain ~26,000
 
-<b>Watch</b> (5-min close)
-• Up: above 26,050 and holds
-• Down: below 25,874
-  (25,800 puts are close)
-• Between: range, decay hurts
+<b>Why not</b>
+• Inside opening range
+  25,913–25,997
+• Calls and puts both written
+  at 26,000 (pin)
+• Net R:R 1.3–1.5, below 1.5
+• Fed decision tonight
+💡 Range day: buyers lose to decay
 
-💡 Bias: neutral, wait for 09:30
-Gap est. near flat, unclear
-ℹ️ cues.json was old (8 Dec);
-Asia and GIFT from news sites
+<b>Flip to GO</b>
+• CE: 5-min close &gt; 26,050
+  after 10:15, call OI falling
+• PE: 5-min close &lt; 25,910
+• Still in range at 11:00 → done
 
+🔎 Next check: next scheduled run
 <i>Paper trade for testing only, not SEBI-registered investment advice. Options trading is high risk.</i>
