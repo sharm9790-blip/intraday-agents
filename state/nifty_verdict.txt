@@ -1,26 +1,26 @@
 🧪 <b>PAPER</b> · Nifty options
-⚪ <b>NO TRADE — 10:34 IST</b>
+⚪ <b>NO TRADE — 11:31 IST</b>
 
-📈 Nifty 25,922 (−0.05%) · VIX 14.4
-🧱 Calls 26,000/26,100
+📈 Nifty 25,925 (−0.04%) · VIX 14.4
+🧱 Calls 26,000 (12.3M)
 🧱 Puts 26,000/25,900/25,800
-PCR 0.95 · 60 pts below VWAP
+PCR 0.84 · 30 pts below VWAP
 
 <b>Why not</b>
-• PE idea not triggered: no
-  5-min close &lt; 25,910 yet
-• Net R:R 1.33, below 1.5
-• Fresh puts at 25,900/25,800
-  sit before T1 (floors)
-• OI rising both sides + Fed
-💡 Slide is a drift, not a break
+• Still inside opening range
+  25,913–25,997, no break
+• PE idea R:R 1.34, below 1.5
+• Writers adding both sides;
+  put floors 25,850/25,800
+• Volume drying up, Fed tonight
+💡 Range day: buyers lose to decay
 
-<b>Flip to GO (PE, by 12:00)</b>
-• 5-min close ≤ 25,900,
-  range ≥ 30 pts, below VWAP
+<b>Flip to GO (PE, by 13:30)</b>
+• 5-min close &lt; 25,874 on
+  volume &gt; 40k, below VWAP
 • 25,900 PE OI stops rising
-• R:R ≥ 1.5, stop &gt; 25,960
-• Still in range 11:30 → done
+• T1 ≤ 25,760 so R:R ≥ 1.5
+• CE only above 25,997
 
-🔎 Next check: next scheduled run
+🔎 Next check: ~13:00 IST
 <i>Paper trade for testing only, not SEBI-registered investment advice. Options trading is high risk.</i>
