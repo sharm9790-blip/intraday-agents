@@ -1,4 +1,19 @@
 {
- "date": "2026-12-08",
- "symbols": {}
+ "date": "2026-12-09",
+ "symbols": {
+  "GOKEX": {
+   "at": "11:05",
+   "rejected_at": "10:52",
+   "level": 858.7,
+   "kind": "day high",
+   "close": 863.0
+  },
+  "YATRA": {
+   "at": "11:25",
+   "rejected_at": "10:52",
+   "level": 95.98,
+   "kind": "day high",
+   "close": 96.67
+  }
+ }
 }
