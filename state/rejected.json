@@ -11,6 +11,8 @@
   "SCI": "11:41 weak flat base, volume fading, RSI 70; flips on 5-min close >254.9 on vol>=1.5x",
   "DMART": "11:41 +2.9% gap exhaustion, MACD negative; flips on 5-min close >3620 on volume",
   "MAHABANK": "11:41 +5% chase, at 52w high",
-  "HFCL": "11:41 +3.8% chase, no pullback"
+  "HFCL": "12:42 0.4% from upper circuit 181.34, distribution volume",
+  "TEGA": "12:42 +5% chase, net R:R ~1.0-1.25, no catalyst; flips on 5-min close >1659 on vol>=1.5x",
+  "MOBIKWIK": "12:42 net R:R 0.73; flips on 5-min close >227 on 2x vol"
  }
 }

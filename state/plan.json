@@ -1,32 +1,10 @@
 {
  "date": "2026-12-09",
- "verdict_id": "2026-12-09_1141",
+ "verdict_id": "2026-12-09_1243",
  "go_count": 2,
  "connectors": {
   "indmoney": true,
   "investsights": true
  },
- "plan": {
-  "symbol": "ZYDUSLIFE",
-  "yahoo": "ZYDUSLIFE.NS",
-  "name": "Zydus Lifesciences",
-  "side": "long",
-  "entry_type": "dip",
-  "confidence": 6,
-  "zone_low": 1212.0,
-  "zone_high": 1216.0,
-  "entry": 1214.0,
-  "max_entry": 1216.5,
-  "trigger_close_above": 1212.0,
-  "sl": 1205.5,
-  "t1": 1234.8,
-  "t2": 1250.0,
-  "qty": 82,
-  "atr5": 4.12,
-  "deadline": "13:10",
-  "cancel_if_high_reaches": 1230.0,
-  "cancel_if_close_below": 1206.0,
-  "exit_if_close_below_after_entry": 1205.5,
-  "time_stop": "15:00"
- }
+ "plan": null
 }

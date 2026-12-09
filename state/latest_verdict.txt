@@ -1,45 +1,18 @@
-🟢 <b>GO — ZYDUSLIFE</b>
-🕐 11:41 IST  ·  Confidence 6/10
+🔴 <b>NO TRADE</b>
+🕐 12:43 IST
 
-📥 Buy  <b>₹1,214</b>  (max ₹1,216.5)
-⏳ <b>Wait for dip</b>
-🛑 Stop loss  <b>₹1,205.5</b>
-🎯 Target 1  <b>₹1,234.8</b>  (sell half)
-🎯 Target 2  <b>₹1,250</b>
-📦 Qty  <b>82</b> shares
-⚡ <b>HIGH CONFIDENCE 6/10</b>
-📝 <b>Draft order</b> (you place it)
-⏳ <b>Don't place the buy yet</b>
-Wait for 🔔 BUY TRIGGER (green
-5-min close above 1,212)
-Then: Qty <code>82</code> · Limit <code>1216.5</code>
-SL-M trigger  <code>1205.5</code>
-Sell half  <code>41</code> @ <code>1234.8</code>
-📲 INDmoney: search <code>ZYDUSLIFE</code>
+Choppy day: only 31% of stocks
+above VWAP.
 
-<b>✅ Buy only if</b>
-• Dips to ₹1,212–1,216
-• Green 5-min close above ₹1,212
+<b>Why nothing</b>
+• TEGA: +5%, chase. Net R:R ~1.1
+  (need 1.5). No news.
+• MOBIKWIK: net R:R 0.7
+• HFCL: next to upper circuit
 
-<b>❌ Cancel if</b>
-• Not triggered by 13:10
-• Hits ₹1,230 before the dip
-• 5-min close below ₹1,206
+<b>Watching</b>
+• TEGA dip to 1630-1634 that
+  holds VWAP, or close above 1659
+  on volume
 
-<b>💰 Risk vs reward</b>
-Max loss ≈ ₹780
-Reward 2.1× the risk
-
-<b>Why this stock</b>
-• Above VWAP, EMA 9/21 support
-• Puts written at 1200 floor
-• No news or results today
-
-<b>Skipped</b>
-• SCI — fading volume
-• DMART — gap exhaustion
-• GOKEX, YATRA — chases
-
-💡 Choppy day, RSI ~70: buy only the dip.
-📡 Watcher checks every 5 min
 <i>Educational analysis from market data, not SEBI-registered investment advice. Intraday trading is high risk; you place and manage any order yourself.</i>
