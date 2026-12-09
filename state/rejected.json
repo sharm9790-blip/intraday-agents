@@ -7,6 +7,10 @@
   "GOKEX": "10:52 +4.7% chase; flips only on VWAP pullback bounce",
   "ASTRAMICRO": "10:52 +3.4% over no-chase, no fresh breakout",
   "YATRA": "10:52 extended, RSI 74, weak volume",
-  "KMCSHIL": "10:52 extended, thin turnover"
+  "KMCSHIL": "10:52 extended, thin turnover",
+  "SCI": "11:41 weak flat base, volume fading, RSI 70; flips on 5-min close >254.9 on vol>=1.5x",
+  "DMART": "11:41 +2.9% gap exhaustion, MACD negative; flips on 5-min close >3620 on volume",
+  "MAHABANK": "11:41 +5% chase, at 52w high",
+  "HFCL": "11:41 +3.8% chase, no pullback"
  }
 }

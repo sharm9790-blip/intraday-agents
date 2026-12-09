@@ -1,42 +1,45 @@
-🟢 <b>GO — ENDURANCE</b>
-🕐 10:52 IST  ·  Confidence 5/10
+🟢 <b>GO — ZYDUSLIFE</b>
+🕐 11:41 IST  ·  Confidence 6/10
 
-📥 Buy  <b>₹2,548</b>  (max ₹2,551)
+📥 Buy  <b>₹1,214</b>  (max ₹1,216.5)
 ⏳ <b>Wait for dip</b>
-🛑 Stop loss  <b>₹2,536</b>
-🎯 Target 1  <b>₹2,575</b>  (sell half)
-🎯 Target 2  <b>₹2,590</b>
-📦 Qty  <b>39</b> shares
+🛑 Stop loss  <b>₹1,205.5</b>
+🎯 Target 1  <b>₹1,234.8</b>  (sell half)
+🎯 Target 2  <b>₹1,250</b>
+📦 Qty  <b>82</b> shares
+⚡ <b>HIGH CONFIDENCE 6/10</b>
 📝 <b>Draft order</b> (you place it)
 ⏳ <b>Don't place the buy yet</b>
 Wait for 🔔 BUY TRIGGER (green
-5-min close above 2546)
-Then: Qty <code>39</code> · Limit <code>2551</code>
-SL-M trigger  <code>2536</code>
-Sell half  <code>19</code> @ <code>2575</code>
-📲 INDmoney: search <code>ENDURANCE</code>
+5-min close above 1,212)
+Then: Qty <code>82</code> · Limit <code>1216.5</code>
+SL-M trigger  <code>1205.5</code>
+Sell half  <code>41</code> @ <code>1234.8</code>
+📲 INDmoney: search <code>ZYDUSLIFE</code>
 
 <b>✅ Buy only if</b>
-• Dips to ₹2,544–2,551 (VWAP)
-• Green 5-min close above ₹2,546
+• Dips to ₹1,212–1,216
+• Green 5-min close above ₹1,212
 
 <b>❌ Cancel if</b>
-• Not triggered by 11:50
-• Hits ₹2,568 before the dip
-• 5-min close below ₹2,538
+• Not triggered by 13:10
+• Hits ₹1,230 before the dip
+• 5-min close below ₹1,206
 
 <b>💰 Risk vs reward</b>
-Max loss ≈ ₹550
-Profit ≈ ₹1,050 (T1 all)
-Reward 1.8× the risk
+Max loss ≈ ₹780
+Reward 2.1× the risk
 
 <b>Why this stock</b>
-• +1.1%, above VWAP and EMAs
-• RSI 61, volume 8× usual
-• Choppy day, thin volume: small size
+• Above VWAP, EMA 9/21 support
+• Puts written at 1200 floor
+• No news or results today
 
 <b>Skipped</b>
-• NYKAA — RSI 82, 380 call wall
-• DHOOTTRANS — up 4.6%, chase
+• SCI — fading volume
+• DMART — gap exhaustion
+• GOKEX, YATRA — chases
 
+💡 Choppy day, RSI ~70: buy only the dip.
+📡 Watcher checks every 5 min
 <i>Educational analysis from market data, not SEBI-registered investment advice. Intraday trading is high risk; you place and manage any order yourself.</i>
