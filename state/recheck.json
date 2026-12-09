@@ -1,6 +1,13 @@
 {
  "date": "2026-12-09",
  "symbols": {
+  "NYKAA": {
+   "at": "12:35",
+   "rejected_at": "10:52",
+   "level": 380.5,
+   "kind": "flip level",
+   "close": 381.4
+  },
   "GOKEX": {
    "at": "11:05",
    "rejected_at": "10:52",
