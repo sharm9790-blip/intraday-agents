@@ -1,43 +1,42 @@
-🟢 <b>GO — SRF</b>
-🕐 13:38 IST  ·  Confidence 5/10
+🟢 <b>GO — ENDURANCE</b>
+🕐 10:52 IST  ·  Confidence 5/10
 
-📥 Buy  <b>₹2,735</b>  (max ₹2,738)
+📥 Buy  <b>₹2,548</b>  (max ₹2,551)
 ⏳ <b>Wait for dip</b>
-🛑 Stop loss  <b>₹2,721</b>
-🎯 Target 1  <b>₹2,778</b>  (sell half)
-🎯 Target 2  <b>₹2,800</b>
-📦 Qty  <b>36</b> shares
+🛑 Stop loss  <b>₹2,536</b>
+🎯 Target 1  <b>₹2,575</b>  (sell half)
+🎯 Target 2  <b>₹2,590</b>
+📦 Qty  <b>39</b> shares
+📝 <b>Draft order</b> (you place it)
 ⏳ <b>Don't place the buy yet</b>
 Wait for 🔔 BUY TRIGGER (green
-5-min close above 2732)
-Then: Qty <code>36</code> · Limit <code>2738</code>
-SL-M trigger  <code>2721</code>
-Sell half  <code>18</code> @ <code>2778</code>
-📲 INDmoney: search <code>SRF</code>
+5-min close above 2546)
+Then: Qty <code>39</code> · Limit <code>2551</code>
+SL-M trigger  <code>2536</code>
+Sell half  <code>19</code> @ <code>2575</code>
+📲 INDmoney: search <code>ENDURANCE</code>
 
 <b>✅ Buy only if</b>
-• VWAP ₹2,731 holds (zone 2729–2738)
-• Green 5-min close above ₹2,732
+• Dips to ₹2,544–2,551 (VWAP)
+• Green 5-min close above ₹2,546
 
 <b>❌ Cancel if</b>
-• Not triggered by 14:30
-• Hits ₹2,760 before the dip
-• 5-min close below ₹2,722
+• Not triggered by 11:50
+• Hits ₹2,568 before the dip
+• 5-min close below ₹2,538
 
 <b>💰 Risk vs reward</b>
-Max loss ≈ ₹583
-Profit ≈ ₹1,500 (T1) · ₹2,300 (T2)
-Reward 2.5× the risk
+Max loss ≈ ₹550
+Profit ≈ ₹1,050 (T1 all)
+Reward 1.8× the risk
 
 <b>Why this stock</b>
-• Chemicals top sector +2.2%
-• Volume 8.5× usual
-• Bounced at VWAP, +4.3% day
+• +1.1%, above VWAP and EMAs
+• RSI 61, volume 8× usual
+• Choppy day, thin volume: small size
 
 <b>Skipped</b>
-• JINDALSTEL — dead volume
-• GOKEX — one-candle spike
+• NYKAA — RSI 82, 380 call wall
+• DHOOTTRANS — up 4.6%, chase
 
-⚠️ Late, weak momentum (MACD −)
-📡 Watcher checks every 5 min
 <i>Educational analysis from market data, not SEBI-registered investment advice. Intraday trading is high risk; you place and manage any order yourself.</i>
