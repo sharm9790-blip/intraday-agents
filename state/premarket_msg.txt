@@ -1,15 +1,16 @@
-🌅 <b>PREMARKET WATCHLIST · 08:53</b>
+🌅 <b>PREMARKET WATCHLIST · 08:47</b>
 
-🌍 US down: Nasdaq -1.5%
-S&amp;P -1.0% · Dow -0.7%
-Asia mixed · crude flat
-Nifty closed +0.9% yesterday
+🌍 US up: Nasdaq +0.8%
+S&amp;P +0.5% · Dow +0.6%
+Asia down: Nikkei -1.0%
+Crude -0.4% · VIX 14.4
+Nifty closed +0.05% yesterday
 
 <b>Watchlist: none</b>
 Candle scan returned no data
 today, so no levels to trade.
 
-💡 Weak US lead: wait, no chasing.
+💡 Mixed lead (US up, Asia down): no chasing.
 
-Final check follows ~09:08.
+Final check follows ~09:12.
 <i>Analysis only, not advice. You place orders yourself.</i>

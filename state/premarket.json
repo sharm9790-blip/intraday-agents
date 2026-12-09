@@ -1,10 +1,10 @@
 {
- "date": "2026-12-08",
+ "date": "2026-12-09",
  "stage": "overnight",
- "id": "2026-12-08_0853",
- "connectors": {"indmoney": null, "investsights": true},
- "cues": "US down (Nasdaq -1.5%, S&P -1.0%), Asia mixed, crude flat, Nifty +0.9% prev close",
+ "id": "2026-12-09_0847",
+ "connectors": {"indmoney": null, "investsights": null},
+ "cues": "US up (Nasdaq +0.8%, S&P +0.5%), Asia down (Nikkei -1.0%, Kospi -0.9%), Brent -0.4%, USD/INR -0.2%, VIX 14.4, Nifty +0.05% prev close",
  "events": [],
  "stocks": [],
- "note": "no daily-candle scan data (prescan scanned 0); connectors EOD only; no watchlist"
+ "note": "no daily-candle scan data (prescan scanned 0 again); no watchlist"
 }
