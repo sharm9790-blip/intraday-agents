@@ -3,7 +3,7 @@
   {
    "id": "2026-12-10_1035",
    "date": "2026-12-10",
-   "status": "pending",
+   "status": "not_filled",
    "side": "PE",
    "contract": "NIFTY 15 DEC 25850 PE",
    "ind_key": "INDONN9Y7IBA",
@@ -26,7 +26,8 @@
    "lots": 1,
    "qty": 65,
    "risk": 2144,
-   "rr": 1.94
+   "rr": 1.94,
+   "pnl": 0
   }
  ]
 }
