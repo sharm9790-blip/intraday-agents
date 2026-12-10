@@ -1,4 +1,19 @@
 {
  "date": "2026-12-10",
- "symbols": {}
+ "symbols": {
+  "LTFOODS": {
+   "at": "12:50",
+   "rejected_at": "10:40",
+   "level": 415.1,
+   "kind": "flip level",
+   "close": 418.35
+  },
+  "TRITURBINE": {
+   "at": "12:55",
+   "rejected_at": "12:40",
+   "level": 462.0,
+   "kind": "flip level",
+   "close": 464.6
+  }
+ }
 }
