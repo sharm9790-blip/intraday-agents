@@ -32,7 +32,7 @@
   {
    "id": "2026-12-10_1335",
    "date": "2026-12-10",
-   "status": "pending",
+   "status": "closed",
    "side": "PE",
    "contract": "NIFTY 15 DEC 25850 PE",
    "ind_key": "INDONN9Y7IBA",
@@ -55,7 +55,23 @@
    "lots": 1,
    "qty": 65,
    "risk": 1755,
-   "rr": 1.74
+   "rr": 1.74,
+   "fill": {
+    "price": 168,
+    "time": "13:40"
+   },
+   "exits": [
+    {
+     "qty": 65,
+     "price": 191.15,
+     "why": "time stop",
+     "time": "15:00"
+    }
+   ],
+   "gross": 1504.75,
+   "costs": 69.63,
+   "pnl": 1435.12,
+   "result": "time stop"
   }
  ]
 }

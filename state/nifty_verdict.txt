@@ -1,29 +1,16 @@
-🧪 <b>PAPER</b> · Nifty options
-🟢 <b>BUY 25850 PE</b> · 15 Dec
-🕐 13:35 IST · Confidence 5.5/10
+🧪 <b>PAPER</b> · Nifty day report
 
-📉 Trigger: 5-min close
-   below <b>25,795</b> (vol ≥ 25k)
-💰 Premium ~<b>₹168</b> (max ₹172)
-🛑 SL: Nifty 25,847 / ₹142
-🎯 T1 ₹216 · T2 ₹242
-📦 1 lot (65 qty) · Δ 0.51
+<b>Today</b>
+<pre>Contract   Result      P&amp;L
+25850 PE   Not filled      0
+25850 PE   Time stop  +1,435</pre>
+<i>Filled ₹168 13:40, out ₹191.15</i>
+<i>15:00 (T1 ₹216 missed by ₹0.5)</i>
 
-<b>Risk vs reward</b> (code)
-Max loss ≈ ₹1,755
-Net R:R 1.74
+<b>Last 20 days</b> (after costs)
+Trades 1 · Win rate 100%
+Net ₹+1,435 · Profit factor n/a
+Not filled: 1
 
-<b>Why</b>
-• Broke OR low 25,832, VWAP
-  25,892 far above
-• Calls written 25,850–26,000
-• 25,700 put OI falling
-
-<b>Cancel if</b>
-• Not triggered by 14:00
-• 5-min close &gt; 25,830 first
-• Spot &lt; 25,760 at trigger
-⏱ Time stop 14:45
-
-📊 Paper record: 1 plan, 0 trades
+💡 Day 1: far too early to judge
 <i>Paper trade for testing only, not SEBI-registered investment advice. Options trading is high risk.</i>
