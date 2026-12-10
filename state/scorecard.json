@@ -2647,5 +2647,17 @@
    "trail": 0,
    "targets": 0
   }
+ },
+ {
+  "date": "2026-12-10",
+  "plans": [],
+  "totals": {
+   "rules": 0,
+   "limit": 0,
+   "market": 0,
+   "lock": 0,
+   "trail": 0,
+   "targets": 0
+  }
  }
 ]

@@ -1,40 +1,6 @@
 {
  "date": "2026-12-10",
- "open": [
-  {
-   "symbol": "MPHASIS",
-   "yahoo": "MPHASIS.NS",
-   "price": 2431.8,
-   "sl": 2445.14,
-   "t1": 2411.79,
-   "t2": 2398.45,
-   "qty": 41,
-   "sector": "Information Technology",
-   "at": "10:35"
-  },
-  {
-   "symbol": "BSE",
-   "yahoo": "BSE.NS",
-   "price": 4034.5,
-   "sl": 4072.4,
-   "t1": 3977.65,
-   "t2": 3939.75,
-   "qty": 24,
-   "sector": "Financial Services",
-   "at": "10:35"
-  },
-  {
-   "symbol": "JSWENERGY",
-   "yahoo": "JSWENERGY.NS",
-   "price": 480.5,
-   "sl": 484.09,
-   "t1": 475.12,
-   "t2": 471.53,
-   "qty": 208,
-   "sector": "Power",
-   "at": "11:34"
-  }
- ],
+ "open": [],
  "days": {
   "2026-11-16": [
    {
@@ -716,6 +682,59 @@
      "11:40 sold short 551.75",
      "13:20 T1",
      "15:00 time stop 548.65"
+    ]
+   }
+  ],
+  "2026-12-10": [
+   {
+    "symbol": "MPHASIS",
+    "yahoo": "MPHASIS.NS",
+    "price": 2431.8,
+    "sl": 2445.14,
+    "t1": 2411.79,
+    "t2": 2398.45,
+    "qty": 41,
+    "sector": "Information Technology",
+    "at": "10:35",
+    "entry": 2442.0,
+    "pnl": -249,
+    "steps": [
+     "10:40 sold short 2442.00",
+     "11:25 SL"
+    ]
+   },
+   {
+    "symbol": "BSE",
+    "yahoo": "BSE.NS",
+    "price": 4034.5,
+    "sl": 4072.4,
+    "t1": 3977.65,
+    "t2": 3939.75,
+    "qty": 24,
+    "sector": "Financial Services",
+    "at": "10:35",
+    "entry": 4033.2,
+    "pnl": 33,
+    "steps": [
+     "10:40 sold short 4033.20",
+     "15:00 time stop 4027.00"
+    ]
+   },
+   {
+    "symbol": "JSWENERGY",
+    "yahoo": "JSWENERGY.NS",
+    "price": 480.5,
+    "sl": 484.09,
+    "t1": 475.12,
+    "t2": 471.53,
+    "qty": 208,
+    "sector": "Power",
+    "at": "11:34",
+    "entry": 480.05,
+    "pnl": 244,
+    "steps": [
+     "11:40 sold short 480.05",
+     "15:00 time stop 478.30"
     ]
    }
   ]
