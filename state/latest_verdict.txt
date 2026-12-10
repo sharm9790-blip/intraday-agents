@@ -1,45 +1,14 @@
-🟢 <b>GO — TENNIND</b>
-🕐 12:40 IST  ·  Confidence 6/10
+⚪ <b>NO TRADE — 13:46 IST</b>
 
-📥 Buy  <b>₹495.5</b>  (max ₹495.9)
-⏳ <b>Wait for dip</b>
-🛑 Stop loss  <b>₹493.4</b>
-🎯 Target 1  <b>₹502</b>  (sell half)
-🎯 Target 2  <b>₹505.5</b>
-📦 Qty  <b>201</b> shares
+📉 Nifty -0.41%
+Mood: weak, 20% stocks above VWAP
 
-📝 <b>Draft order</b> (you place it)
-⏳ <b>Don't place the buy yet</b>
-Wait for 🔔 BUY TRIGGER (green
-5-min close back above 495.2)
-Then: Qty <code>201</code> · Limit <code>495.9</code>
-SL-M trigger  <code>493.4</code>
-Sell half  <code>100</code> @ <code>502</code>
-📲 INDmoney: search <code>TENNIND</code>
+<b>Why nothing passed</b>
+<pre>Stock      R:R  Reason
+EXIDEIND   0.9  T1 under day high
+MARICO     1.1  950 call wall
+TRITURBINE 0.6  spike and fade</pre>
+💡 Weak tape, targets too close
 
-<b>✅ Buy only if</b>
-• Retests ₹495.2–495.8 (VWAP)
-• Green 5-min close above ₹495.2
-
-<b>❌ Cancel if</b>
-• Not triggered by 14:00
-• Hits ₹499 before the dip
-• 5-min close below ₹494.6
-
-<b>💰 Risk vs reward</b>
-Max loss ≈ ₹500
-Net reward 2.4× the risk
-
-<b>Why this stock</b>
-• Auto sector strongest today
-• Bounce at VWAP, EMAs stacked up
-• Volume 2.7× usual
-
-<b>Skipped</b>
-• TRITURBINE — chop, supply 462–464
-• ADANIPORTS — R:R 0.3
-• CGCL — breakout failed
-
-⚠️ Choppy tape, size is small
-📡 Watcher checks every 5 min
-<i>Educational analysis, not SEBI-registered advice. You place orders yourself.</i>
+🔎 Next scan: 13:45 IST
+<i>Analysis only, not advice. You place orders yourself.</i>

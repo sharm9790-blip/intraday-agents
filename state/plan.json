@@ -1,32 +1,10 @@
 {
  "date": "2026-12-10",
- "verdict_id": "2026-12-10_1240",
+ "verdict_id": "2026-12-10_1346",
  "go_count": 3,
  "connectors": {
   "indmoney": true,
   "investsights": true
  },
- "plan": {
-  "symbol": "TENNIND",
-  "yahoo": "TENNIND.NS",
-  "name": "Tenneco Clean Air India",
-  "side": "long",
-  "entry_type": "dip",
-  "confidence": 6,
-  "zone_low": 495.2,
-  "zone_high": 495.8,
-  "entry": 495.5,
-  "max_entry": 495.9,
-  "trigger_close_above": 495.2,
-  "sl": 493.4,
-  "t1": 502.0,
-  "t2": 505.5,
-  "qty": 201,
-  "atr5": 1.25,
-  "deadline": "14:00",
-  "cancel_if_high_reaches": 499.0,
-  "cancel_if_close_below": 494.6,
-  "exit_if_close_below_after_entry": 494.5,
-  "time_stop": "15:00"
- }
+ "plan": null
 }

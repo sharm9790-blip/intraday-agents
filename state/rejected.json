@@ -6,8 +6,10 @@
   "LTFOODS": "10:40 10x vol on +0.6% absorption; flips on 5-min close >415.1 on volume or hold of 410",
   "APOLLOTYRE": "11:38 net R:R 1.2, T1 at R2/day high; flips on 5-min close >440.2 on rising volume",
   "UGROCAP": "11:38 near no-chase line, R:R poor at live; flips on 5-min close >83.85 on volume 1.5x",
-  "TRITURBINE": "12:40 chop under ORB high 461.9/day high 464.4, weak sector; flips on 5-min close >462 on vol 1.5x above VWAP",
+  "TRITURBINE": "13:46 spike-and-fade, reclaim R:R 0.6, weakest sector; flips on 5-min close >477.6 on volume",
   "ADANIPORTS": "12:40 R:R 0.3, capped by PDH 1922; flips on 5-min close >1923 on volume",
-  "FIEMIND": "12:40 +4.5% no-chase, thin volume; flips on pullback to VWAP ~2085 and bounce"
+  "FIEMIND": "12:40 +4.5% no-chase, thin volume; flips on pullback to VWAP ~2085 and bounce",
+  "EXIDEIND": "13:46 net R:R 0.9, T1 on R2 under day high, weak day conf 5; flips on 5-min close >397.5 on volume with T1 >=403",
+  "MARICO": "13:46 net R:R 1.06, PDH 943.9 + 950 call wall, PCR 0.65; flips on 5-min close >944 on vol 1.5x"
  }
 }
