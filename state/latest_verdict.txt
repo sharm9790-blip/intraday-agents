@@ -1,44 +1,45 @@
-🟢 <b>GO — J&amp;KBANK</b>
-🕐 11:38 IST  ·  Confidence 5/10
+🟢 <b>GO — TENNIND</b>
+🕐 12:40 IST  ·  Confidence 6/10
 
-📥 Buy  <b>₹144.5</b>  (max ₹144.8)
+📥 Buy  <b>₹495.5</b>  (max ₹495.9)
 ⏳ <b>Wait for dip</b>
-🛑 Stop loss  <b>₹142.8</b>
-🎯 Target 1  <b>₹147.5</b>  (sell half)
-🎯 Target 2  <b>₹149.5</b>
-📦 Qty  <b>546</b> shares
+🛑 Stop loss  <b>₹493.4</b>
+🎯 Target 1  <b>₹502</b>  (sell half)
+🎯 Target 2  <b>₹505.5</b>
+📦 Qty  <b>201</b> shares
 
 📝 <b>Draft order</b> (you place it)
 ⏳ <b>Don't place the buy yet</b>
 Wait for 🔔 BUY TRIGGER (green
-5-min close back above 144.2)
-Then: Qty <code>546</code> · Limit <code>144.8</code>
-SL-M trigger  <code>142.8</code>
-Sell half  <code>273</code> @ <code>147.5</code>
-📲 INDmoney: search <code>J&amp;KBANK</code>
+5-min close back above 495.2)
+Then: Qty <code>201</code> · Limit <code>495.9</code>
+SL-M trigger  <code>493.4</code>
+Sell half  <code>100</code> @ <code>502</code>
+📲 INDmoney: search <code>TENNIND</code>
 
 <b>✅ Buy only if</b>
-• Dips to ₹144.2–144.8
-• Green 5-min close, above VWAP 143.46
+• Retests ₹495.2–495.8 (VWAP)
+• Green 5-min close above ₹495.2
 
 <b>❌ Cancel if</b>
-• Not triggered by 13:15
-• Hits ₹147.5 before the dip
-• 5-min close below ₹143.4
+• Not triggered by 14:00
+• Hits ₹499 before the dip
+• 5-min close below ₹494.6
 
 <b>💰 Risk vs reward</b>
-Max loss ≈ ₹1,000
-Reward ≈ 1.6× the risk (T1)
+Max loss ≈ ₹500
+Net reward 2.4× the risk
 
 <b>Why this stock</b>
-• Banks best breadth (61% &gt; VWAP)
-• +2.1% vs Nifty −0.2%
-• Retest entry, not a chase
+• Auto sector strongest today
+• Bounce at VWAP, EMAs stacked up
+• Volume 2.7× usual
 
 <b>Skipped</b>
-• APOLLOTYRE — R:R 1.2
-• UGROCAP — weak R:R
-• CGCL — +3.3%, no chase
+• TRITURBINE — chop, supply 462–464
+• ADANIPORTS — R:R 0.3
+• CGCL — breakout failed
 
-💡 Choppy tape, weak volume: small bet.
-<i>Educational analysis from market data, not SEBI-registered investment advice. Intraday trading is high risk; you place and manage any order yourself.</i>
+⚠️ Choppy tape, size is small
+📡 Watcher checks every 5 min
+<i>Educational analysis, not SEBI-registered advice. You place orders yourself.</i>

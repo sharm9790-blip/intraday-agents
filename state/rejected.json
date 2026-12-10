@@ -2,9 +2,12 @@
  "date": "2026-12-10",
  "symbols": {
   "HEROMOTORS": "10:40 net R:R 0.9 at day-high T1; flips on pullback hold 111.0 or 5-min close >113.4 on vol_x>2",
-  "CGCL": "11:38 +3.3% no-chase, watch only; flips on pullback to VWAP ~235 and bounce",
+  "CGCL": "12:40 failed breakout, faded to 238.4; flips on 5-min close >241.1 on vol >=150k",
   "LTFOODS": "10:40 10x vol on +0.6% absorption; flips on 5-min close >415.1 on volume or hold of 410",
   "APOLLOTYRE": "11:38 net R:R 1.2, T1 at R2/day high; flips on 5-min close >440.2 on rising volume",
-  "UGROCAP": "11:38 near no-chase line, R:R poor at live; flips on 5-min close >83.85 on volume 1.5x"
+  "UGROCAP": "11:38 near no-chase line, R:R poor at live; flips on 5-min close >83.85 on volume 1.5x",
+  "TRITURBINE": "12:40 chop under ORB high 461.9/day high 464.4, weak sector; flips on 5-min close >462 on vol 1.5x above VWAP",
+  "ADANIPORTS": "12:40 R:R 0.3, capped by PDH 1922; flips on 5-min close >1923 on volume",
+  "FIEMIND": "12:40 +4.5% no-chase, thin volume; flips on pullback to VWAP ~2085 and bounce"
  }
 }
