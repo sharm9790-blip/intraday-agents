@@ -1,6 +1,29 @@
 {
- "date": "2026-12-09",
- "open": [],
+ "date": "2026-12-10",
+ "open": [
+  {
+   "symbol": "MPHASIS",
+   "yahoo": "MPHASIS.NS",
+   "price": 2431.8,
+   "sl": 2445.14,
+   "t1": 2411.79,
+   "t2": 2398.45,
+   "qty": 41,
+   "sector": "Information Technology",
+   "at": "10:35"
+  },
+  {
+   "symbol": "BSE",
+   "yahoo": "BSE.NS",
+   "price": 4034.5,
+   "sl": 4072.4,
+   "t1": 3977.65,
+   "t2": 3939.75,
+   "qty": 24,
+   "sector": "Financial Services",
+   "at": "10:35"
+  }
+ ],
  "days": {
   "2026-11-16": [
    {
