@@ -1,12 +1,4 @@
 {
  "date": "2026-12-10",
- "symbols": {
-  "CGCL": {
-   "at": "11:10",
-   "rejected_at": "10:40",
-   "level": 237.2,
-   "kind": "day high",
-   "close": 238.7
-  }
- }
+ "symbols": {}
 }
