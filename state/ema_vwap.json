@@ -1,6 +1,8 @@
 {
  "date": "2026-12-10",
- "sent": [],
+ "sent": [
+  "12:30"
+ ],
  "settled": false,
  "ratio": 1.0,
  "src": "fut",
