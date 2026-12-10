@@ -1,22 +1,21 @@
-🧪 <b>PAPER</b> · Nifty premarket
-🌍 GIFT −119 · US fut −0.7%
-Asia up · VIX 14.4 · Brent $90
-📅 Fed hiked 25 bp (hawkish)
+🧪 <b>PAPER</b> · Nifty options
+⚪ <b>NO TRADE — 09:34 IST</b>
 
-<pre>Level        Nifty
-Call wall    26,000
-Yday high    26,042
-Yday close   25,963
-Yday low     25,840
-Put floor    25,700</pre>
-Max pain 26,000 · PCR 0.90
-Next walls: C 26,200 · P 25,500
-Expiry Tue 15 Dec · lot 65
+📈 Nifty 25,977 (+0.05%) · VIX 14.4
+🧱 Calls 26,000 · Puts 25,900
+PCR 0.95 · Lot 65 · Exp 15 Dec
 
-<b>Bull</b>: 25,840 holds, back
-over 25,963 → test 26,000
-<b>Bear</b>: gap-down ~25,850,
-break 25,840 → 25,700 puts
-💡 Bias: mild down, wait 09:30
+<b>Why not</b>
+• 26,008 poke rejected, no close
+  above 26,010 / OR high
+• 26000 CE OI still rising 10.5M
+• R:R to 26,100 only ~1.4
 
+<b>Would flip to 26000 CE if</b>
+• 5-min close &gt; 26,010 by 10:45
+• Call OI flat/falling, prem ≤₹190
+
+💡 Pin 25,900–26,000 likely
+
+🔎 Next check: 10:00 IST
 <i>Paper trade for testing only, not SEBI-registered investment advice. Options trading is high risk.</i>
