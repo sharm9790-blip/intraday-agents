@@ -1,1 +1,30 @@
-{"date": "2026-12-10", "verdict_id": "2026-12-10_1232", "mode": "paper", "plan": null}
+{
+ "date": "2026-12-10",
+ "verdict_id": "2026-12-10_1335",
+ "mode": "paper",
+ "plan": {
+  "side": "PE",
+  "contract": "NIFTY 15 DEC 25850 PE",
+  "ind_key": "INDONN9Y7IBA",
+  "strike": 25850,
+  "expiry": "2026-12-15",
+  "lot_size": 65,
+  "delta": 0.51,
+  "spot_trigger": 25795,
+  "spot_sl": 25847,
+  "spot_t1": 25700,
+  "spot_t2": 25650,
+  "premium_entry": 168,
+  "premium_max": 172,
+  "premium_sl": 142,
+  "premium_t1": 216,
+  "premium_t2": 242,
+  "deadline": "14:00",
+  "confidence": 5.5,
+  "why": "Confirmed breakdown below OR low/VWAP with heavy call writing overhead; enter only on new day-low 5-min close with volume",
+  "lots": 1,
+  "qty": 65,
+  "risk": 1755,
+  "rr": 1.74
+ }
+}
