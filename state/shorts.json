@@ -22,6 +22,17 @@
    "qty": 24,
    "sector": "Financial Services",
    "at": "10:35"
+  },
+  {
+   "symbol": "JSWENERGY",
+   "yahoo": "JSWENERGY.NS",
+   "price": 480.5,
+   "sl": 484.09,
+   "t1": 475.12,
+   "t2": 471.53,
+   "qty": 208,
+   "sector": "Power",
+   "at": "11:34"
   }
  ],
  "days": {
