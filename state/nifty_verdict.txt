@@ -1,22 +1,23 @@
 🧪 <b>PAPER</b> · Nifty options
-⚪ <b>NO TRADE — 11:32 IST</b>
+⚪ <b>NO TRADE — 12:32 IST</b>
 
-📈 Nifty 25,871 (−0.35%) · VIX n/a
-🧱 Calls 26,000 (14.4M) · Puts 25,900 / 25,800
-PCR 0.77 · IV ~12.5
+📈 Nifty 25,854 (−0.42%) · VIX n/a
+🧱 Calls 26,000 (14.8M) · 25,900
+🛡 Puts 25,900 / 25,800
+PCR 0.76 · IV ~12.7 (falling)
 
 <b>Why not</b>
-• 80 min in 25,848–25,895 box
-• No close below 25,830 yet
-• Call + put OI both building ATM
+• 2h+ in 25,848–25,895 box
+• No 5-min close below 25,830
+• R:R ~1.4 without gamma help
 💡 Range day: buyers lose to decay
 
 <b>Flips to GO if</b>
-• PE: 5-min close 25,800–25,830,
-  25850 PE ≤ ₹158, before 12:45
-• CE: close back above VWAP ~25,915
+• PE: 5-min close 25,800–25,828,
+  vol ≥ 25k, before 13:15,
+  25850 PE ≤ ₹150
+• CE: close back above VWAP ~25,905
 
-📊 10:35 PE plan: not filled (code)
 📊 Paper record: 1 plan, 0 trades
-🔎 Next check: 12:32 IST
+🔎 Next check: 13:35 IST
 <i>Paper trade for testing only, not SEBI-registered investment advice. Options trading is high risk.</i>
