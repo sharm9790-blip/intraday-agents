@@ -1,22 +1,51 @@
-🔴 <b>NO TRADE</b>
-🕐 13:42 IST
+🟢 <b>GO — GRAPHITE</b>
+🕐 10:40 IST  ·  Confidence 6/10
 
-Choppy day: only 27% of stocks
-above VWAP, Nifty -0.2%.
+📥 Buy  <b>₹844</b>  (max ₹845)
+⏳ <b>Wait for dip</b>
+🛑 Stop loss  <b>₹837.5</b>
+🎯 Target 1  <b>₹862</b>  (sell half)
+🎯 Target 2  <b>₹872</b>
+📦 Qty  <b>118</b> shares
 
-<b>Why nothing</b>
-• HCLTECH: stalled at 1600 call
-  wall. Net R:R 0.7 (need 1.5)
-• ZYDUSLIFE: net R:R 1.2, dead tape
-• NYKAA: net R:R 0.7, range-bound
+⚡ <b>HIGH CONFIDENCE 6/10</b>
+📝 <b>Draft order</b> (you place it)
+⏳ <b>Don't place the buy yet</b>
+Wait for 🔔 BUY TRIGGER (green
+5-min close back above 843)
+Then: Qty <code>118</code> · Limit <code>845</code>
+SL-M trigger  <code>837.5</code>
+Sell half  <code>59</code> @ <code>862</code>
+📲 INDmoney: search <code>GRAPHITE</code>
 
-<b>Watching</b>
-• HCLTECH close above 1606 on
-  volume
-• ZYDUSLIFE close above 1235
-• NYKAA close above 384.5
+<b>✅ Buy only if</b>
+• Dips to ₹843–844.5 (VWAP)
+• Green 5-min close above ₹843
+• Nifty not at fresh day low
 
-Fed event after hours: IT
-rotation may unwind.
+<b>❌ Cancel if</b>
+• Not triggered by 11:35
+• Hits ₹860 before the dip
+• 5-min close below ₹838
 
+<b>💰 Risk vs reward</b>
+Max loss ≈ ₹850
+Profit ≈ ₹1,060 (T1) · ₹2,710 (T1+T2)
+Reward 2.4× the risk
+
+<b>Why this stock</b>
+• +2.3% vs Nifty -0.2%
+• Above 9/21/50 EMA, near VWAP
+• Volume 9.7× usual
+
+<b>Careful</b>
+• MACD flat, ASM unverified
+• Day high 851.85 nearby
+
+<b>Skipped</b>
+• HEROMOTORS — net R:R 0.9
+• CGCL — chase, RSI 71
+• LTFOODS — 10× vol, flat move
+
+📡 Watcher checks every 5 min
 <i>Educational analysis from market data, not SEBI-registered investment advice. Intraday trading is high risk; you place and manage any order yourself.</i>

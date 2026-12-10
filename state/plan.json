@@ -1,10 +1,32 @@
 {
- "date": "2026-12-09",
- "verdict_id": "2026-12-09_1342",
- "go_count": 2,
+ "date": "2026-12-10",
+ "verdict_id": "2026-12-10_1040",
+ "go_count": 1,
  "connectors": {
-  "indmoney": true,
+  "indmoney": null,
   "investsights": true
  },
- "plan": null
+ "plan": {
+  "symbol": "GRAPHITE",
+  "yahoo": "GRAPHITE.NS",
+  "name": "Graphite India",
+  "side": "long",
+  "entry_type": "dip",
+  "confidence": 6,
+  "zone_low": 843.0,
+  "zone_high": 844.5,
+  "entry": 844.0,
+  "max_entry": 845.0,
+  "trigger_close_above": 843.0,
+  "sl": 837.5,
+  "t1": 862.0,
+  "t2": 872.0,
+  "qty": 118,
+  "atr5": 4.85,
+  "deadline": "11:35",
+  "cancel_if_high_reaches": 860.0,
+  "cancel_if_close_below": 838.0,
+  "exit_if_close_below_after_entry": 839.5,
+  "time_stop": "15:00"
+ }
 }
