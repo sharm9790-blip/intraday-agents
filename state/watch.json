@@ -3,13 +3,17 @@
  "verdict_id": null,
  "live": [],
  "log": [],
- "health": {},
- "last_run": "08:45",
+ "health": {
+  "ready": true
+ },
+ "last_run": "09:35",
  "taken": [],
  "trades": 0,
  "day_trades": 0,
- "nifty_id": "2026-12-10_0844_pre",
- "open_slots": [],
+ "nifty_id": "2026-12-10_0934",
+ "open_slots": [
+  "09:35"
+ ],
  "ema_slots": [],
  "cues": [
   "pre"
@@ -18,5 +22,6 @@
   "pre"
  ],
  "fire_error": null,
- "pre_id": "2026-12-10_0850"
+ "pre_id": "2026-12-10_0850",
+ "pre_done": {}
 }
