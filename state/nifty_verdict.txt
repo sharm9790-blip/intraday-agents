@@ -1,16 +1,15 @@
-🧪 <b>PAPER</b> · Nifty day report
+🧪 <b>PAPER</b> · Nifty premarket
+🌍 Cues stale (last 10 Dec) · VIX 14.5 · read gap at 09:08
+📅 Event: none big · expiry Tue 15 Dec
 
-<b>Today</b>
-<pre>Contract   Result      P&amp;L
-25850 PE   Not filled      0
-25850 PE   Time stop  +1,435</pre>
-<i>Filled ₹168 13:40, out ₹191.15</i>
-<i>15:00 (T1 ₹216 missed by ₹0.5)</i>
+<pre>Level        Nifty
+Yday high    26,008
+Call wall    26,000
+Max pain     25,850
+Yday close   25,719
+Yday low     25,704
+Put floor    25,500</pre>
+PCR 0.62 · heavy call writing 25,800–26,000
+💡 Bias: mild down (closed at low), wait for 09:30
 
-<b>Last 20 days</b> (after costs)
-Trades 1 · Win rate 100%
-Net ₹+1,435 · Profit factor n/a
-Not filled: 1
-
-💡 Day 1: far too early to judge
 <i>Paper trade for testing only, not SEBI-registered investment advice. Options trading is high risk.</i>
