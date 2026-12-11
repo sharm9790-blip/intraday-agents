@@ -5,19 +5,21 @@
  "log": [],
  "health": {
   "ready": true,
-  "gap_09:34": true
+  "gap_09:34": true,
+  "gap_10:38": true
  },
- "last_run": "10:38",
+ "last_run": "11:34",
  "taken": [],
  "trades": 0,
  "day_trades": 0,
- "nifty_id": "2026-12-11_1033",
+ "nifty_id": "2026-12-11_1133",
  "open_slots": [
   "09:30"
  ],
  "ema_slots": [
   "10:30",
-  "10:35"
+  "10:35",
+  "11:30"
  ],
  "cues": [
   "pre"
@@ -28,8 +30,8 @@
  "fire_error": null,
  "pre_id": "2026-12-11_0850",
  "pre_done": {},
- "scan_slot": "10:30",
- "last_fire": "10:30",
- "fired_at": "10:34",
+ "scan_slot": "11:30",
+ "last_fire": "11:30",
+ "fired_at": "11:34",
  "verdicts": 1
 }

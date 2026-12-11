@@ -22,6 +22,17 @@
    "qty": 292,
    "sector": "Financial Services",
    "at": "10:34"
+  },
+  {
+   "symbol": "PREMIERENE",
+   "yahoo": "PREMIERENE.NS",
+   "price": 815.7,
+   "sl": 820.15,
+   "t1": 809.03,
+   "t2": 804.58,
+   "qty": 122,
+   "sector": "Capital Goods",
+   "at": "11:34"
   }
  ],
  "days": {
