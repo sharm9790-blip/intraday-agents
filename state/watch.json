@@ -29,27 +29,31 @@
     "confidence": 5,
     "sector": "Consumer Services",
     "rules_v": "2026-11-16",
-    "start": "12:39"
+    "start": "12:39",
+    "buy_at": "13:35"
    },
-   "status": "waiting",
+   "status": "in_zone",
    "since": "12:39",
-   "paper_booked": 0
+   "paper_booked": 0,
+   "triggered": "13:35"
   }
  ],
  "log": [
-  "12:39 JUBLFOOD 415.40 VWAP \u20b9411.16 status waiting"
+  "12:39 JUBLFOOD 415.40 VWAP \u20b9411.16 status waiting",
+  "13:35 JUBLFOOD 412.65 VWAP \u20b9411.47 status in_zone"
  ],
  "health": {
   "ready": true,
   "gap_09:34": true,
   "gap_10:38": true,
-  "gap_11:38": true
+  "gap_11:38": true,
+  "gap_12:39": true
  },
- "last_run": "12:39",
+ "last_run": "13:35",
  "taken": [],
- "trades": 0,
- "day_trades": 0,
- "nifty_id": "2026-12-11_1236",
+ "trades": 1,
+ "day_trades": 1,
+ "nifty_id": "2026-12-11_1331",
  "open_slots": [
   "09:30"
  ],
@@ -58,7 +62,8 @@
   "10:35",
   "11:30",
   "11:35",
-  "12:35"
+  "12:35",
+  "13:35"
  ],
  "cues": [
   "pre"
@@ -69,9 +74,9 @@
  "fire_error": null,
  "pre_id": "2026-12-11_0850",
  "pre_done": {},
- "scan_slot": "12:30",
- "last_fire": "12:30",
- "fired_at": "12:35",
+ "scan_slot": "13:30",
+ "last_fire": "13:30",
+ "fired_at": "13:35",
  "verdicts": 3,
  "plans": [
   {
