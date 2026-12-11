@@ -1,32 +1,10 @@
 {
  "date": "2026-12-11",
- "verdict_id": "2026-12-11_1040",
+ "verdict_id": "2026-12-11_1146",
  "go_count": 1,
  "connectors": {
   "indmoney": null,
   "investsights": true
  },
- "plan": {
-  "symbol": "SYMBIOTEC",
-  "yahoo": "SYMBIOTEC.NS",
-  "name": "Symbiotec Pharmalab",
-  "side": "long",
-  "entry_type": "dip",
-  "confidence": 5,
-  "zone_low": 1576.0,
-  "zone_high": 1584.0,
-  "entry": 1580.0,
-  "max_entry": 1584.0,
-  "trigger_close_above": 1576.0,
-  "sl": 1566.0,
-  "t1": 1625.0,
-  "t2": 1650.0,
-  "qty": 63,
-  "atr5": 11.1,
-  "deadline": "12:30",
-  "cancel_if_high_reaches": 1612.0,
-  "cancel_if_close_below": 1568.0,
-  "exit_if_close_below_after_entry": 1572.0,
-  "time_stop": "15:00"
- }
+ "plan": null
 }

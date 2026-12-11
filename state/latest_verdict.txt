@@ -1,40 +1,24 @@
-🟢 <b>GO (conditions) — SYMBIOTEC</b>
-🕐 10:40 IST  ·  Confidence 5/10
+🔴 <b>NO TRADE</b>
+🕐 11:46 IST
 
-📥 Buy  <b>₹1,580</b>  (max ₹1,584)
-⏳ <b>Wait for dip</b>
-🛑 Stop loss  <b>₹1,566</b>
-🎯 Target 1  <b>₹1,625</b>  (sell half)
-🎯 Target 2  <b>₹1,650</b>
-📦 Qty  <b>63</b> shares
+Weak, choppy day: Nifty -0.2%,
+only 28% of stocks above VWAP.
+Global sell-off, CPI tomorrow.
 
-📝 <b>Draft order</b> (you place it)
-⏳ <b>Don't place the buy yet</b>
-Wait for 🔔 BUY TRIGGER (green
-5-min close back above 1576)
-Then: Qty <code>63</code> · Limit <code>1584</code>
-SL-M trigger  <code>1566</code>
-Sell half  <code>31</code> @ <code>1625</code>
-📲 INDmoney: search <code>SYMBIOTEC</code>
+<b>Checked</b>
+• CEATLTD: +4%, near day high,
+  dip entries barred, no R:R
+• VIYASH: R:R 0.6, capped
+• VIJAYA, SHILPAMED, MANORAMA:
+  rejected (R:R 0.96 / 1.22 / 1.39)
 
-<b>✅ Buy only if</b>
-• Dips to ₹1,576–1,584
-• VWAP 1,575 holds on 5-min close
+<b>Flips on 5-min close above</b>
+• CEATLTD 3728 (2x volume)
+• VIYASH 234.95
+• VIJAYA 1644
+• SHILPAMED 912
+• MANORAMA 1843
 
-<b>❌ Cancel if</b>
-• Not triggered by 12:30
-• Hits ₹1,612 before the dip
-• 5-min close below ₹1,568
+Sitting out is a fine result.
 
-<b>💰 Risk vs reward</b>
-Max loss ≈ ₹962
-Reward ≈ 2.9× the risk
-
-<b>Skipped</b>
-• OLECTRA — R:R 0.9
-• NH — R:R 0.8
-• APOLLOTYRE — R:R 1.0
-• JSWENERGY — call wall 500
-
-💡 Choppy tape, global sell-off. Small size.
 <i>Educational analysis from market data, not SEBI-registered investment advice. Intraday trading is high risk; you place and manage any order yourself.</i>
