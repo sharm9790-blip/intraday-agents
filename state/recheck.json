@@ -1,26 +1,4 @@
 {
  "date": "2026-12-11",
- "symbols": {
-  "JSWENERGY": {
-   "at": "13:15",
-   "rejected_at": "10:40",
-   "level": 490.0,
-   "kind": "flip level",
-   "close": 493.35
-  },
-  "BPCL": {
-   "at": "13:25",
-   "rejected_at": "12:39",
-   "level": 301.4,
-   "kind": "flip level",
-   "close": 302.05
-  },
-  "MANKIND": {
-   "at": "13:10",
-   "rejected_at": "12:39",
-   "level": 2773.0,
-   "kind": "flip level",
-   "close": 2782.5
-  }
- }
+ "symbols": {}
 }
