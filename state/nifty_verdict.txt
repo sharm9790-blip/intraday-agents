@@ -1,19 +1,14 @@
-🧪 <b>PAPER</b> · Nifty options
-⚪ <b>NO TRADE — 13:31 IST</b>
+🧪 <b>PAPER</b> · Nifty day report
 
-📈 Nifty 25,884 (+0.6%)
-🧱 Calls 26,000 · Puts 25,700
-PCR 1.23 · VWAP 25,729
+<b>Today</b>
+<pre>Contract   Result      P&amp;L
+25750 CE   Not filled    0</pre>
+Net today ₹0 · 1 plan, 0 fills
 
-<b>Why not</b>
-• No 5m close above 25,905 yet
-• R:R ~1.5 under 26,000 wall
-• Volume fading, Friday theta
-💡 Re-check if 5m close &gt;25,905
-   on vol ≥45k, or dip holds 25,850
+<b>Last 20 days</b> (after costs)
+Trades 1 · Win rate 100%
+Net ₹+1,435 · Profit factor n/a
+Not filled: 2
 
-📋 12:36 25750 CE: not filled
-📊 Paper record: 1 trade · +₹1,435
-
-🔎 Next: day report ~15:10 IST
+💡 &lt;3 weeks: too early to judge
 <i>Paper trade for testing only, not SEBI-registered investment advice. Options trading is high risk.</i>
