@@ -1,15 +1,18 @@
-🧪 <b>PAPER</b> · Nifty premarket
-🌍 Cues stale (last 10 Dec) · VIX 14.5 · read gap at 09:08
-📅 Event: none big · expiry Tue 15 Dec
+🧪 <b>PAPER</b> · Nifty options
+⚪ <b>NO TRADE — 09:34 IST</b>
 
-<pre>Level        Nifty
-Yday high    26,008
-Call wall    26,000
-Max pain     25,850
-Yday close   25,719
-Yday low     25,704
-Put floor    25,500</pre>
-PCR 0.62 · heavy call writing 25,800–26,000
-💡 Bias: mild down (closed at low), wait for 09:30
+📈 Nifty 25,719 (0.0%) · VIX 14.5
+🧱 Calls 25,700-800 · Puts 25,500
+PCR 0.78 · Max pain ~25,850
 
+<b>Why not</b>
+• Gap −129 filled to prev close
+• No 5-min close above 25,720
+• Fresh call writing at 25,700
+• R:R to 25,800 only 1.26
+
+💡 Flip: close &gt; 25,735, 25,700
+CE OI falling, dip holds 25,690
+
+🔎 Next check: 10:35 IST
 <i>Paper trade for testing only, not SEBI-registered investment advice. Options trading is high risk.</i>
