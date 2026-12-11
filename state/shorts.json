@@ -1,6 +1,29 @@
 {
- "date": "2026-12-10",
- "open": [],
+ "date": "2026-12-11",
+ "open": [
+  {
+   "symbol": "GVT&D",
+   "yahoo": "GVT&D.NS",
+   "price": 4127.6,
+   "sl": 4170.4,
+   "t1": 4063.4,
+   "t2": 4020.6,
+   "qty": 23,
+   "sector": "Capital Goods",
+   "at": "10:34"
+  },
+  {
+   "symbol": "FEDERALBNK",
+   "yahoo": "FEDERALBNK.NS",
+   "price": 342.3,
+   "sl": 344.2,
+   "t1": 339.45,
+   "t2": 337.55,
+   "qty": 292,
+   "sector": "Financial Services",
+   "at": "10:34"
+  }
+ ],
  "days": {
   "2026-11-16": [
    {
