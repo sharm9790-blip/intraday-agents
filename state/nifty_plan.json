@@ -1,1 +1,30 @@
-{"date": "2026-12-11", "verdict_id": "2026-12-11_1133", "mode": "paper", "plan": null}
+{
+ "date": "2026-12-11",
+ "verdict_id": "2026-12-11_1236",
+ "mode": "paper",
+ "plan": {
+  "side": "CE",
+  "contract": "NIFTY 15 DEC 25750 CE",
+  "ind_key": "INDONHJ5KS00",
+  "strike": 25750,
+  "expiry": "2026-12-15",
+  "lot_size": 65,
+  "delta": 0.55,
+  "spot_trigger": 25760,
+  "spot_sl": 25710,
+  "spot_t1": 25850,
+  "spot_t2": 25900,
+  "premium_entry": 159,
+  "premium_max": 163.5,
+  "premium_sl": 131,
+  "premium_t1": 212,
+  "premium_t2": 245,
+  "deadline": "13:00",
+  "confidence": 6,
+  "why": "Confirmed box breakout above VWAP with put writing at 25,700/25,750; enter only on pullback to 25,750-25,765 for net R:R ~1.8",
+  "lots": 1,
+  "qty": 65,
+  "risk": 1884,
+  "rr": 1.79
+ }
+}
