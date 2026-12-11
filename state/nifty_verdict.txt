@@ -1,29 +1,19 @@
 🧪 <b>PAPER</b> · Nifty options
-🟢 <b>BUY 25750 CE</b> · 15 Dec
-🕐 12:36 IST · Confidence 6/10
+⚪ <b>NO TRADE — 13:31 IST</b>
 
-📈 Dip to 25,750–765, then
-5-min closes hold &gt; 25,745
-💰 Premium ~<b>₹159</b> (max ₹163.5)
-🛑 SL: Nifty 25,710 / ₹131
-🎯 T1 ₹212 · T2 ₹245
-📦 1 lot (65 qty) · Δ 0.55
+📈 Nifty 25,884 (+0.6%)
+🧱 Calls 26,000 · Puts 25,700
+PCR 1.23 · VWAP 25,729
 
-<b>Risk vs reward</b> (code)
-Max loss ≈ ₹1,884
-Net R:R 1.79
+<b>Why not</b>
+• No 5m close above 25,905 yet
+• R:R ~1.5 under 26,000 wall
+• Volume fading, Friday theta
+💡 Re-check if 5m close &gt;25,905
+   on vol ≥45k, or dip holds 25,850
 
-<b>Why</b>
-• Box break, 5-min close &gt; 25,755
-• 100 pts above VWAP 25,684
-• Puts written 25,700 (165 L)
-• PCR 0.86 → 0.98
-
-<b>Cancel if</b>
-• Not filled by 13:00
-• 5-min close &lt; 25,745 first
-• 25,800 call OI jumps again
-• Not at T1 by 14:15 → exit
-
+📋 12:36 25750 CE: not filled
 📊 Paper record: 1 trade · +₹1,435
+
+🔎 Next: day report ~15:10 IST
 <i>Paper trade for testing only, not SEBI-registered investment advice. Options trading is high risk.</i>

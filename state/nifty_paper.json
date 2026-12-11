@@ -76,7 +76,7 @@
   {
    "id": "2026-12-11_1236",
    "date": "2026-12-11",
-   "status": "pending",
+   "status": "not_filled",
    "side": "CE",
    "contract": "NIFTY 15 DEC 25750 CE",
    "ind_key": "INDONHJ5KS00",
@@ -99,7 +99,8 @@
    "lots": 1,
    "qty": 65,
    "risk": 1884,
-   "rr": 1.79
+   "rr": 1.79,
+   "pnl": 0
   }
  ]
 }
