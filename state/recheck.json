@@ -1,12 +1,12 @@
 {
- "date": "2026-12-10",
+ "date": "2026-12-11",
  "symbols": {
-  "LTFOODS": {
-   "at": "12:50",
+  "APOLLOTYRE": {
+   "at": "11:30",
    "rejected_at": "10:40",
-   "level": 415.1,
+   "level": 451.0,
    "kind": "flip level",
-   "close": 418.35
+   "close": 452.6
   }
  }
 }
