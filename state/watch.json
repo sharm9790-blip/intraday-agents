@@ -1,15 +1,51 @@
 {
  "date": "2026-12-11",
- "verdict_id": "2026-12-11_1146",
- "live": [],
- "log": [],
+ "verdict_id": "2026-12-11_1239",
+ "live": [
+  {
+   "symbol": "JUBLFOOD",
+   "vid": "2026-12-11_1239",
+   "plan": {
+    "symbol": "JUBLFOOD",
+    "yahoo": "JUBLFOOD.NS",
+    "name": "Jubilant FoodWorks",
+    "side": "long",
+    "zone_low": 412.8,
+    "zone_high": 413.6,
+    "entry": 413.4,
+    "max_entry": 413.6,
+    "trigger_close_above": 412.8,
+    "sl": 410.8,
+    "t1": 418.5,
+    "t2": 421.5,
+    "qty": 241,
+    "atr5": 2.16,
+    "deadline": "14:00",
+    "cancel_if_high_reaches": 418.5,
+    "cancel_if_close_below": 411.0,
+    "exit_if_close_below_after_entry": 410.9,
+    "time_stop": "15:00",
+    "entry_type": "dip",
+    "confidence": 5,
+    "sector": "Consumer Services",
+    "rules_v": "2026-11-16",
+    "start": "12:39"
+   },
+   "status": "waiting",
+   "since": "12:39",
+   "paper_booked": 0
+  }
+ ],
+ "log": [
+  "12:39 JUBLFOOD 415.40 VWAP \u20b9411.16 status waiting"
+ ],
  "health": {
   "ready": true,
   "gap_09:34": true,
   "gap_10:38": true,
   "gap_11:38": true
  },
- "last_run": "12:35",
+ "last_run": "12:39",
  "taken": [],
  "trades": 0,
  "day_trades": 0,
@@ -36,5 +72,33 @@
  "scan_slot": "12:30",
  "last_fire": "12:30",
  "fired_at": "12:35",
- "verdicts": 2
+ "verdicts": 3,
+ "plans": [
+  {
+   "symbol": "JUBLFOOD",
+   "yahoo": "JUBLFOOD.NS",
+   "name": "Jubilant FoodWorks",
+   "side": "long",
+   "zone_low": 412.8,
+   "zone_high": 413.6,
+   "entry": 413.4,
+   "max_entry": 413.6,
+   "trigger_close_above": 412.8,
+   "sl": 410.8,
+   "t1": 418.5,
+   "t2": 421.5,
+   "qty": 241,
+   "atr5": 2.16,
+   "deadline": "14:00",
+   "cancel_if_high_reaches": 418.5,
+   "cancel_if_close_below": 411.0,
+   "exit_if_close_below_after_entry": 410.9,
+   "time_stop": "15:00",
+   "entry_type": "dip",
+   "confidence": 5,
+   "sector": "Consumer Services",
+   "rules_v": "2026-11-16",
+   "start": "12:39"
+  }
+ ]
 }

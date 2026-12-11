@@ -1,12 +1,4 @@
 {
  "date": "2026-12-11",
- "symbols": {
-  "APOLLOTYRE": {
-   "at": "11:30",
-   "rejected_at": "10:40",
-   "level": 451.0,
-   "kind": "flip level",
-   "close": 452.6
-  }
- }
+ "symbols": {}
 }
