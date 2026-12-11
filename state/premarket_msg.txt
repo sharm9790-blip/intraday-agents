@@ -1,23 +1,16 @@
-🌅 <b>PREMARKET WATCHLIST · 08:52</b>
+🌅 <b>PREMARKET · 08:50</b>
 
-🌍 US flat · Asia up (Kospi +2.2%)
-🛢 Brent -2.4% · VIX 14.4
-📅 No major events today
+🌍 <b>Global sell-off</b>
+US -3% · Nikkei -3.2%
+Kospi -4.5% · HSI -1.7%
+🛢 Brent -2.0% · ₹92.66 (-0.2%)
+📉 Nifty -0.9% yday · VIX 14.5
 
-<b>Watchlist</b> (₹; buy only above, never before 09:20)
-<pre>Stock      Above   SL   T1  Qty
-GLENMARK  3062.7 3001.5 3172.9 14
-MOTILALOFS 1290.9 1255.8 1354.2 25</pre>
-<b>Why</b>
-• GLENMARK — pharma 52w high, +2.5%
-• MOTILALOFS — capital mkts 52w high
+<b>Watchlist: none</b>
+Candle scan was empty (stale data)
+and cues are risk-off, so no
+long breakout list today.
 
-💡 Limited data: candle scan was empty,
-list built from 52-week-high movers.
-
-⏳ <b>Don't buy before 09:20.</b>
-🔔 The bot sends BUY NOW when the
-first 5-min candle closes above the
-level on good volume. Not by 09:40 → dropped.
-Final list follows ~09:12.
+💡 Expect a weak gap-down open.
+Pre-open check ~09:08.
 <i>Analysis only, not advice. You place orders yourself.</i>
