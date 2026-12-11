@@ -1,47 +1,18 @@
-🟢 <b>GO — JUBLFOOD</b>
-🕐 12:39 IST  ·  Confidence 5/10
+🔴 <b>NO TRADE — 13:40 scan</b>
+🕐 13:40 IST
 
-📥 Buy  <b>₹413.4</b>  (max ₹413.6)
-⏳ <b>Wait for dip</b>
-🛑 Stop loss  <b>₹410.8</b>
-🎯 Target 1  <b>₹418.5</b>  (sell half)
-🎯 Target 2  <b>₹421.5</b>
-📦 Qty  <b>241</b> shares
+<pre>₹ Stock     Why
+BPCL      R:R&lt;1.5, double top
+JSWENERGY faded, R:R 0.4
+HINDPETRO dup OMC, call wall
+MANKIND   breakout failed</pre>
 
-📝 <b>Draft order</b> (you place it)
-⏳ <b>Don't place the buy yet</b>
-Wait for 🔔 BUY TRIGGER (green
-5-min close back above 412.8)
-Then: Qty <code>241</code> · Limit <code>413.6</code>
-SL-M trigger  <code>410.8</code>
-Sell half  <code>120</code> @ <code>418.5</code>
-📲 INDmoney: search <code>JUBLFOOD</code>
+<b>🔁 Flips on</b>
+• BPCL 5-min close &gt;₹303.6, 2x vol
+• HINDPETRO close &gt;₹397, 2x vol
 
-<b>✅ Buy only if</b>
-• Dips to ₹412.8–413.6
-• Green 5-min close above ₹412.8
-• Nifty holds its day low
+JUBLFOOD plan stays live.
 
-<b>❌ Cancel if</b>
-• Not triggered by 14:00
-• Hits ₹418.5 before the dip
-• 5-min close below ₹411
+💡 Late day, RSI 74 and fading volume: sitting out.
 
-<b>💰 Risk vs reward</b>
-Max loss ≈ ₹706
-Profit ≈ ₹600 (T1) · ₹1,550 (T1+T2)
-Reward 1.6× the risk
-
-<b>Why this stock</b>
-• Above VWAP, EMAs stacked up
-• Up 2.4% vs Nifty 0.3%
-• No results or news today
-
-<b>Skipped</b>
-• BPCL — call writing, R:R 1.2
-• ASHOKLEY — R:R 0.85
-• APOLLOTYRE — +3.5% chase
-
-💡 Choppy day, so wait for the dip.
-📡 Watcher checks every 5 min
-<i>Educational analysis, not SEBI-registered advice. You place orders yourself.</i>
+<i>Educational analysis from market data, not SEBI-registered investment advice. Intraday trading is high risk; you place and manage any order yourself.</i>
