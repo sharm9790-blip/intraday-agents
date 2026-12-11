@@ -1,19 +1,19 @@
 🧪 <b>PAPER</b> · Nifty options
-⚪ <b>NO TRADE — 10:33 IST</b>
+⚪ <b>NO TRADE — 11:33 IST</b>
 
-📈 Nifty 25,669 (−0.2%) · VIX 14.5
-🧱 Calls 25,800 · Puts 25,600-700
-PCR 0.94 (was 0.78)
+📈 Nifty 25,670 (−0.2%) · VIX 14.5
+🧱 Calls 25,650-700 · Puts 25,500-600
+PCR 0.86 (was 0.94)
 
 <b>Why not</b>
-• Breakout at 25,754 failed
-• Spot on VWAP, no close &lt; 25,665
-• Fresh put OI at 25,600/650
-• PE R:R only 1.2, IV falling
+• Box 25,633–25,692 on VWAP
+• Put walls build at 25,600/550
+• PE R:R only 1.2–1.3
+• Theta ~₹160/lot/hr, IV easing
 
-💡 Flip PE: close &lt; 25,640,
-put OI stops rising, by 12:30
+💡 PE: close &lt; 25,625 + put OI
+flat, by 13:00
 💡 CE only on close &gt; 25,755
 
-🔎 Next check: 11:35 IST
+🔎 Next check: 12:05 IST
 <i>Paper trade for testing only, not SEBI-registered investment advice. Options trading is high risk.</i>
