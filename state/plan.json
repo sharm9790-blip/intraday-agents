@@ -1,10 +1,32 @@
 {
  "date": "2026-12-11",
- "verdict_id": "2026-12-11_1146",
- "go_count": 1,
+ "verdict_id": "2026-12-11_1239",
+ "go_count": 2,
  "connectors": {
-  "indmoney": null,
+  "indmoney": true,
   "investsights": true
  },
- "plan": null
+ "plan": {
+  "symbol": "JUBLFOOD",
+  "yahoo": "JUBLFOOD.NS",
+  "name": "Jubilant FoodWorks",
+  "side": "long",
+  "zone_low": 412.8,
+  "zone_high": 413.6,
+  "entry": 413.4,
+  "max_entry": 413.6,
+  "trigger_close_above": 412.8,
+  "sl": 410.8,
+  "t1": 418.5,
+  "t2": 421.5,
+  "qty": 241,
+  "atr5": 2.16,
+  "deadline": "14:00",
+  "cancel_if_high_reaches": 418.5,
+  "cancel_if_close_below": 411.0,
+  "exit_if_close_below_after_entry": 410.9,
+  "time_stop": "15:00",
+  "entry_type": "dip",
+  "confidence": 5
+ }
 }

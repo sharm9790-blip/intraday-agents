@@ -1,24 +1,47 @@
-🔴 <b>NO TRADE</b>
-🕐 11:46 IST
+🟢 <b>GO — JUBLFOOD</b>
+🕐 12:39 IST  ·  Confidence 5/10
 
-Weak, choppy day: Nifty -0.2%,
-only 28% of stocks above VWAP.
-Global sell-off, CPI tomorrow.
+📥 Buy  <b>₹413.4</b>  (max ₹413.6)
+⏳ <b>Wait for dip</b>
+🛑 Stop loss  <b>₹410.8</b>
+🎯 Target 1  <b>₹418.5</b>  (sell half)
+🎯 Target 2  <b>₹421.5</b>
+📦 Qty  <b>241</b> shares
 
-<b>Checked</b>
-• CEATLTD: +4%, near day high,
-  dip entries barred, no R:R
-• VIYASH: R:R 0.6, capped
-• VIJAYA, SHILPAMED, MANORAMA:
-  rejected (R:R 0.96 / 1.22 / 1.39)
+📝 <b>Draft order</b> (you place it)
+⏳ <b>Don't place the buy yet</b>
+Wait for 🔔 BUY TRIGGER (green
+5-min close back above 412.8)
+Then: Qty <code>241</code> · Limit <code>413.6</code>
+SL-M trigger  <code>410.8</code>
+Sell half  <code>120</code> @ <code>418.5</code>
+📲 INDmoney: search <code>JUBLFOOD</code>
 
-<b>Flips on 5-min close above</b>
-• CEATLTD 3728 (2x volume)
-• VIYASH 234.95
-• VIJAYA 1644
-• SHILPAMED 912
-• MANORAMA 1843
+<b>✅ Buy only if</b>
+• Dips to ₹412.8–413.6
+• Green 5-min close above ₹412.8
+• Nifty holds its day low
 
-Sitting out is a fine result.
+<b>❌ Cancel if</b>
+• Not triggered by 14:00
+• Hits ₹418.5 before the dip
+• 5-min close below ₹411
 
-<i>Educational analysis from market data, not SEBI-registered investment advice. Intraday trading is high risk; you place and manage any order yourself.</i>
+<b>💰 Risk vs reward</b>
+Max loss ≈ ₹706
+Profit ≈ ₹600 (T1) · ₹1,550 (T1+T2)
+Reward 1.6× the risk
+
+<b>Why this stock</b>
+• Above VWAP, EMAs stacked up
+• Up 2.4% vs Nifty 0.3%
+• No results or news today
+
+<b>Skipped</b>
+• BPCL — call writing, R:R 1.2
+• ASHOKLEY — R:R 0.85
+• APOLLOTYRE — +3.5% chase
+
+💡 Choppy day, so wait for the dip.
+📡 Watcher checks every 5 min
+<i>Educational analysis, not SEBI-registered advice. You place orders yourself.</i>

@@ -3,12 +3,16 @@
  "symbols": {
   "OLECTRA": "10:40 net R:R 0.88, T1 on R2/day high; flips on 5-min close >1029.5",
   "NH": "10:40 net R:R 0.8, at VWAP, MACD flat; flips on 5-min close >2135",
-  "APOLLOTYRE": "10:40 R:R ~1.0, last30 stalling; flips on 5-min close >451 on volume",
+  "APOLLOTYRE": "12:39 +3.5% chase, no flip; flips on 5-min close >455 vol>=2x",
   "JSWENERGY": "10:40 net R:R 0.74, call wall 500, unexplained vol; flips on 5-min close >490",
   "CEATLTD": "11:45 weak day bars dips; buy-now R:R 0.25, +4% chase; flips on 5-min close >3728 vol>=2x usual",
   "VIYASH": "11:45 buy-now R:R 0.6, capped by pdh; flips on 5-min close >234.95 vol>1.5x",
   "VIJAYA": "11:45 net R:R 0.96; flips on 5-min close >1644 vol>8k/bar",
   "SHILPAMED": "11:45 distribution, net R:R 1.22; flips on 5-min close >912",
-  "MANORAMA": "11:45 net R:R 1.39, thin; flips on 5-min close >1843 vol>2k/bar"
+  "MANORAMA": "11:45 net R:R 1.39, thin; flips on 5-min close >1843 vol>2k/bar",
+  "BPCL": "12:39 net R:R 1.2, day-high double top, CE OI +112%; flips on 5-min close >301.4 vol>=1.5x",
+  "ASHOKLEY": "12:39 net R:R 0.85, vol 1.2x; flips on 5-min close >152.5 vol>=1.5x",
+  "ICICILIFE": "12:39 R:R ~1.0 under 461; flips on 5-min close >461",
+  "MANKIND": "12:39 R:R 0.75; flips on 5-min close >2773"
  }
 }
