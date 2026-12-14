@@ -1,4 +1,12 @@
 {
- "date": "2026-12-11",
- "symbols": {}
+ "date": "2026-12-14",
+ "symbols": {
+  "LODHA": {
+   "at": "13:30",
+   "rejected_at": "11:38",
+   "level": 1246.0,
+   "kind": "flip level",
+   "close": 1248.9
+  }
+ }
 }
