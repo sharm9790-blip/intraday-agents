@@ -1,32 +1,10 @@
 {
  "date": "2026-12-14",
- "verdict_id": "2026-12-14_1038",
+ "verdict_id": "2026-12-14_1138",
  "go_count": 1,
  "connectors": {
-  "indmoney": null,
+  "indmoney": true,
   "investsights": true
  },
- "plan": {
-  "symbol": "SUNPHARMA",
-  "yahoo": "SUNPHARMA.NS",
-  "name": "Sun Pharmaceutical",
-  "side": "long",
-  "zone_low": 1978.0,
-  "zone_high": 1982.0,
-  "entry": 1980.0,
-  "max_entry": 1982.0,
-  "trigger_close_above": 1978.0,
-  "sl": 1965.0,
-  "t1": 2010.0,
-  "t2": 2030.0,
-  "qty": 50,
-  "atr5": 9.39,
-  "deadline": "13:30",
-  "cancel_if_high_reaches": 2002.0,
-  "cancel_if_close_below": 1968.0,
-  "exit_if_close_below_after_entry": 1970.0,
-  "time_stop": "15:00",
-  "entry_type": "dip",
-  "confidence": 5
- }
+ "plan": null
 }

@@ -3,6 +3,11 @@
  "symbols": {
   "BAJAJFINSV": "10:38 extended RSI 74, trigger R:R 0.4, lenders weak; flips on 5-min close >1912 vol>=2x",
   "IREDA": "10:38 at VWAP, EQ/ASM unchecked, lenders weak; flips on 5-min close >123.8 vol>=1.5x",
-  "IIFLCAPS": "10:38 retest net R:R 1.2; flips on 5-min close >331 vol>=2x"
+  "IIFLCAPS": "10:38 retest net R:R 1.2; flips on 5-min close >331 vol>=2x",
+  "LODHA": "11:38 net R:R 1.1-1.3, T1 on day high, volume dried up; flips on 5-min close >1246 vol>=2x",
+  "MPHASIS": "11:38 net R:R 1.3, 2500 call wall, IT weak; flips on 5-min close >2459 vol>=40k",
+  "HDFCLIFE": "11:38 net R:R ~1, 600 call wall; flips on 5-min close >608.4 vol>=2x",
+  "COROMANDEL": "11:38 entry missed, call writing caps; flips on 5-min close >2029 vol>=2x",
+  "KRN": "11:38 ASM/EQ unverified, ask-heavy, up 4.3%; flips on 5-min close >1058.5 vol>=2x"
  }
 }
