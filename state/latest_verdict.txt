@@ -1,19 +1,18 @@
-🔴 <b>NO TRADE</b> — 12:39 IST
+🔴 <b>NO TRADE</b> — 13:37 IST
 
 Weak tape, nothing clears
 net R:R 1.5 after costs.
 
 <pre>Stock    Why             Flips&gt;
-EMCURE   at high, thin   2244
-STYLEBAA R:R 1.2, +4%    649.8
-SUNPHARM wall 2000       2000
-GREAVESC missed, asks    362</pre>
-Flip = 5-min close above, on volume.
+HDFCAMC  R:R 1.2, wall   2762
+BALUFORG R:R 0.6, ASM?   534</pre>
+Flip = 5-min close above, on volume
+(HDFCAMC 2x, BALUFORGE 2.5x).
 
-📊 Nifty -0.35%
-Only 31% of stocks above VWAP
-Banks -1.4%
+📊 Nifty -0.37%
+Only 26% of stocks above VWAP
+Capital mkts +2% (narrow)
 
-💡 Dip plans barred on weak days. Re-scan after 13:30 for EMCURE pullback.
+💡 HDFCAMC T1 sits under 2800 call wall. Needs Nifty above VWAP too.
 
 <i>Educational analysis from market data, not SEBI-registered investment advice. Intraday trading is high risk; you place and manage any order yourself.</i>
