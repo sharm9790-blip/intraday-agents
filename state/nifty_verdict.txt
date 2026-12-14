@@ -1,22 +1,22 @@
 🧪 <b>PAPER</b> · Nifty options
-⚪ <b>NO TRADE — 10:36 IST</b>
+⚪ <b>NO TRADE — 11:34 IST</b>
 
-📈 Nifty 25,926 (+0.0%) · VIX 14.85
+📈 Nifty 25,866 (−0.2%) · VIX 14.85
 🧱 Calls 26,000 · Puts 25,900
-PCR 0.90 · Max pain 25,900
+PCR 0.85 · Max pain 25,900
 
 <b>Why not</b>
-• Box 25,878–25,947 since 09:35
-• Writers boxing 25.8k–26k
-• 1-DTE decay, R:R under 1.5
-• CPI timing unclear
+• Testing day low, no 5-min close
+• 25,800 put wall before target
+• Net R:R ~1.3, below 1.5
+• Puts + calls written: range pin
 💡 Expiry tomorrow: decay wins
 
-<b>Flip to GO</b>
-• PE: 5-min close &lt; 25,870
-  + vol &gt;30k, PE OI falling
-• CE: 5-min close &gt; 26,050
-  + 26,000 CE OI covering
+<b>Flip to GO (25900 PE)</b>
+• 5-min close &lt; 25,860, vol &gt;15k
+• 25,900/25,850 PE OI falling
+• Premium ≤ ₹116, by 12:15
 
-🔎 Next check: 11:05 IST
+🔎 Next check: next run
+📊 Paper record: 1 trade · +₹1,435
 <i>Paper trade for testing only, not SEBI-registered investment advice. Options trading is high risk.</i>
