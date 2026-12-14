@@ -1,16 +1,14 @@
-🌅 <b>PREMARKET · 08:50</b>
+🌅 <b>PREMARKET WATCHLIST · 08:50</b>
 
-🌍 <b>Global sell-off</b>
-US -3% · Nikkei -3.2%
-Kospi -4.5% · HSI -1.7%
-🛢 Brent -2.0% · ₹92.66 (-0.2%)
-📉 Nifty -0.9% yday · VIX 14.5
+🌍 Nasdaq +1.1% · Asia up
+🛢 Brent -1.4% · INR firmer
+📅 CPI 10:30 (medium impact)
 
-<b>Watchlist: none</b>
-Candle scan was empty (stale data)
-and cues are risk-off, so no
-long breakout list today.
+<b>No watchlist today</b>
+• Momentum ranking file is stale
+• Yahoo data blocked in cloud run
+• No ranked candidates to vet
 
-💡 Expect a weak gap-down open.
-Pre-open check ~09:08.
+💡 Not guessing names without daily data. Intraday scans from 09:40 still run.
+
 <i>Analysis only, not advice. You place orders yourself.</i>
