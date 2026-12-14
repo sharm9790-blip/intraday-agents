@@ -1,23 +1,17 @@
-🧪 <b>PAPER</b> · Nifty options
-⚪ <b>NO TRADE — 13:35 IST</b>
+🧪 <b>PAPER</b> · Nifty day report
 
-📈 Nifty 25,879 (−0.2%) · VIX 14.85
-🧱 Calls 26,000 · Puts 25,800
-PCR 0.77 · Max pain 25,850
+<b>Today</b> · 14 Dec
+No paper trade today.
+5 checks, no GO: range day
+around max pain 25,850
 
-<b>Why not</b>
-• Range day, spot at max pain
-• 25,800 put writing still added
-• Trigger 89 pts away, thin vol
-• R:R to 25,750 only ~0.8
-💡 Expiry tomorrow: decay wins
+<b>Last 20 days</b> (after costs)
+Trades 1 · Win rate 100%
+Net ₹+1,435 · Profit factor n/a
+Not filled: 2 · Costs ₹70
 
-<b>Flip to GO</b>
-• PE: close &lt; 25,790, vol &gt;40k
-• 25,800 PE OI ≤ 14.3M, by 14:15
-• CE: close &gt; 25,905, calls unwind
-• Net R:R ≥ 1.5, entry by 14:30
+📅 Tomorrow is expiry (15 Dec):
+code blocks new trades.
 
-🔎 Next check: day report ~15:10
-📊 Paper record: 1 trade · +₹1,435
+💡 &lt;3 weeks: too early to judge
 <i>Paper trade for testing only, not SEBI-registered investment advice. Options trading is high risk.</i>
