@@ -1,121 +1,116 @@
 {
-"built": "2026-12-07",
+"built": "2026-12-14",
 "min_turnover_cr": 25,
 "min_price": 50,
 "source": "all NSE EQ series",
 "stocks": {
 "360ONE": {
-"tv": 101,
+"tv": 106,
 "fo": true,
 "ind": "Financial Services"
 },
 "63MOONS": {
-"tv": 27,
+"tv": 71,
 "fo": false,
 "ind": "Other"
 },
 "AARTIDRUGS": {
-"tv": 86,
+"tv": 28,
 "fo": false,
 "ind": "Other"
 },
-"AARTIIND": {
-"tv": 26,
-"fo": false,
-"ind": "Chemicals"
-},
 "AARTIPHARM": {
-"tv": 65,
+"tv": 69,
 "fo": false,
 "ind": "Healthcare"
 },
 "ABB": {
-"tv": 227,
+"tv": 207,
 "fo": true,
 "ind": "Capital Goods"
 },
 "ABCAPITAL": {
-"tv": 133,
+"tv": 122,
 "fo": true,
 "ind": "Financial Services"
 },
 "ABDL": {
-"tv": 66,
+"tv": 65,
 "fo": false,
 "ind": "Fast Moving Consumer Goods"
 },
-"ABREL": {
-"tv": 45,
-"fo": false,
-"ind": "Realty"
-},
 "ACE": {
-"tv": 64,
+"tv": 58,
 "fo": false,
 "ind": "Capital Goods"
 },
+"ACI": {
+"tv": 39,
+"fo": false,
+"ind": "Chemicals"
+},
 "ACMESOLAR": {
-"tv": 36,
+"tv": 37,
 "fo": false,
 "ind": "Power"
 },
 "ACUTAAS": {
-"tv": 178,
+"tv": 170,
 "fo": true,
 "ind": "Healthcare"
 },
 "ADANIENSOL": {
-"tv": 307,
+"tv": 347,
 "fo": true,
 "ind": "Power"
 },
 "ADANIENT": {
-"tv": 388,
+"tv": 455,
 "fo": true,
 "ind": "Metals & Mining"
 },
 "ADANIGREEN": {
-"tv": 551,
+"tv": 563,
 "fo": true,
 "ind": "Power"
 },
 "ADANIPORTS": {
-"tv": 492,
+"tv": 529,
 "fo": true,
 "ind": "Services"
 },
 "ADANIPOWER": {
-"tv": 335,
+"tv": 616,
 "fo": true,
 "ind": "Power"
 },
 "AEGISLOG": {
-"tv": 118,
+"tv": 101,
 "fo": false,
 "ind": "Oil Gas & Consumable Fuels"
 },
 "AEQUS": {
-"tv": 66,
+"tv": 59,
 "fo": false,
 "ind": "Capital Goods"
 },
 "AEROFLEX": {
-"tv": 64,
+"tv": 57,
 "fo": false,
 "ind": "Capital Goods"
 },
 "AETHER": {
-"tv": 55,
+"tv": 68,
 "fo": false,
 "ind": "Chemicals"
 },
 "AFCONS": {
-"tv": 137,
+"tv": 157,
 "fo": false,
 "ind": "Construction"
 },
 "AGARWALEYE": {
-"tv": 28,
+"tv": 26,
 "fo": false,
 "ind": "Other"
 },
@@ -125,57 +120,52 @@
 "ind": "Other"
 },
 "AIAENG": {
-"tv": 31,
+"tv": 37,
 "fo": false,
 "ind": "Capital Goods"
 },
 "AJANTPHARM": {
-"tv": 32,
+"tv": 30,
 "fo": false,
 "ind": "Healthcare"
 },
 "AJMERA": {
-"tv": 37,
+"tv": 38,
 "fo": false,
 "ind": "Other"
 },
-"ALEMBICLTD": {
+"AKUMS": {
 "tv": 30,
 "fo": false,
-"ind": "Other"
-},
-"ALICON": {
-"tv": 29,
-"fo": false,
-"ind": "Other"
+"ind": "Healthcare"
 },
 "ALIVUS": {
-"tv": 49,
+"tv": 31,
 "fo": false,
 "ind": "Other"
 },
 "ALKEM": {
-"tv": 104,
+"tv": 67,
 "fo": true,
 "ind": "Healthcare"
 },
 "AMBER": {
-"tv": 307,
+"tv": 219,
 "fo": true,
 "ind": "Consumer Durables"
 },
 "AMBUJACEM": {
-"tv": 102,
+"tv": 96,
 "fo": true,
 "ind": "Construction Materials"
 },
 "ANANDRATHI": {
-"tv": 49,
+"tv": 54,
 "fo": true,
 "ind": "Financial Services"
 },
 "ANANTRAJ": {
-"tv": 52,
+"tv": 43,
 "fo": false,
 "ind": "Realty"
 },
@@ -185,132 +175,132 @@
 "ind": "Other"
 },
 "ANGELONE": {
-"tv": 504,
+"tv": 520,
 "fo": true,
 "ind": "Financial Services"
 },
 "ANTHEM": {
-"tv": 49,
+"tv": 112,
 "fo": false,
 "ind": "Healthcare"
 },
 "ANURAS": {
-"tv": 74,
+"tv": 64,
 "fo": false,
 "ind": "Chemicals"
 },
 "AONESTEELS": {
-"tv": 99,
+"tv": 87,
 "fo": false,
 "ind": "Other"
 },
 "APARINDS": {
-"tv": 218,
+"tv": 234,
 "fo": true,
 "ind": "Capital Goods"
 },
+"APCOTEXIND": {
+"tv": 58,
+"fo": false,
+"ind": "Other"
+},
 "APLAPOLLO": {
-"tv": 1290,
+"tv": 1382,
 "fo": true,
 "ind": "Capital Goods"
 },
 "APLLTD": {
-"tv": 37,
+"tv": 32,
 "fo": false,
 "ind": "Other"
 },
 "APOLLO": {
-"tv": 485,
+"tv": 384,
 "fo": false,
 "ind": "Capital Goods"
 },
 "APOLLOHOSP": {
-"tv": 441,
+"tv": 415,
 "fo": true,
 "ind": "Healthcare"
 },
 "APOLLOTYRE": {
-"tv": 37,
+"tv": 53,
 "fo": false,
 "ind": "Automobile and Auto Components"
 },
 "APTUS": {
-"tv": 83,
+"tv": 74,
 "fo": false,
 "ind": "Financial Services"
 },
 "ARIS": {
-"tv": 55,
+"tv": 58,
 "fo": false,
 "ind": "Other"
 },
+"ARVIND": {
+"tv": 27,
+"fo": false,
+"ind": "Textiles"
+},
 "ASHOKA": {
-"tv": 80,
+"tv": 43,
 "fo": false,
 "ind": "Construction"
 },
 "ASHOKLEY": {
-"tv": 379,
+"tv": 387,
 "fo": true,
 "ind": "Capital Goods"
 },
 "ASIANPAINT": {
-"tv": 238,
+"tv": 232,
 "fo": true,
 "ind": "Consumer Durables"
 },
 "ASTERDM": {
-"tv": 87,
+"tv": 86,
 "fo": false,
 "ind": "Healthcare"
 },
 "ASTRAL": {
-"tv": 55,
+"tv": 47,
 "fo": true,
 "ind": "Capital Goods"
 },
 "ASTRAMICRO": {
-"tv": 76,
+"tv": 62,
 "fo": false,
 "ind": "Capital Goods"
 },
 "ATHERENERG": {
-"tv": 343,
+"tv": 346,
 "fo": true,
 "ind": "Automobile and Auto Components"
 },
 "AUBANK": {
-"tv": 209,
+"tv": 199,
 "fo": true,
 "ind": "Financial Services"
 },
+"AURIONPRO": {
+"tv": 91,
+"fo": false,
+"ind": "Information Technology"
+},
 "AUROPHARMA": {
-"tv": 255,
+"tv": 226,
 "fo": true,
 "ind": "Healthcare"
 },
 "AVALON": {
-"tv": 78,
+"tv": 77,
 "fo": false,
 "ind": "Capital Goods"
 },
-"AVANTEL": {
-"tv": 40,
-"fo": false,
-"ind": "Other"
-},
-"AVANTIFEED": {
-"tv": 83,
-"fo": false,
-"ind": "Fast Moving Consumer Goods"
-},
-"AWL": {
-"tv": 26,
-"fo": false,
-"ind": "Fast Moving Consumer Goods"
-},
 "AXISBANK": {
-"tv": 1131,
+"tv": 1140,
 "fo": true,
 "ind": "Financial Services"
 },
@@ -320,107 +310,102 @@
 "ind": "Capital Goods"
 },
 "AZAD": {
-"tv": 202,
+"tv": 213,
 "fo": false,
 "ind": "Capital Goods"
 },
 "BAJAJ-AUTO": {
-"tv": 413,
+"tv": 441,
 "fo": true,
 "ind": "Automobile and Auto Components"
 },
 "BAJAJFINSV": {
-"tv": 216,
+"tv": 247,
 "fo": true,
 "ind": "Financial Services"
 },
 "BAJAJHLDNG": {
-"tv": 67,
+"tv": 81,
 "fo": false,
 "ind": "Financial Services"
 },
 "BAJFINANCE": {
-"tv": 925,
+"tv": 858,
 "fo": true,
 "ind": "Financial Services"
 },
 "BALAMINES": {
-"tv": 35,
+"tv": 31,
 "fo": false,
 "ind": "Chemicals"
 },
 "BALKRISIND": {
-"tv": 31,
+"tv": 30,
 "fo": false,
 "ind": "Automobile and Auto Components"
 },
-"BALMLAWRIE": {
-"tv": 26,
-"fo": false,
-"ind": "Other"
-},
 "BALRAMCHIN": {
-"tv": 83,
+"tv": 87,
 "fo": false,
 "ind": "Fast Moving Consumer Goods"
 },
 "BALUFORGE": {
-"tv": 44,
+"tv": 42,
 "fo": false,
 "ind": "Capital Goods"
 },
 "BANCOINDIA": {
-"tv": 32,
+"tv": 112,
 "fo": false,
 "ind": "Automobile and Auto Components"
 },
 "BANDHANBNK": {
-"tv": 149,
+"tv": 132,
 "fo": true,
 "ind": "Financial Services"
 },
 "BANKBARODA": {
-"tv": 432,
+"tv": 383,
 "fo": true,
 "ind": "Financial Services"
 },
 "BANKINDIA": {
-"tv": 225,
+"tv": 256,
 "fo": true,
 "ind": "Financial Services"
 },
 "BBOX": {
-"tv": 103,
+"tv": 215,
 "fo": false,
 "ind": "Information Technology"
 },
 "BDL": {
-"tv": 161,
+"tv": 155,
 "fo": true,
 "ind": "Capital Goods"
 },
 "BEL": {
-"tv": 425,
+"tv": 486,
 "fo": true,
 "ind": "Capital Goods"
 },
 "BELRISE": {
-"tv": 187,
+"tv": 185,
 "fo": false,
 "ind": "Automobile and Auto Components"
 },
 "BEML": {
-"tv": 266,
+"tv": 296,
 "fo": false,
 "ind": "Capital Goods"
 },
-"BFUTILITIE": {
-"tv": 31,
+"BERGEPAINT": {
+"tv": 29,
 "fo": false,
-"ind": "Other"
+"ind": "Consumer Durables"
 },
 "BHARATFORG": {
-"tv": 222,
+"tv": 349,
 "fo": true,
 "ind": "Automobile and Auto Components"
 },
@@ -429,123 +414,118 @@
 "fo": true,
 "ind": "Telecommunication"
 },
-"BHARTIHEXA": {
-"tv": 26,
-"fo": false,
-"ind": "Telecommunication"
-},
 "BHEL": {
-"tv": 335,
+"tv": 327,
 "fo": true,
 "ind": "Capital Goods"
 },
 "BIOCON": {
-"tv": 94,
+"tv": 126,
 "fo": true,
 "ind": "Healthcare"
 },
 "BLKASHYAP": {
-"tv": 39,
+"tv": 37,
 "fo": false,
 "ind": "Other"
 },
 "BLSPOLY": {
-"tv": 358,
+"tv": 276,
 "fo": false,
 "ind": "Other"
 },
 "BLUESTARCO": {
-"tv": 105,
+"tv": 100,
 "fo": true,
 "ind": "Consumer Durables"
 },
 "BLUESTONE": {
-"tv": 37,
+"tv": 32,
 "fo": false,
 "ind": "Consumer Durables"
 },
 "BONFIG": {
-"tv": 77,
+"tv": 60,
 "fo": false,
 "ind": "Other"
 },
 "BORORENEW": {
-"tv": 35,
+"tv": 36,
 "fo": false,
 "ind": "Capital Goods"
 },
 "BOSCHLTD": {
-"tv": 209,
+"tv": 257,
 "fo": true,
 "ind": "Automobile and Auto Components"
 },
 "BPCL": {
-"tv": 161,
+"tv": 145,
 "fo": true,
 "ind": "Oil Gas & Consumable Fuels"
 },
 "BRIGADE": {
-"tv": 43,
+"tv": 45,
 "fo": false,
 "ind": "Realty"
 },
 "BRITANNIA": {
-"tv": 184,
+"tv": 206,
 "fo": true,
 "ind": "Fast Moving Consumer Goods"
 },
 "BSE": {
-"tv": 1373,
+"tv": 1414,
 "fo": true,
 "ind": "Financial Services"
 },
 "BSOFT": {
-"tv": 52,
+"tv": 74,
 "fo": false,
 "ind": "Information Technology"
 },
 "CAMS": {
-"tv": 137,
+"tv": 110,
 "fo": true,
 "ind": "Financial Services"
 },
 "CANBK": {
-"tv": 399,
+"tv": 392,
 "fo": true,
 "ind": "Financial Services"
 },
 "CAPLIPOINT": {
-"tv": 39,
+"tv": 32,
 "fo": false,
 "ind": "Healthcare"
 },
 "CARBORUNIV": {
-"tv": 46,
+"tv": 125,
 "fo": false,
 "ind": "Capital Goods"
 },
 "CARRARO": {
-"tv": 39,
+"tv": 94,
 "fo": false,
 "ind": "Other"
 },
 "CARTRADE": {
-"tv": 55,
+"tv": 70,
 "fo": false,
 "ind": "Consumer Services"
 },
 "CASTROLIND": {
-"tv": 33,
+"tv": 27,
 "fo": false,
 "ind": "Oil Gas & Consumable Fuels"
 },
 "CDSL": {
-"tv": 289,
+"tv": 287,
 "fo": true,
 "ind": "Financial Services"
 },
 "CEATLTD": {
-"tv": 27,
+"tv": 31,
 "fo": false,
 "ind": "Automobile and Auto Components"
 },
@@ -555,72 +535,82 @@
 "ind": "Construction"
 },
 "CENTUM": {
-"tv": 30,
+"tv": 80,
 "fo": false,
 "ind": "Capital Goods"
 },
 "CESC": {
-"tv": 28,
+"tv": 29,
 "fo": false,
 "ind": "Power"
 },
 "CGCL": {
-"tv": 159,
+"tv": 146,
 "fo": false,
 "ind": "Financial Services"
 },
 "CGPOWER": {
-"tv": 240,
+"tv": 238,
 "fo": true,
 "ind": "Capital Goods"
 },
 "CHEMPLASTS": {
-"tv": 31,
+"tv": 59,
 "fo": false,
 "ind": "Other"
 },
 "CHENNPETRO": {
-"tv": 116,
+"tv": 106,
 "fo": false,
 "ind": "Oil Gas & Consumable Fuels"
 },
 "CHOICEIN": {
-"tv": 45,
+"tv": 52,
 "fo": false,
 "ind": "Financial Services"
 },
 "CHOLAFIN": {
-"tv": 271,
+"tv": 280,
 "fo": true,
 "ind": "Financial Services"
 },
 "CIPLA": {
-"tv": 266,
+"tv": 286,
 "fo": true,
 "ind": "Healthcare"
 },
+"CMLL": {
+"tv": 42,
+"fo": false,
+"ind": "Other"
+},
 "CMPDI": {
-"tv": 55,
+"tv": 54,
+"fo": false,
+"ind": "Services"
+},
+"CMSINFO": {
+"tv": 25,
 "fo": false,
 "ind": "Services"
 },
 "COALINDIA": {
-"tv": 358,
+"tv": 382,
 "fo": true,
 "ind": "Oil Gas & Consumable Fuels"
 },
 "COCHINSHIP": {
-"tv": 189,
+"tv": 129,
 "fo": true,
 "ind": "Capital Goods"
 },
 "COFORGE": {
-"tv": 999,
+"tv": 1073,
 "fo": true,
 "ind": "Information Technology"
 },
 "COHANCE": {
-"tv": 117,
+"tv": 148,
 "fo": false,
 "ind": "Healthcare"
 },
@@ -630,57 +620,57 @@
 "ind": "Fast Moving Consumer Goods"
 },
 "CONCOR": {
-"tv": 46,
+"tv": 55,
 "fo": true,
 "ind": "Services"
 },
 "COROMANDEL": {
-"tv": 47,
+"tv": 37,
 "fo": true,
 "ind": "Chemicals"
 },
 "CORONA": {
-"tv": 26,
+"tv": 33,
 "fo": false,
 "ind": "Other"
 },
 "CPPLUS": {
-"tv": 67,
+"tv": 76,
 "fo": false,
 "ind": "Capital Goods"
 },
 "CRAFTSMAN": {
-"tv": 46,
+"tv": 59,
 "fo": false,
 "ind": "Automobile and Auto Components"
 },
 "CREDITACC": {
-"tv": 52,
+"tv": 64,
 "fo": false,
 "ind": "Financial Services"
 },
 "CROMPTON": {
-"tv": 109,
+"tv": 136,
 "fo": true,
 "ind": "Consumer Durables"
 },
 "CUB": {
-"tv": 135,
+"tv": 148,
 "fo": true,
 "ind": "Financial Services"
 },
 "CUMMINSIND": {
-"tv": 338,
+"tv": 291,
 "fo": true,
 "ind": "Capital Goods"
 },
 "CUPID": {
-"tv": 569,
+"tv": 570,
 "fo": false,
 "ind": "Fast Moving Consumer Goods"
 },
 "CYIENT": {
-"tv": 93,
+"tv": 114,
 "fo": false,
 "ind": "Information Technology"
 },
@@ -690,282 +680,282 @@
 "ind": "Fast Moving Consumer Goods"
 },
 "DALBHARAT": {
-"tv": 29,
+"tv": 36,
 "fo": false,
 "ind": "Construction Materials"
 },
 "DATAPATTNS": {
-"tv": 325,
+"tv": 432,
 "fo": true,
 "ind": "Capital Goods"
 },
 "DCBBANK": {
-"tv": 38,
+"tv": 36,
 "fo": false,
 "ind": "Financial Services"
 },
-"DCXINDIA": {
-"tv": 68,
-"fo": false,
-"ind": "Other"
-},
 "DEEPAKFERT": {
-"tv": 94,
+"tv": 95,
+"fo": false,
+"ind": "Chemicals"
+},
+"DEEPAKNTR": {
+"tv": 26,
 "fo": false,
 "ind": "Chemicals"
 },
 "DELHIVERY": {
-"tv": 127,
+"tv": 129,
 "fo": true,
 "ind": "Services"
 },
 "DELTACORP": {
-"tv": 75,
+"tv": 98,
 "fo": false,
 "ind": "Other"
 },
 "DHAMPURSUG": {
-"tv": 74,
+"tv": 75,
 "fo": false,
 "ind": "Other"
 },
 "DHOOTTRANS": {
-"tv": 78,
+"tv": 79,
 "fo": false,
 "ind": "Other"
 },
 "DIACABS": {
-"tv": 73,
+"tv": 92,
 "fo": false,
 "ind": "Capital Goods"
 },
 "DIVISLAB": {
-"tv": 939,
+"tv": 777,
 "fo": true,
 "ind": "Healthcare"
 },
 "DIXON": {
-"tv": 394,
+"tv": 508,
 "fo": true,
 "ind": "Consumer Durables"
 },
 "DLF": {
-"tv": 221,
+"tv": 209,
 "fo": true,
 "ind": "Realty"
 },
 "DMART": {
-"tv": 114,
+"tv": 133,
 "fo": true,
 "ind": "Consumer Services"
 },
 "DODLA": {
-"tv": 26,
+"tv": 28,
 "fo": false,
 "ind": "Other"
 },
 "DRREDDY": {
-"tv": 227,
+"tv": 287,
 "fo": true,
 "ind": "Healthcare"
 },
 "E2E": {
-"tv": 79,
-"fo": false,
-"ind": "Information Technology"
-},
-"EBGNG": {
-"tv": 37,
+"tv": 68,
 "fo": false,
 "ind": "Information Technology"
 },
 "ECLERX": {
-"tv": 28,
+"tv": 27,
 "fo": false,
 "ind": "Services"
 },
-"EDELALTS": {
-"tv": 31,
-"fo": false,
-"ind": "Other"
-},
 "EDELWEISS": {
-"tv": 47,
+"tv": 43,
 "fo": false,
 "ind": "Financial Services"
 },
 "EICHERMOT": {
-"tv": 544,
+"tv": 528,
 "fo": true,
 "ind": "Automobile and Auto Components"
 },
 "EIHOTEL": {
-"tv": 28,
+"tv": 33,
 "fo": false,
 "ind": "Consumer Services"
 },
+"ELECON": {
+"tv": 25,
+"fo": false,
+"ind": "Capital Goods"
+},
 "EMCURE": {
-"tv": 152,
+"tv": 144,
 "fo": false,
 "ind": "Healthcare"
 },
 "EMMVEE": {
-"tv": 50,
+"tv": 46,
 "fo": false,
 "ind": "Capital Goods"
 },
+"ENCUBE": {
+"tv": 424,
+"fo": false,
+"ind": "Other"
+},
 "ENDURANCE": {
-"tv": 30,
+"tv": 35,
 "fo": false,
 "ind": "Automobile and Auto Components"
 },
 "ENGINERSIN": {
-"tv": 99,
+"tv": 98,
 "fo": false,
 "ind": "Construction"
 },
 "ENRIN": {
-"tv": 287,
+"tv": 267,
 "fo": true,
 "ind": "Capital Goods"
 },
 "ENTERO": {
-"tv": 34,
+"tv": 26,
 "fo": false,
 "ind": "Consumer Services"
 },
 "EPACKPEB": {
-"tv": 52,
+"tv": 126,
 "fo": false,
 "ind": "Other"
 },
-"EQUITASBNK": {
-"tv": 52,
-"fo": false,
-"ind": "Financial Services"
-},
 "ESCORTS": {
-"tv": 35,
+"tv": 33,
 "fo": false,
 "ind": "Capital Goods"
 },
 "ESDS": {
-"tv": 64,
+"tv": 56,
 "fo": false,
 "ind": "Other"
 },
 "ETERNAL": {
-"tv": 722,
+"tv": 910,
 "fo": true,
 "ind": "Consumer Services"
 },
 "EXIDEIND": {
-"tv": 91,
+"tv": 86,
 "fo": false,
 "ind": "Automobile and Auto Components"
 },
-"FACT": {
-"tv": 45,
+"FAZE3Q": {
+"tv": 43,
 "fo": false,
-"ind": "Chemicals"
+"ind": "Other"
 },
 "FEDERALBNK": {
-"tv": 300,
+"tv": 302,
 "fo": true,
 "ind": "Financial Services"
 },
-"FIEMIND": {
-"tv": 27,
-"fo": false,
-"ind": "Automobile and Auto Components"
-},
 "FILATEX": {
-"tv": 41,
+"tv": 45,
 "fo": false,
 "ind": "Other"
 },
 "FINCABLES": {
-"tv": 140,
+"tv": 78,
 "fo": false,
 "ind": "Capital Goods"
 },
 "FIRSTCRY": {
-"tv": 195,
+"tv": 200,
 "fo": false,
 "ind": "Consumer Services"
 },
 "FIVESTAR": {
-"tv": 27,
+"tv": 29,
 "fo": false,
 "ind": "Financial Services"
 },
 "FLUOROCHEM": {
-"tv": 60,
+"tv": 92,
 "fo": false,
 "ind": "Chemicals"
 },
 "FOODLINK": {
-"tv": 82,
+"tv": 45,
 "fo": false,
 "ind": "Other"
 },
 "FORCEMOT": {
-"tv": 210,
+"tv": 276,
 "fo": true,
 "ind": "Automobile and Auto Components"
 },
 "FORTIS": {
-"tv": 138,
+"tv": 171,
 "fo": true,
 "ind": "Healthcare"
 },
 "FRACTAL": {
-"tv": 30,
+"tv": 29,
 "fo": false,
 "ind": "Information Technology"
 },
 "FSL": {
-"tv": 36,
+"tv": 37,
 "fo": false,
 "ind": "Services"
 },
 "GABRIEL": {
-"tv": 119,
+"tv": 48,
 "fo": false,
 "ind": "Automobile and Auto Components"
 },
 "GAIL": {
-"tv": 205,
+"tv": 234,
 "fo": true,
 "ind": "Oil Gas & Consumable Fuels"
 },
 "GALLANTT": {
+"tv": 30,
+"fo": false,
+"ind": "Capital Goods"
+},
+"GCSL": {
+"tv": 27,
+"fo": false,
+"ind": "Other"
+},
+"GENUSPOWER": {
 "tv": 34,
 "fo": false,
 "ind": "Capital Goods"
 },
 "GESHIP": {
-"tv": 97,
+"tv": 95,
 "fo": false,
 "ind": "Services"
 },
 "GLAND": {
-"tv": 125,
+"tv": 84,
 "fo": false,
 "ind": "Healthcare"
 },
 "GLASSWALL": {
-"tv": 38,
+"tv": 80,
 "fo": false,
 "ind": "Other"
 },
 "GLAXO": {
-"tv": 36,
+"tv": 26,
 "fo": false,
 "ind": "Healthcare"
 },
 "GLENMARK": {
-"tv": 192,
+"tv": 197,
 "fo": true,
 "ind": "Healthcare"
 },
@@ -975,42 +965,42 @@
 "ind": "Other"
 },
 "GMDCLTD": {
-"tv": 36,
+"tv": 27,
 "fo": false,
 "ind": "Metals & Mining"
 },
 "GMMPFAUDLR": {
-"tv": 48,
+"tv": 55,
 "fo": false,
 "ind": "Other"
 },
 "GMRAIRPORT": {
-"tv": 137,
+"tv": 148,
 "fo": true,
 "ind": "Services"
 },
 "GODFRYPHLP": {
-"tv": 103,
+"tv": 91,
 "fo": true,
 "ind": "Fast Moving Consumer Goods"
 },
 "GODREJCP": {
-"tv": 122,
+"tv": 133,
 "fo": true,
 "ind": "Fast Moving Consumer Goods"
 },
 "GODREJIND": {
-"tv": 87,
+"tv": 29,
 "fo": false,
 "ind": "Diversified"
 },
 "GODREJPROP": {
-"tv": 139,
+"tv": 151,
 "fo": true,
 "ind": "Realty"
 },
 "GOKEX": {
-"tv": 57,
+"tv": 89,
 "fo": false,
 "ind": "Textiles"
 },
@@ -1020,7 +1010,7 @@
 "ind": "Capital Goods"
 },
 "GRANULES": {
-"tv": 135,
+"tv": 101,
 "fo": false,
 "ind": "Healthcare"
 },
@@ -1030,227 +1020,262 @@
 "ind": "Capital Goods"
 },
 "GRASIM": {
-"tv": 241,
+"tv": 226,
 "fo": true,
 "ind": "Construction Materials"
 },
 "GREAVESCOT": {
-"tv": 324,
+"tv": 339,
 "fo": false,
 "ind": "Capital Goods"
 },
 "GROWW": {
-"tv": 859,
+"tv": 831,
 "fo": false,
 "ind": "Financial Services"
 },
 "GRSE": {
-"tv": 104,
+"tv": 100,
 "fo": false,
 "ind": "Capital Goods"
 },
 "GRWRHITECH": {
-"tv": 32,
+"tv": 33,
 "fo": false,
 "ind": "Capital Goods"
 },
 "GUJENERGY": {
-"tv": 27,
+"tv": 28,
+"fo": false,
+"ind": "Other"
+},
+"GUJVICTORY": {
+"tv": 420,
 "fo": false,
 "ind": "Other"
 },
 "GVT&D": {
-"tv": 282,
+"tv": 304,
 "fo": true,
 "ind": "Capital Goods"
 },
 "HAL": {
-"tv": 560,
+"tv": 558,
 "fo": true,
 "ind": "Capital Goods"
 },
 "HAPPSTMNDS": {
-"tv": 103,
+"tv": 108,
 "fo": false,
 "ind": "Information Technology"
 },
 "HAPPYFORGE": {
-"tv": 69,
+"tv": 64,
 "fo": false,
 "ind": "Capital Goods"
 },
 "HAVELLS": {
-"tv": 121,
+"tv": 107,
 "fo": true,
 "ind": "Consumer Durables"
 },
 "HBLENGINE": {
-"tv": 63,
+"tv": 58,
 "fo": false,
 "ind": "Capital Goods"
 },
 "HCLTECH": {
-"tv": 434,
+"tv": 562,
 "fo": true,
 "ind": "Information Technology"
 },
 "HDBFS": {
-"tv": 29,
+"tv": 28,
 "fo": false,
 "ind": "Financial Services"
 },
 "HDFCAMC": {
-"tv": 193,
+"tv": 176,
 "fo": true,
 "ind": "Financial Services"
 },
 "HDFCBANK": {
-"tv": 3194,
+"tv": 2966,
 "fo": true,
 "ind": "Financial Services"
 },
 "HDFCLIFE": {
-"tv": 191,
+"tv": 183,
 "fo": true,
 "ind": "Financial Services"
 },
 "HEGAM": {
-"tv": 370,
+"tv": 390,
 "fo": false,
 "ind": "Capital Goods"
 },
+"HEGRAPHITE": {
+"tv": 51,
+"fo": false,
+"ind": "Other"
+},
 "HEROMOTOCO": {
-"tv": 385,
+"tv": 447,
 "fo": true,
 "ind": "Automobile and Auto Components"
 },
 "HEROMOTORS": {
-"tv": 46,
+"tv": 41,
 "fo": false,
 "ind": "Other"
 },
+"HEXT": {
+"tv": 26,
+"fo": false,
+"ind": "Information Technology"
+},
 "HFCL": {
-"tv": 167,
+"tv": 194,
 "fo": false,
 "ind": "Telecommunication"
 },
+"HGINFRA": {
+"tv": 39,
+"fo": false,
+"ind": "Construction"
+},
+"HIKAL": {
+"tv": 56,
+"fo": false,
+"ind": "Other"
+},
+"HIMATSEIDE": {
+"tv": 26,
+"fo": false,
+"ind": "Other"
+},
 "HINDALCO": {
-"tv": 780,
+"tv": 680,
 "fo": true,
 "ind": "Metals & Mining"
 },
 "HINDCOPPER": {
-"tv": 211,
+"tv": 154,
 "fo": false,
 "ind": "Metals & Mining"
 },
 "HINDOILEXP": {
-"tv": 65,
+"tv": 59,
 "fo": false,
 "ind": "Other"
 },
 "HINDPETRO": {
-"tv": 178,
+"tv": 149,
 "fo": true,
 "ind": "Oil Gas & Consumable Fuels"
 },
 "HINDUNILVR": {
-"tv": 432,
+"tv": 511,
 "fo": true,
 "ind": "Fast Moving Consumer Goods"
 },
 "HINDZINC": {
-"tv": 222,
+"tv": 228,
 "fo": true,
 "ind": "Metals & Mining"
 },
 "HONASA": {
-"tv": 101,
+"tv": 80,
 "fo": false,
 "ind": "Fast Moving Consumer Goods"
 },
+"HPL": {
+"tv": 85,
+"fo": false,
+"ind": "Other"
+},
 "HSCL": {
-"tv": 47,
+"tv": 186,
 "fo": false,
 "ind": "Chemicals"
 },
 "HUBTOWN": {
-"tv": 154,
+"tv": 173,
 "fo": false,
 "ind": "Other"
 },
 "HUDCO": {
-"tv": 60,
+"tv": 48,
 "fo": false,
 "ind": "Financial Services"
 },
 "HYUNDAI": {
-"tv": 189,
+"tv": 198,
 "fo": true,
 "ind": "Automobile and Auto Components"
 },
 "ICICIAMC": {
-"tv": 95,
+"tv": 93,
 "fo": false,
 "ind": "Financial Services"
 },
 "ICICIBANK": {
-"tv": 2525,
+"tv": 2303,
 "fo": true,
 "ind": "Financial Services"
 },
 "ICICIGI": {
-"tv": 109,
+"tv": 107,
 "fo": true,
 "ind": "Financial Services"
 },
 "ICICILIFE": {
-"tv": 81,
+"tv": 63,
 "fo": true,
 "ind": "Financial Services"
 },
 "ICIL": {
-"tv": 74,
+"tv": 75,
 "fo": false,
 "ind": "Textiles"
 },
 "IDBI": {
-"tv": 33,
+"tv": 32,
 "fo": false,
 "ind": "Financial Services"
 },
 "IDEAFORGE": {
-"tv": 37,
+"tv": 48,
 "fo": false,
 "ind": "Other"
 },
 "IDFCFIRSTB": {
-"tv": 228,
+"tv": 234,
 "fo": true,
 "ind": "Financial Services"
 },
 "IEX": {
-"tv": 69,
+"tv": 68,
 "fo": false,
 "ind": "Financial Services"
 },
 "IFCI": {
-"tv": 63,
+"tv": 73,
 "fo": false,
 "ind": "Financial Services"
 },
 "IGIL": {
-"tv": 78,
+"tv": 82,
 "fo": false,
 "ind": "Services"
 },
 "IIFL": {
-"tv": 508,
+"tv": 411,
 "fo": false,
 "ind": "Financial Services"
 },
 "IIFLCAPS": {
-"tv": 94,
+"tv": 58,
 "fo": false,
 "ind": "Financial Services"
 },
@@ -1260,72 +1285,72 @@
 "ind": "Information Technology"
 },
 "INDGN": {
-"tv": 47,
+"tv": 40,
 "fo": false,
 "ind": "Healthcare"
 },
 "INDHOTEL": {
-"tv": 345,
+"tv": 304,
 "fo": true,
 "ind": "Consumer Services"
 },
 "INDIAGLYCO": {
-"tv": 38,
+"tv": 37,
 "fo": false,
 "ind": "Fast Moving Consumer Goods"
 },
 "INDIANB": {
-"tv": 170,
+"tv": 152,
 "fo": true,
 "ind": "Financial Services"
 },
 "INDIGO": {
-"tv": 473,
+"tv": 444,
 "fo": true,
 "ind": "Services"
 },
 "INDIGOPNTS": {
-"tv": 36,
+"tv": 38,
 "fo": false,
 "ind": "Consumer Durables"
 },
 "INDNIPPON": {
-"tv": 46,
+"tv": 44,
 "fo": false,
 "ind": "Other"
 },
 "INDOCO": {
-"tv": 50,
+"tv": 52,
 "fo": false,
 "ind": "Other"
 },
 "INDOMIM": {
-"tv": 149,
+"tv": 146,
 "fo": false,
 "ind": "Other"
 },
 "INDUSINDBK": {
-"tv": 375,
+"tv": 356,
 "fo": true,
 "ind": "Financial Services"
 },
 "INDUSTOWER": {
-"tv": 122,
+"tv": 108,
 "fo": true,
 "ind": "Telecommunication"
 },
 "INFY": {
-"tv": 1126,
+"tv": 1387,
 "fo": true,
 "ind": "Information Technology"
 },
 "INOXGREEN": {
-"tv": 29,
+"tv": 30,
 "fo": false,
 "ind": "Other"
 },
 "INOXINDIA": {
-"tv": 90,
+"tv": 97,
 "fo": false,
 "ind": "Capital Goods"
 },
@@ -1334,88 +1359,83 @@
 "fo": true,
 "ind": "Capital Goods"
 },
+"INTEGRIS": {
+"tv": 135,
+"fo": false,
+"ind": "Other"
+},
 "INTELLECT": {
-"tv": 43,
+"tv": 113,
 "fo": false,
 "ind": "Information Technology"
 },
 "IOC": {
-"tv": 164,
+"tv": 159,
 "fo": true,
 "ind": "Oil Gas & Consumable Fuels"
 },
-"IOLCP": {
-"tv": 58,
-"fo": false,
-"ind": "Other"
-},
 "IPCALAB": {
-"tv": 65,
+"tv": 61,
 "fo": false,
 "ind": "Healthcare"
 },
-"IRCON": {
-"tv": 29,
-"fo": false,
-"ind": "Construction"
-},
 "IRCTC": {
-"tv": 54,
+"tv": 36,
 "fo": false,
 "ind": "Consumer Services"
 },
 "IREDA": {
-"tv": 239,
+"tv": 201,
 "fo": false,
 "ind": "Financial Services"
 },
 "IRFC": {
-"tv": 125,
+"tv": 82,
 "fo": true,
 "ind": "Financial Services"
 },
 "ITC": {
-"tv": 611,
+"tv": 585,
 "fo": true,
 "ind": "Fast Moving Consumer Goods"
 },
 "ITCHOTELS": {
-"tv": 217,
+"tv": 233,
 "fo": false,
 "ind": "Consumer Services"
 },
 "ITI": {
-"tv": 137,
+"tv": 106,
 "fo": false,
 "ind": "Telecommunication"
 },
 "IVALUE": {
-"tv": 33,
+"tv": 105,
 "fo": false,
 "ind": "Other"
 },
 "J&KBANK": {
-"tv": 67,
+"tv": 66,
 "fo": false,
 "ind": "Financial Services"
 },
 "JAGRAN": {
-"tv": 35,
+"tv": 36,
 "fo": false,
 "ind": "Other"
 },
+"JAINREC": {
+"tv": 32,
+"fo": false,
+"ind": "Metals & Mining"
+},
 "JAMNAAUTO": {
-"tv": 33,
+"tv": 29,
 "fo": false,
 "ind": "Automobile and Auto Components"
 },
-"JARO": {
-"tv": 29,
-"fo": false,
-"ind": "Other"
-},
 "JINDALSTEL": {
-"tv": 95,
+"tv": 101,
 "fo": true,
 "ind": "Metals & Mining"
 },
@@ -1425,22 +1445,17 @@
 "ind": "Other"
 },
 "JIOFIN": {
-"tv": 238,
+"tv": 229,
 "fo": true,
 "ind": "Financial Services"
 },
-"JKCEMENT": {
-"tv": 25,
-"fo": false,
-"ind": "Construction Materials"
-},
 "JLHL": {
-"tv": 84,
+"tv": 85,
 "fo": false,
 "ind": "Other"
 },
 "JPL": {
-"tv": 716,
+"tv": 720,
 "fo": false,
 "ind": "Other"
 },
@@ -1450,187 +1465,177 @@
 "ind": "Metals & Mining"
 },
 "JSLL": {
-"tv": 83,
+"tv": 80,
 "fo": false,
 "ind": "Consumer Services"
 },
 "JSWCEMENT": {
-"tv": 65,
+"tv": 64,
 "fo": false,
 "ind": "Construction Materials"
 },
 "JSWENERGY": {
-"tv": 85,
+"tv": 138,
 "fo": true,
 "ind": "Power"
 },
 "JSWINFRA": {
-"tv": 67,
+"tv": 90,
 "fo": false,
 "ind": "Services"
 },
 "JSWSTEEL": {
-"tv": 279,
+"tv": 274,
 "fo": true,
 "ind": "Metals & Mining"
 },
 "JUBLFOOD": {
-"tv": 72,
+"tv": 54,
 "fo": true,
 "ind": "Consumer Services"
 },
+"JUBLPHARMA": {
+"tv": 26,
+"fo": false,
+"ind": "Healthcare"
+},
 "JWL": {
-"tv": 272,
+"tv": 273,
 "fo": false,
 "ind": "Capital Goods"
 },
 "JYOTICNC": {
-"tv": 52,
+"tv": 65,
 "fo": false,
 "ind": "Capital Goods"
 },
 "KAJARIACER": {
-"tv": 40,
+"tv": 32,
 "fo": false,
 "ind": "Consumer Durables"
 },
 "KALYANKJIL": {
-"tv": 1218,
+"tv": 876,
 "fo": true,
 "ind": "Consumer Durables"
 },
 "KANOHAR": {
-"tv": 122,
+"tv": 97,
 "fo": false,
 "ind": "Other"
 },
 "KARURVYSYA": {
-"tv": 154,
+"tv": 195,
 "fo": true,
 "ind": "Financial Services"
 },
 "KAYNES": {
-"tv": 540,
+"tv": 543,
 "fo": true,
 "ind": "Capital Goods"
 },
 "KDDL": {
-"tv": 72,
+"tv": 75,
 "fo": false,
 "ind": "Other"
 },
 "KEC": {
-"tv": 70,
+"tv": 131,
 "fo": false,
 "ind": "Construction"
 },
 "KEI": {
-"tv": 180,
+"tv": 201,
 "fo": true,
 "ind": "Capital Goods"
 },
-"KENNAMET": {
-"tv": 27,
-"fo": false,
-"ind": "Other"
-},
 "KFINTECH": {
-"tv": 104,
+"tv": 103,
 "fo": true,
 "ind": "Financial Services"
 },
 "KIMS": {
-"tv": 30,
+"tv": 28,
 "fo": false,
 "ind": "Healthcare"
 },
 "KIRLOSENG": {
-"tv": 70,
+"tv": 56,
 "fo": false,
 "ind": "Capital Goods"
 },
 "KISSHT": {
-"tv": 30,
+"tv": 28,
 "fo": false,
 "ind": "Financial Services"
 },
 "KITEX": {
-"tv": 173,
+"tv": 195,
 "fo": false,
 "ind": "Textiles"
 },
 "KMCSHIL": {
-"tv": 28,
-"fo": false,
-"ind": "Other"
-},
-"KMEW": {
-"tv": 48,
-"fo": false,
-"ind": "Services"
-},
-"KOPRAN": {
-"tv": 38,
-"fo": false,
-"ind": "Other"
-},
-"KOTAKBANK": {
-"tv": 859,
-"fo": true,
-"ind": "Financial Services"
-},
-"KPEL": {
 "tv": 27,
 "fo": false,
 "ind": "Other"
 },
+"KMEW": {
+"tv": 31,
+"fo": false,
+"ind": "Services"
+},
+"KOPRAN": {
+"tv": 39,
+"fo": false,
+"ind": "Other"
+},
+"KOTAKBANK": {
+"tv": 836,
+"fo": true,
+"ind": "Financial Services"
+},
 "KPIGREEN": {
-"tv": 151,
+"tv": 53,
 "fo": false,
 "ind": "Power"
 },
 "KPITTECH": {
-"tv": 58,
+"tv": 122,
 "fo": true,
 "ind": "Information Technology"
 },
 "KPRMILL": {
-"tv": 51,
+"tv": 60,
 "fo": false,
 "ind": "Textiles"
 },
 "KRN": {
-"tv": 33,
+"tv": 27,
 "fo": false,
 "ind": "Capital Goods"
 },
-"KROSS": {
-"tv": 28,
-"fo": false,
-"ind": "Other"
-},
 "KSHINTL": {
-"tv": 75,
+"tv": 83,
 "fo": false,
 "ind": "Other"
 },
 "KTKBANK": {
-"tv": 75,
+"tv": 54,
 "fo": false,
 "ind": "Financial Services"
 },
 "LALITHAA": {
-"tv": 101,
+"tv": 94,
 "fo": false,
 "ind": "Other"
 },
 "LALPATHLAB": {
-"tv": 64,
+"tv": 69,
 "fo": false,
 "ind": "Healthcare"
 },
 "LAURUSLABS": {
-"tv": 629,
+"tv": 642,
 "fo": true,
 "ind": "Healthcare"
 },
@@ -1640,52 +1645,57 @@
 "ind": "Other"
 },
 "LEMONTREE": {
-"tv": 56,
+"tv": 46,
 "fo": false,
 "ind": "Consumer Services"
 },
 "LENSKART": {
-"tv": 447,
+"tv": 422,
 "fo": false,
 "ind": "Consumer Services"
 },
 "LGEINDIA": {
-"tv": 283,
+"tv": 286,
 "fo": false,
 "ind": "Consumer Durables"
 },
 "LICHSGFIN": {
-"tv": 217,
+"tv": 219,
 "fo": true,
 "ind": "Financial Services"
 },
 "LICI": {
-"tv": 686,
+"tv": 647,
 "fo": true,
 "ind": "Financial Services"
 },
 "LLOYDSENGG": {
-"tv": 45,
+"tv": 40,
 "fo": false,
 "ind": "Capital Goods"
 },
 "LLOYDSME": {
-"tv": 72,
+"tv": 86,
 "fo": false,
 "ind": "Metals & Mining"
 },
 "LODHA": {
-"tv": 205,
+"tv": 204,
 "fo": true,
 "ind": "Realty"
 },
+"LOTUSDEV": {
+"tv": 28,
+"fo": false,
+"ind": "Realty"
+},
 "LT": {
-"tv": 709,
+"tv": 657,
 "fo": true,
 "ind": "Construction"
 },
 "LTF": {
-"tv": 111,
+"tv": 109,
 "fo": true,
 "ind": "Financial Services"
 },
@@ -1695,117 +1705,117 @@
 "ind": "Fast Moving Consumer Goods"
 },
 "LTM": {
-"tv": 133,
+"tv": 189,
 "fo": true,
 "ind": "Information Technology"
 },
 "LTTS": {
-"tv": 46,
+"tv": 52,
 "fo": false,
 "ind": "Information Technology"
 },
 "LUMAXTECH": {
-"tv": 37,
+"tv": 29,
 "fo": false,
 "ind": "Automobile and Auto Components"
 },
 "LUMINO": {
-"tv": 29,
+"tv": 25,
 "fo": false,
 "ind": "Other"
 },
 "LUPIN": {
-"tv": 174,
+"tv": 171,
 "fo": true,
 "ind": "Healthcare"
 },
 "M&M": {
-"tv": 845,
+"tv": 769,
 "fo": true,
 "ind": "Automobile and Auto Components"
 },
 "M&MFIN": {
-"tv": 82,
+"tv": 65,
 "fo": false,
 "ind": "Financial Services"
 },
 "MAHABANK": {
-"tv": 212,
+"tv": 252,
 "fo": true,
 "ind": "Financial Services"
 },
+"MAHACOAL": {
+"tv": 74,
+"fo": false,
+"ind": "Other"
+},
 "MAHSEAMLES": {
-"tv": 29,
+"tv": 27,
 "fo": false,
 "ind": "Other"
 },
 "MANAKCOAT": {
-"tv": 41,
+"tv": 30,
 "fo": false,
 "ind": "Other"
 },
 "MANAPPURAM": {
-"tv": 263,
+"tv": 229,
 "fo": true,
 "ind": "Financial Services"
 },
 "MANINDS": {
-"tv": 52,
+"tv": 33,
 "fo": false,
 "ind": "Other"
 },
 "MANIPALHOS": {
-"tv": 73,
+"tv": 76,
 "fo": false,
 "ind": "Other"
 },
 "MANKIND": {
-"tv": 131,
+"tv": 108,
 "fo": true,
 "ind": "Healthcare"
 },
-"MANORAMA": {
-"tv": 26,
-"fo": false,
-"ind": "Fast Moving Consumer Goods"
-},
 "MARICO": {
-"tv": 188,
+"tv": 199,
 "fo": true,
 "ind": "Fast Moving Consumer Goods"
 },
 "MARINE": {
-"tv": 41,
+"tv": 44,
 "fo": false,
 "ind": "Other"
 },
 "MARKSANS": {
-"tv": 30,
+"tv": 28,
 "fo": false,
 "ind": "Healthcare"
 },
 "MARSONS": {
-"tv": 111,
+"tv": 116,
 "fo": false,
 "ind": "Other"
 },
 "MARUTI": {
-"tv": 896,
+"tv": 825,
 "fo": true,
 "ind": "Automobile and Auto Components"
 },
 "MAXHEALTH": {
-"tv": 352,
+"tv": 353,
 "fo": true,
 "ind": "Healthcare"
 },
 "MAZDOCK": {
-"tv": 143,
+"tv": 171,
 "fo": true,
 "ind": "Capital Goods"
 },
 "MCX": {
-"tv": 895,
+"tv": 905,
 "fo": true,
 "ind": "Financial Services"
 },
@@ -1815,42 +1825,37 @@
 "ind": "Healthcare"
 },
 "MEESHO": {
-"tv": 826,
+"tv": 793,
 "fo": false,
 "ind": "Consumer Services"
 },
 "MFSL": {
-"tv": 152,
+"tv": 125,
 "fo": true,
 "ind": "Financial Services"
 },
 "MIDHANI": {
-"tv": 48,
+"tv": 37,
 "fo": false,
 "ind": "Capital Goods"
 },
 "MILKYMIST": {
-"tv": 38,
+"tv": 52,
 "fo": false,
 "ind": "Other"
 },
 "MOBIKWIK": {
-"tv": 29,
+"tv": 42,
 "fo": false,
 "ind": "Other"
 },
 "MOLBIO": {
-"tv": 87,
+"tv": 58,
 "fo": false,
 "ind": "Other"
 },
 "MOMSBELIEF": {
 "tv": 31,
-"fo": false,
-"ind": "Other"
-},
-"MONEYVIEW": {
-"tv": 221,
 "fo": false,
 "ind": "Other"
 },
@@ -1860,124 +1865,129 @@
 "ind": "Other"
 },
 "MOTHERSON": {
-"tv": 292,
+"tv": 310,
 "fo": true,
 "ind": "Automobile and Auto Components"
 },
 "MOTILALOFS": {
-"tv": 184,
+"tv": 174,
 "fo": true,
 "ind": "Financial Services"
 },
 "MPHASIS": {
-"tv": 149,
+"tv": 200,
 "fo": true,
 "ind": "Information Technology"
 },
 "MRF": {
-"tv": 67,
+"tv": 56,
 "fo": false,
 "ind": "Automobile and Auto Components"
 },
 "MRPL": {
-"tv": 62,
+"tv": 54,
 "fo": false,
 "ind": "Oil Gas & Consumable Fuels"
 },
-"MSTCLTD": {
-"tv": 53,
-"fo": false,
-"ind": "Services"
-},
 "MTARTECH": {
-"tv": 234,
+"tv": 240,
 "fo": false,
 "ind": "Capital Goods"
 },
+"MUFIN": {
+"tv": 27,
+"fo": false,
+"ind": "Other"
+},
 "MUTHOOTFIN": {
-"tv": 297,
+"tv": 319,
 "fo": true,
 "ind": "Financial Services"
 },
 "MVELECTRO": {
-"tv": 126,
+"tv": 103,
 "fo": false,
 "ind": "Other"
 },
 "NAM-INDIA": {
-"tv": 127,
+"tv": 124,
 "fo": true,
 "ind": "Financial Services"
 },
 "NATCOPHARM": {
-"tv": 69,
+"tv": 54,
 "fo": false,
 "ind": "Healthcare"
 },
 "NATIONALUM": {
-"tv": 212,
+"tv": 200,
 "fo": true,
 "ind": "Metals & Mining"
 },
 "NAUKRI": {
-"tv": 136,
+"tv": 155,
 "fo": true,
 "ind": "Consumer Services"
 },
-"NAVA": {
-"tv": 30,
-"fo": false,
-"ind": "Power"
-},
 "NAVINFLUOR": {
-"tv": 237,
+"tv": 229,
 "fo": true,
 "ind": "Chemicals"
 },
 "NAZARA": {
-"tv": 35,
+"tv": 33,
 "fo": false,
 "ind": "Media Entertainment & Publication"
 },
 "NBCC": {
-"tv": 50,
+"tv": 43,
 "fo": true,
 "ind": "Construction"
 },
 "NCC": {
-"tv": 29,
+"tv": 26,
 "fo": false,
 "ind": "Construction"
 },
+"NELCAST": {
+"tv": 35,
+"fo": false,
+"ind": "Other"
+},
 "NEOGEN": {
-"tv": 40,
+"tv": 43,
 "fo": false,
 "ind": "Chemicals"
 },
 "NESTLEIND": {
-"tv": 173,
+"tv": 162,
 "fo": true,
 "ind": "Fast Moving Consumer Goods"
 },
 "NETWEB": {
-"tv": 429,
+"tv": 335,
 "fo": false,
 "ind": "Information Technology"
 },
 "NEULANDLAB": {
-"tv": 98,
+"tv": 90,
 "fo": false,
 "ind": "Healthcare"
 },
 "NH": {
-"tv": 38,
+"tv": 46,
 "fo": false,
 "ind": "Healthcare"
 },
 "NHPC": {
-"tv": 87,
+"tv": 78,
 "fo": true,
 "ind": "Power"
+},
+"NIITMTS": {
+"tv": 30,
+"fo": false,
+"ind": "Other"
 },
 "NLCINDIA": {
 "tv": 39,
@@ -1985,17 +1995,17 @@
 "ind": "Power"
 },
 "NMDC": {
-"tv": 113,
+"tv": 92,
 "fo": true,
 "ind": "Metals & Mining"
 },
 "NTPC": {
-"tv": 312,
+"tv": 342,
 "fo": true,
 "ind": "Power"
 },
 "NUVAMA": {
-"tv": 51,
+"tv": 47,
 "fo": false,
 "ind": "Financial Services"
 },
@@ -2005,7 +2015,7 @@
 "ind": "Construction Materials"
 },
 "NYKAA": {
-"tv": 166,
+"tv": 178,
 "fo": true,
 "ind": "Consumer Services"
 },
@@ -2015,97 +2025,97 @@
 "ind": "Other"
 },
 "OBEROIRLTY": {
-"tv": 107,
+"tv": 101,
 "fo": true,
 "ind": "Realty"
 },
 "OFSS": {
-"tv": 168,
+"tv": 170,
 "fo": true,
 "ind": "Information Technology"
 },
 "OIL": {
-"tv": 89,
+"tv": 74,
 "fo": true,
 "ind": "Oil Gas & Consumable Fuels"
 },
 "OLECTRA": {
-"tv": 35,
+"tv": 32,
 "fo": false,
 "ind": "Automobile and Auto Components"
 },
 "ONESOURCE": {
-"tv": 36,
+"tv": 44,
 "fo": false,
 "ind": "Healthcare"
 },
 "ONGC": {
-"tv": 286,
+"tv": 260,
 "fo": true,
 "ind": "Oil Gas & Consumable Fuels"
 },
 "PACEDIGITK": {
-"tv": 26,
+"tv": 28,
 "fo": false,
 "ind": "Other"
 },
 "PAGEIND": {
-"tv": 183,
+"tv": 112,
 "fo": true,
 "ind": "Textiles"
 },
 "PAISALO": {
-"tv": 32,
+"tv": 42,
 "fo": false,
 "ind": "Financial Services"
 },
 "PARAGMILK": {
-"tv": 62,
+"tv": 94,
 "fo": false,
 "ind": "Other"
 },
 "PARAS": {
-"tv": 272,
+"tv": 350,
 "fo": false,
 "ind": "Capital Goods"
 },
 "PARASHLTH": {
-"tv": 63,
+"tv": 25,
 "fo": false,
 "ind": "Other"
 },
 "PATANJALI": {
-"tv": 112,
+"tv": 127,
 "fo": true,
 "ind": "Fast Moving Consumer Goods"
 },
 "PAYTM": {
-"tv": 857,
+"tv": 835,
 "fo": true,
 "ind": "Financial Services"
 },
 "PDSL": {
-"tv": 43,
+"tv": 49,
 "fo": false,
 "ind": "Textiles"
 },
 "PERSISTENT": {
-"tv": 314,
+"tv": 343,
 "fo": true,
 "ind": "Information Technology"
 },
 "PETRONET": {
-"tv": 109,
+"tv": 99,
 "fo": true,
 "ind": "Oil Gas & Consumable Fuels"
 },
 "PFC": {
-"tv": 220,
+"tv": 214,
 "fo": true,
 "ind": "Financial Services"
 },
 "PFOCUS": {
-"tv": 106,
+"tv": 111,
 "fo": false,
 "ind": "Media Entertainment & Publication"
 },
@@ -2115,147 +2125,147 @@
 "ind": "Consumer Durables"
 },
 "PGIL": {
-"tv": 36,
+"tv": 35,
 "fo": false,
 "ind": "Textiles"
 },
 "PHOENIXLTD": {
-"tv": 162,
+"tv": 165,
 "fo": true,
 "ind": "Realty"
 },
 "PIDILITIND": {
-"tv": 133,
+"tv": 155,
 "fo": true,
 "ind": "Chemicals"
 },
 "PIIND": {
-"tv": 219,
+"tv": 275,
 "fo": true,
 "ind": "Chemicals"
 },
 "PINELABS": {
-"tv": 165,
+"tv": 120,
 "fo": false,
 "ind": "Financial Services"
 },
 "PIRAMALFIN": {
-"tv": 65,
+"tv": 58,
 "fo": false,
 "ind": "Financial Services"
 },
 "PNB": {
-"tv": 598,
+"tv": 514,
 "fo": true,
 "ind": "Financial Services"
 },
 "PNBHOUSING": {
-"tv": 73,
+"tv": 69,
 "fo": true,
 "ind": "Financial Services"
 },
 "POLICYBZR": {
-"tv": 483,
+"tv": 441,
 "fo": true,
 "ind": "Financial Services"
 },
 "POLYCAB": {
-"tv": 350,
+"tv": 354,
 "fo": true,
 "ind": "Capital Goods"
 },
 "POONAWALLA": {
-"tv": 90,
+"tv": 94,
 "fo": false,
 "ind": "Financial Services"
 },
 "POWERGRID": {
-"tv": 296,
+"tv": 315,
 "fo": true,
 "ind": "Power"
 },
 "POWERINDIA": {
-"tv": 577,
+"tv": 426,
 "fo": true,
 "ind": "Capital Goods"
 },
 "PPLPHARMA": {
-"tv": 143,
+"tv": 153,
 "fo": false,
 "ind": "Healthcare"
 },
 "PRAJIND": {
-"tv": 79,
+"tv": 83,
 "fo": false,
 "ind": "Capital Goods"
 },
 "PREMIERENE": {
-"tv": 91,
+"tv": 99,
 "fo": true,
 "ind": "Capital Goods"
 },
 "PRESTIGE": {
-"tv": 191,
+"tv": 186,
 "fo": true,
 "ind": "Realty"
 },
 "PRICOLLTD": {
-"tv": 67,
+"tv": 64,
 "fo": false,
 "ind": "Automobile and Auto Components"
 },
 "PRIVISCL": {
-"tv": 38,
+"tv": 44,
 "fo": false,
 "ind": "Chemicals"
 },
-"PROTEAN": {
-"tv": 26,
-"fo": false,
-"ind": "Other"
-},
 "PTCIL": {
-"tv": 54,
+"tv": 91,
 "fo": false,
 "ind": "Capital Goods"
 },
 "PVRINOX": {
-"tv": 123,
+"tv": 116,
 "fo": false,
 "ind": "Media Entertainment & Publication"
 },
 "PWL": {
-"tv": 139,
+"tv": 180,
 "fo": false,
 "ind": "Consumer Services"
 },
 "QPOWER": {
-"tv": 51,
+"tv": 54,
 "fo": false,
 "ind": "Capital Goods"
 },
+"QUADFUTURE": {
+"tv": 42,
+"fo": false,
+"ind": "Other"
+},
+"QUICKHEAL": {
+"tv": 255,
+"fo": false,
+"ind": "Other"
+},
 "RADICO": {
-"tv": 167,
+"tv": 169,
 "fo": true,
 "ind": "Fast Moving Consumer Goods"
 },
 "RAIN": {
-"tv": 53,
+"tv": 42,
 "fo": false,
 "ind": "Chemicals"
 },
 "RATEGAIN": {
-"tv": 28,
+"tv": 29,
 "fo": false,
 "ind": "Information Technology"
 },
 "RATNAVEER": {
-"tv": 180,
-"fo": false,
-"ind": "Other"
-},
-"RAYMOND": {
-"tv": 73,
+"tv": 184,
 "fo": false,
 "ind": "Other"
 },
@@ -2265,32 +2275,32 @@
 "ind": "Other"
 },
 "RBLBANK": {
-"tv": 148,
+"tv": 175,
 "fo": true,
 "ind": "Financial Services"
 },
 "RECLTD": {
-"tv": 107,
+"tv": 93,
 "fo": true,
 "ind": "Financial Services"
 },
 "REDINGTON": {
-"tv": 85,
+"tv": 96,
 "fo": false,
 "ind": "Services"
 },
 "RELIANCE": {
-"tv": 2104,
+"tv": 2321,
 "fo": true,
 "ind": "Oil Gas & Consumable Fuels"
 },
 "RENTOMOJO": {
-"tv": 80,
+"tv": 30,
 "fo": false,
 "ind": "Other"
 },
 "RKFORGE": {
-"tv": 69,
+"tv": 56,
 "fo": false,
 "ind": "Automobile and Auto Components"
 },
@@ -2299,83 +2309,88 @@
 "fo": false,
 "ind": "Other"
 },
-"RPEL": {
-"tv": 25,
-"fo": false,
-"ind": "Other"
-},
 "RRKABEL": {
-"tv": 92,
+"tv": 88,
 "fo": false,
 "ind": "Capital Goods"
 },
+"RSYSTEMS": {
+"tv": 36,
+"fo": false,
+"ind": "Other"
+},
 "RUBICON": {
-"tv": 33,
+"tv": 35,
 "fo": false,
 "ind": "Healthcare"
 },
 "RVNL": {
-"tv": 182,
+"tv": 120,
 "fo": true,
 "ind": "Construction"
 },
 "SAIL": {
-"tv": 212,
+"tv": 315,
 "fo": true,
 "ind": "Metals & Mining"
 },
 "SAILIFE": {
-"tv": 253,
+"tv": 154,
 "fo": false,
 "ind": "Healthcare"
 },
 "SAKSOFT": {
-"tv": 25,
+"tv": 193,
 "fo": false,
 "ind": "Other"
 },
 "SAMBHV": {
-"tv": 42,
+"tv": 44,
 "fo": false,
 "ind": "Other"
 },
 "SAMMAANCAP": {
-"tv": 66,
+"tv": 128,
 "fo": false,
 "ind": "Financial Services"
 },
 "SANSERA": {
-"tv": 93,
+"tv": 89,
 "fo": false,
 "ind": "Automobile and Auto Components"
 },
 "SAREGAMA": {
-"tv": 40,
+"tv": 36,
 "fo": false,
 "ind": "Media Entertainment & Publication"
 },
 "SBC": {
-"tv": 84,
+"tv": 87,
+"fo": false,
+"ind": "Other"
+},
+"SBCL": {
+"tv": 26,
 "fo": false,
 "ind": "Other"
 },
 "SBICARD": {
-"tv": 57,
+"tv": 65,
 "fo": true,
 "ind": "Financial Services"
 },
 "SBIFUNDS": {
-"tv": 56,
+"tv": 53,
 "fo": false,
 "ind": "Other"
 },
 "SBILIFE": {
-"tv": 185,
+"tv": 177,
 "fo": true,
 "ind": "Financial Services"
 },
 "SBIN": {
-"tv": 1776,
+"tv": 1536,
 "fo": true,
 "ind": "Financial Services"
 },
@@ -2385,62 +2400,62 @@
 "ind": "Automobile and Auto Components"
 },
 "SCI": {
-"tv": 45,
+"tv": 40,
 "fo": false,
 "ind": "Services"
 },
 "SEDEMAC": {
-"tv": 28,
+"tv": 31,
 "fo": false,
 "ind": "Automobile and Auto Components"
 },
 "SENCO": {
-"tv": 52,
+"tv": 48,
 "fo": false,
 "ind": "Consumer Durables"
 },
 "SFCTECH": {
-"tv": 56,
+"tv": 53,
 "fo": false,
 "ind": "Other"
 },
 "SGFIN": {
-"tv": 100,
+"tv": 102,
 "fo": false,
 "ind": "Other"
 },
 "SGMART": {
-"tv": 329,
+"tv": 335,
 "fo": false,
 "ind": "Metals & Mining"
 },
 "SHADOWFAX": {
-"tv": 126,
+"tv": 131,
 "fo": false,
 "ind": "Services"
 },
 "SHAILY": {
-"tv": 70,
+"tv": 76,
 "fo": false,
 "ind": "Consumer Durables"
 },
 "SHAKTIPUMP": {
-"tv": 143,
+"tv": 118,
 "fo": false,
 "ind": "Capital Goods"
 },
 "SHALPAINTS": {
-"tv": 64,
+"tv": 116,
 "fo": false,
 "ind": "Other"
 },
 "SHARDAMOTR": {
-"tv": 47,
+"tv": 28,
 "fo": false,
 "ind": "Other"
 },
 "SHILPAMED": {
-"tv": 62,
+"tv": 63,
 "fo": false,
 "ind": "Healthcare"
 },
@@ -2450,57 +2465,62 @@
 "ind": "Other"
 },
 "SHREECEM": {
-"tv": 49,
+"tv": 48,
 "fo": true,
 "ind": "Construction Materials"
 },
 "SHREEJISPG": {
-"tv": 54,
+"tv": 63,
 "fo": false,
 "ind": "Services"
 },
 "SHRINGARMS": {
-"tv": 30,
+"tv": 31,
 "fo": false,
 "ind": "Other"
 },
+"SHRIPISTON": {
+"tv": 28,
+"fo": false,
+"ind": "Automobile and Auto Components"
+},
 "SHRIRAMFIN": {
-"tv": 679,
+"tv": 700,
 "fo": true,
 "ind": "Financial Services"
 },
 "SHUKRAMED": {
-"tv": 97,
+"tv": 146,
 "fo": false,
 "ind": "Other"
 },
 "SHYAMMETL": {
-"tv": 37,
+"tv": 36,
 "fo": false,
 "ind": "Capital Goods"
 },
 "SIEMENS": {
-"tv": 87,
+"tv": 75,
 "fo": true,
 "ind": "Capital Goods"
 },
 "SIGNATURE": {
-"tv": 49,
+"tv": 48,
 "fo": false,
 "ind": "Realty"
 },
 "SJS": {
-"tv": 29,
+"tv": 26,
 "fo": false,
 "ind": "Automobile and Auto Components"
 },
 "SKMEGGPROD": {
-"tv": 26,
+"tv": 27,
 "fo": false,
 "ind": "Other"
 },
 "SKYGOLD": {
-"tv": 113,
+"tv": 110,
 "fo": false,
 "ind": "Consumer Durables"
 },
@@ -2510,67 +2530,62 @@
 "ind": "Other"
 },
 "SMCGLOBAL": {
-"tv": 34,
+"tv": 33,
 "fo": false,
 "ind": "Other"
 },
 "SMLMAH": {
-"tv": 31,
+"tv": 32,
 "fo": false,
 "ind": "Capital Goods"
 },
 "SMT": {
-"tv": 34,
+"tv": 28,
 "fo": false,
 "ind": "Other"
-},
-"SOBHA": {
-"tv": 26,
-"fo": false,
-"ind": "Realty"
 },
 "SOLARINDS": {
-"tv": 223,
+"tv": 227,
 "fo": true,
 "ind": "Chemicals"
 },
-"SONACOMS": {
-"tv": 168,
-"fo": true,
-"ind": "Automobile and Auto Components"
-},
-"SOUTHBANK": {
-"tv": 89,
-"fo": false,
-"ind": "Financial Services"
-},
-"SPARC": {
-"tv": 48,
-"fo": false,
-"ind": "Healthcare"
-},
-"SRF": {
-"tv": 63,
-"fo": true,
-"ind": "Chemicals"
-},
-"SSRETAIL": {
-"tv": 68,
-"fo": false,
-"ind": "Other"
-},
-"SSWL": {
+"SOLARWORLD": {
 "tv": 35,
 "fo": false,
 "ind": "Other"
 },
+"SONACOMS": {
+"tv": 177,
+"fo": true,
+"ind": "Automobile and Auto Components"
+},
+"SOUTHBANK": {
+"tv": 86,
+"fo": false,
+"ind": "Financial Services"
+},
+"SRF": {
+"tv": 77,
+"fo": true,
+"ind": "Chemicals"
+},
+"SSWL": {
+"tv": 33,
+"fo": false,
+"ind": "Other"
+},
+"STARHEALTH": {
+"tv": 27,
+"fo": false,
+"ind": "Financial Services"
+},
 "STEAMHOUSE": {
-"tv": 32,
+"tv": 31,
 "fo": false,
 "ind": "Other"
 },
 "STYLEBAAZA": {
-"tv": 141,
+"tv": 133,
 "fo": false,
 "ind": "Other"
 },
@@ -2580,162 +2595,152 @@
 "ind": "Capital Goods"
 },
 "SUDEEPPHRM": {
-"tv": 33,
+"tv": 44,
 "fo": false,
 "ind": "Chemicals"
 },
 "SUNDARMFIN": {
-"tv": 28,
+"tv": 30,
 "fo": false,
 "ind": "Financial Services"
 },
 "SUNPHARMA": {
-"tv": 386,
+"tv": 374,
 "fo": true,
 "ind": "Healthcare"
 },
 "SUNSHINE": {
-"tv": 29,
+"tv": 35,
 "fo": false,
 "ind": "Other"
 },
 "SUNTV": {
-"tv": 57,
+"tv": 47,
 "fo": false,
 "ind": "Media Entertainment & Publication"
 },
 "SUPREMEIND": {
-"tv": 54,
+"tv": 57,
 "fo": true,
 "ind": "Capital Goods"
 },
 "SUPRIYA": {
-"tv": 39,
+"tv": 32,
 "fo": false,
 "ind": "Healthcare"
 },
 "SURAKSHA": {
-"tv": 37,
+"tv": 35,
 "fo": false,
 "ind": "Other"
 },
 "SWANCORP": {
-"tv": 27,
+"tv": 51,
 "fo": false,
 "ind": "Chemicals"
 },
 "SWIGGY": {
-"tv": 380,
+"tv": 823,
 "fo": true,
 "ind": "Consumer Services"
 },
-"SWSOLAR": {
-"tv": 29,
-"fo": false,
-"ind": "Construction"
-},
 "SYMBIOTEC": {
-"tv": 61,
+"tv": 57,
 "fo": false,
 "ind": "Other"
 },
 "SYNGENE": {
-"tv": 36,
+"tv": 39,
 "fo": false,
 "ind": "Healthcare"
 },
 "SYRMA": {
-"tv": 163,
+"tv": 190,
 "fo": true,
 "ind": "Capital Goods"
 },
-"TALBROAUTO": {
-"tv": 34,
-"fo": false,
-"ind": "Other"
-},
 "TANLA": {
-"tv": 64,
+"tv": 39,
 "fo": false,
 "ind": "Information Technology"
 },
 "TARIL": {
-"tv": 31,
+"tv": 28,
 "fo": false,
 "ind": "Capital Goods"
 },
 "TATACAP": {
-"tv": 44,
+"tv": 37,
 "fo": false,
 "ind": "Financial Services"
 },
 "TATACHEM": {
-"tv": 197,
+"tv": 218,
 "fo": false,
 "ind": "Chemicals"
 },
 "TATACOMM": {
-"tv": 48,
+"tv": 40,
 "fo": false,
 "ind": "Telecommunication"
 },
 "TATACONSUM": {
-"tv": 162,
+"tv": 167,
 "fo": true,
 "ind": "Fast Moving Consumer Goods"
 },
 "TATAELXSI": {
-"tv": 88,
+"tv": 246,
 "fo": true,
 "ind": "Information Technology"
 },
 "TATAINVEST": {
-"tv": 76,
+"tv": 81,
 "fo": false,
 "ind": "Financial Services"
 },
 "TATAPOWER": {
-"tv": 283,
+"tv": 235,
 "fo": true,
 "ind": "Power"
 },
 "TATASTEEL": {
-"tv": 723,
+"tv": 708,
 "fo": true,
 "ind": "Metals & Mining"
 },
 "TATATECH": {
-"tv": 85,
+"tv": 90,
 "fo": false,
 "ind": "Information Technology"
 },
 "TCS": {
-"tv": 845,
+"tv": 971,
 "fo": true,
 "ind": "Information Technology"
 },
 "TDPOWERSYS": {
-"tv": 496,
+"tv": 256,
 "fo": false,
 "ind": "Capital Goods"
 },
 "TECHM": {
-"tv": 374,
+"tv": 501,
 "fo": true,
 "ind": "Information Technology"
 },
 "TECHNOCRAF": {
-"tv": 56,
+"tv": 42,
 "fo": false,
 "ind": "Other"
 },
 "TECHNOE": {
-"tv": 92,
+"tv": 86,
 "fo": false,
 "ind": "Construction"
 },
 "TEGA": {
-"tv": 27,
+"tv": 25,
 "fo": false,
 "ind": "Capital Goods"
 },
@@ -2745,22 +2750,22 @@
 "ind": "Telecommunication"
 },
 "TEMPSENS": {
-"tv": 51,
+"tv": 61,
 "fo": false,
 "ind": "Other"
 },
 "TENNIND": {
-"tv": 46,
+"tv": 54,
 "fo": false,
 "ind": "Automobile and Auto Components"
 },
 "TEXRAIL": {
-"tv": 37,
+"tv": 35,
 "fo": false,
 "ind": "Capital Goods"
 },
 "TFCILTD": {
-"tv": 118,
+"tv": 114,
 "fo": false,
 "ind": "Other"
 },
@@ -2770,17 +2775,17 @@
 "ind": "Consumer Durables"
 },
 "THELEELA": {
-"tv": 32,
+"tv": 37,
 "fo": false,
 "ind": "Consumer Services"
 },
 "THERMAX": {
-"tv": 132,
+"tv": 125,
 "fo": false,
 "ind": "Capital Goods"
 },
 "THOMASCOOK": {
-"tv": 159,
+"tv": 163,
 "fo": false,
 "ind": "Consumer Services"
 },
@@ -2790,57 +2795,57 @@
 "ind": "Healthcare"
 },
 "TI": {
-"tv": 36,
+"tv": 46,
 "fo": false,
 "ind": "Fast Moving Consumer Goods"
 },
 "TIINDIA": {
-"tv": 82,
+"tv": 73,
 "fo": true,
 "ind": "Automobile and Auto Components"
 },
 "TIMETECHNO": {
-"tv": 78,
+"tv": 71,
 "fo": false,
 "ind": "Capital Goods"
 },
 "TINNARUBR": {
-"tv": 37,
+"tv": 38,
 "fo": false,
 "ind": "Other"
 },
-"TIPSMUSIC": {
-"tv": 27,
-"fo": false,
-"ind": "Media Entertainment & Publication"
-},
 "TITAGARH": {
-"tv": 64,
+"tv": 57,
 "fo": false,
 "ind": "Capital Goods"
 },
 "TITAN": {
-"tv": 491,
+"tv": 555,
 "fo": true,
 "ind": "Consumer Durables"
 },
+"TMCINDIA": {
+"tv": 261,
+"fo": false,
+"ind": "Other"
+},
 "TMCV": {
-"tv": 343,
+"tv": 320,
 "fo": false,
 "ind": "Capital Goods"
 },
 "TMPV": {
-"tv": 347,
+"tv": 382,
 "fo": true,
 "ind": "Automobile and Auto Components"
 },
 "TONBO": {
-"tv": 203,
+"tv": 149,
 "fo": false,
 "ind": "Other"
 },
 "TORNTPHARM": {
-"tv": 209,
+"tv": 211,
 "fo": true,
 "ind": "Healthcare"
 },
@@ -2850,22 +2855,22 @@
 "ind": "Power"
 },
 "TRENT": {
-"tv": 314,
+"tv": 301,
 "fo": true,
 "ind": "Consumer Services"
 },
 "TRITURBINE": {
-"tv": 46,
+"tv": 49,
 "fo": false,
 "ind": "Capital Goods"
 },
 "TRIVENI": {
-"tv": 26,
+"tv": 30,
 "fo": false,
 "ind": "Other"
 },
 "TVSMOTOR": {
-"tv": 388,
+"tv": 387,
 "fo": true,
 "ind": "Automobile and Auto Components"
 },
@@ -2875,112 +2880,107 @@
 "ind": "Services"
 },
 "UGROCAP": {
-"tv": 69,
+"tv": 71,
 "fo": false,
 "ind": "Other"
 },
 "UJJIVANSFB": {
-"tv": 95,
+"tv": 110,
 "fo": true,
 "ind": "Financial Services"
 },
 "ULTRACEMCO": {
-"tv": 302,
+"tv": 318,
 "fo": true,
 "ind": "Construction Materials"
 },
 "UNIMECH": {
-"tv": 31,
+"tv": 27,
 "fo": false,
 "ind": "Capital Goods"
 },
 "UNIONBANK": {
-"tv": 341,
+"tv": 334,
 "fo": true,
 "ind": "Financial Services"
 },
 "UNITDSPR": {
-"tv": 89,
+"tv": 105,
 "fo": true,
 "ind": "Fast Moving Consumer Goods"
 },
 "UNOMINDA": {
-"tv": 154,
+"tv": 132,
 "fo": true,
 "ind": "Automobile and Auto Components"
 },
 "UPL": {
-"tv": 140,
+"tv": 149,
 "fo": true,
 "ind": "Chemicals"
 },
 "URBANCO": {
-"tv": 283,
+"tv": 296,
 "fo": false,
 "ind": "Consumer Services"
 },
 "V2RETAIL": {
-"tv": 475,
+"tv": 390,
 "fo": false,
 "ind": "Consumer Services"
 },
 "VAML": {
-"tv": 265,
+"tv": 303,
 "fo": false,
 "ind": "Metals & Mining"
 },
 "VBL": {
-"tv": 163,
+"tv": 170,
 "fo": true,
 "ind": "Fast Moving Consumer Goods"
 },
 "VEDL": {
-"tv": 239,
+"tv": 244,
 "fo": true,
 "ind": "Metals & Mining"
 },
 "VEEGALAND": {
-"tv": 74,
+"tv": 76,
 "fo": false,
 "ind": "Other"
 },
 "VESUVIUS": {
-"tv": 53,
+"tv": 59,
 "fo": false,
 "ind": "Capital Goods"
 },
 "VIJAYA": {
-"tv": 38,
+"tv": 40,
 "fo": false,
 "ind": "Healthcare"
 },
 "VIKRAMSOLR": {
-"tv": 63,
+"tv": 137,
 "fo": false,
 "ind": "Capital Goods"
 },
 "VIYASH": {
-"tv": 57,
+"tv": 45,
 "fo": false,
 "ind": "Healthcare"
 },
 "VMM": {
-"tv": 69,
+"tv": 78,
 "fo": true,
 "ind": "Consumer Services"
 },
 "VOLTAS": {
-"tv": 172,
+"tv": 164,
 "fo": true,
 "ind": "Consumer Durables"
 },
-"VRLLOG": {
-"tv": 37,
-"fo": false,
-"ind": "Other"
-},
 "WAAREEENER": {
-"tv": 156,
+"tv": 131,
 "fo": true,
 "ind": "Capital Goods"
 },
@@ -2990,62 +2990,62 @@
 "ind": "Capital Goods"
 },
 "WABAG": {
-"tv": 83,
+"tv": 75,
 "fo": false,
 "ind": "Utilities"
 },
 "WELCORP": {
-"tv": 179,
+"tv": 160,
 "fo": false,
 "ind": "Capital Goods"
 },
 "WELSPUNLIV": {
-"tv": 157,
+"tv": 150,
 "fo": false,
 "ind": "Textiles"
 },
-"WHIRLPOOL": {
-"tv": 25,
-"fo": false,
-"ind": "Consumer Durables"
-},
 "WIPRO": {
-"tv": 216,
+"tv": 246,
 "fo": true,
 "ind": "Information Technology"
 },
 "WOCKPHARMA": {
-"tv": 203,
+"tv": 297,
 "fo": false,
 "ind": "Healthcare"
 },
 "YATRA": {
-"tv": 111,
+"tv": 119,
 "fo": false,
 "ind": "Other"
 },
+"ZAGGLE": {
+"tv": 36,
+"fo": false,
+"ind": "Information Technology"
+},
 "ZEEL": {
-"tv": 127,
+"tv": 66,
 "fo": false,
 "ind": "Media Entertainment & Publication"
 },
 "ZENSARTECH": {
-"tv": 31,
+"tv": 42,
 "fo": false,
 "ind": "Information Technology"
 },
 "ZENTEC": {
-"tv": 78,
+"tv": 176,
 "fo": false,
 "ind": "Capital Goods"
 },
 "ZETWERK": {
-"tv": 109,
+"tv": 163,
 "fo": false,
 "ind": "Other"
 },
 "ZYDUSLIFE": {
-"tv": 144,
+"tv": 156,
 "fo": true,
 "ind": "Healthcare"
 }
