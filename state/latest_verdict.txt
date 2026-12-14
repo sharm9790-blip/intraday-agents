@@ -1,18 +1,46 @@
-🔴 <b>NO TRADE — 13:40 scan</b>
-🕐 13:40 IST
+🟢 <b>GO — SUNPHARMA</b>
+🕐 10:38 IST  ·  Confidence 5/10
 
-<pre>₹ Stock     Why
-BPCL      R:R&lt;1.5, double top
-JSWENERGY faded, R:R 0.4
-HINDPETRO dup OMC, call wall
-MANKIND   breakout failed</pre>
+📥 Buy  <b>₹1,980</b>  (max ₹1,982)
+⏳ <b>Wait for dip</b> to VWAP
+🛑 Stop loss  <b>₹1,965</b>
+🎯 Target 1  <b>₹2,010</b>  (sell half)
+🎯 Target 2  <b>₹2,030</b>
+📦 Qty  <b>50</b> shares
 
-<b>🔁 Flips on</b>
-• BPCL 5-min close &gt;₹303.6, 2x vol
-• HINDPETRO close &gt;₹397, 2x vol
+📝 <b>Draft order</b> (you place it)
+⏳ <b>Don't place the buy yet</b>
+Wait for 🔔 BUY TRIGGER (green
+5-min close back above 1978)
+Then: Qty <code>50</code> · Limit <code>1982</code>
+SL-M trigger  <code>1965</code>
+Sell half  <code>25</code> @ <code>2010</code>
+📲 INDmoney: search <code>SUNPHARMA</code>
 
-JUBLFOOD plan stays live.
+<b>✅ Buy only if</b>
+• Dips to ₹1,978–1,982
+• Green 5-min close above ₹1,978
 
-💡 Late day, RSI 74 and fading volume: sitting out.
+<b>❌ Cancel if</b>
+• Not triggered by 13:30
+• Hits ₹2,002 before the dip
+• 5-min close below ₹1,968
+
+<b>💰 Risk vs reward</b>
+Max loss ≈ ₹830
+Reward ≈ 1.7× the risk
+Call wall ₹2,000 is overhead
+
+<b>Why this stock</b>
+• Up 3%, 11× volume, above VWAP
+• Healthcare group strong
+• Organon deal done, no bad news
+
+<b>Skipped</b>
+• BAJAJFINSV — extended, R:R 0.4
+• IREDA — lenders weak
+• IIFLCAPS — R:R 1.2
+
+💡 Choppy day: dip entry only, no chasing.
 
 <i>Educational analysis from market data, not SEBI-registered investment advice. Intraday trading is high risk; you place and manage any order yourself.</i>
