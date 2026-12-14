@@ -1,38 +1,27 @@
 {
- "date": "2026-12-11",
+ "date": "2026-12-14",
  "open": [
   {
-   "symbol": "GVT&D",
-   "yahoo": "GVT&D.NS",
-   "price": 4127.6,
-   "sl": 4170.4,
-   "t1": 4063.4,
-   "t2": 4020.6,
-   "qty": 23,
-   "sector": "Capital Goods",
+   "symbol": "GMRAIRPORT",
+   "yahoo": "GMRAIRPORT.NS",
+   "price": 93.87,
+   "sl": 94.69,
+   "t1": 92.64,
+   "t2": 91.82,
+   "qty": 1065,
+   "sector": "Services",
    "at": "10:34"
   },
   {
-   "symbol": "FEDERALBNK",
-   "yahoo": "FEDERALBNK.NS",
-   "price": 342.3,
-   "sl": 344.2,
-   "t1": 339.45,
-   "t2": 337.55,
-   "qty": 292,
+   "symbol": "UNIONBANK",
+   "yahoo": "UNIONBANK.NS",
+   "price": 204.98,
+   "sl": 205.8,
+   "t1": 203.75,
+   "t2": 202.93,
+   "qty": 487,
    "sector": "Financial Services",
    "at": "10:34"
-  },
-  {
-   "symbol": "PREMIERENE",
-   "yahoo": "PREMIERENE.NS",
-   "price": 815.7,
-   "sl": 820.15,
-   "t1": 809.03,
-   "t2": 804.58,
-   "qty": 122,
-   "sector": "Capital Goods",
-   "at": "11:34"
   }
  ],
  "days": {
