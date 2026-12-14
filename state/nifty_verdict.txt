@@ -1,28 +1,20 @@
-🧪 <b>PAPER</b> · Nifty premarket
-🌍 Cues stale (Fri) · VIX 14.85
-📅 Expiry: 15 Dec (tomorrow)
-📅 CPI (Nov) ~16:00, after close
+🧪 <b>PAPER</b> · Nifty options
+⚪ <b>NO TRADE — 09:37 IST</b>
 
-<pre>Level        Nifty
-Call wall    26,000
-Yday high    25,954
-Yday close   25,922
-Max pain     25,900
-Yday low     25,550
-Put floor    25,500</pre>
-PCR 1.23 · Puts 25,700 / 25,600
+📈 Nifty 25,937 (+0.1%) · VIX 14.85
+🧱 Calls 26,000 · Puts 25,900
+PCR 0.94 · Max pain 25,900
 
-<b>Bull</b>
-• Fri +0.8%, closed near high
-• Put writing 25,500–25,700
-• Calls covering 25,900–26,000
+<b>Why not</b>
+• Inside range 25,897–26,046
+• Gap-up rejected at 26,046
+• Calls and puts both written
+• PE R:R 1.3, below 1.5
+💡 Expiry tomorrow: decay wins
 
-<b>Bear</b>
-• 26,000 call wall 80 pts away
-• Day before expiry: fast decay
-• IT weak; no fresh GIFT read
+<b>Flip to GO (after CPI)</b>
+• PE: 5-min close &lt; 25,880
+• CE: 5-min close &gt; 26,050
 
-💡 Bias: mild up, capped at
-26,000. Wait for 09:30.
-
+🔎 Next check: 10:40 IST
 <i>Paper trade for testing only, not SEBI-registered investment advice. Options trading is high risk.</i>
