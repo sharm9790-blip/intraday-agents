@@ -22,6 +22,17 @@
    "qty": 487,
    "sector": "Financial Services",
    "at": "10:34"
+  },
+  {
+   "symbol": "VMM",
+   "yahoo": "VMM.NS",
+   "price": 80.9,
+   "sl": 81.46,
+   "t1": 80.06,
+   "t2": 79.5,
+   "qty": 1236,
+   "sector": "Consumer Services",
+   "at": "11:34"
   }
  ],
  "days": {
