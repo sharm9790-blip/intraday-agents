@@ -121,3 +121,32 @@ Options strategies from the Tradetron library (short straddle, strangle, iron co
 
 - **The Hybrid on quiet days:** 47 trades, +10.1R. On other days: 201 trades, +9.3R. The two strategies add up rather than cancel.
 - **Option C** risks up to 2R on quiet days.
+
+## Robustness across 40 F&O stocks (research/stocks.py), 22 Oct 2024 – 14 Dec 2026
+
+The cost used is 0.06% round trip, typical for stock intraday.
+
+| Strategy | Trades | Win% | Avg R | Total R | PF | Yr1 | Yr2 | Stocks positive |
+|---|---|---|---|---|---|---|---|---|
+| Quiet day (NR7 or inside) → 15-min ORB | 3031 | 43 | −0.045 | −136.7 | 0.90 | −134.9 | −1.8 | 15/40 |
+| NR7 only | 2023 | 44 | −0.032 | −64.4 | 0.93 | −78.9 | +14.5 | 16/40 |
+| Inside day only | 1706 | 43 | −0.060 | −102.6 | 0.86 | −93.7 | −8.9 | 15/40 |
+| Same ORB on non-quiet days | 9424 | 43 | −0.065 | −617.1 | 0.85 | −426.6 | −190.5 | 6/40 |
+| Quiet day → 30-min ORB | 2454 | 43 | −0.062 | −152.0 | 0.84 | −122.2 | −29.8 | 14/40 |
+| Relative-strength momentum (09:45, top/bottom 2) | 880 | 44 | −0.046 | −40.2 | 0.88 | −38.3 | −1.9 | 16/40 |
+| Relative-strength momentum (10:15) | 673 | 45 | −0.071 | −47.6 | 0.79 | −37.4 | −10.1 | 13/40 |
+| Stock gap and go (1–4%) | 1157 | 42 | −0.031 | −35.8 | 0.94 | +1.9 | −37.7 | 18/40 |
+
+**The quiet-day effect at lower costs:**
+
+| Cost | Quiet-day avg R | Non-quiet avg R |
+|---|---|---|
+| 0.06% | −0.045 | −0.065 |
+| 0.04% | −0.021 | −0.042 |
+| 0% (gross) | **+0.027** | +0.005 |
+
+**Verdict:**
+- On stocks the quiet-day filter is **real but small**: it adds about +0.02R a trade gross over normal days.
+- Stock trading costs wipe that out.
+- The Nifty result (+0.158R after costs, 81 trades) is **much stronger than the stock evidence**, so part of it is likely luck. Expect less in live paper trading.
+- No stock-level strategy tested here is profitable after costs.
