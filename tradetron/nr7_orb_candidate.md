@@ -23,3 +23,10 @@ Found on 15 Dec 2026 (research/strats2.py, research/nr_robust.py). A paper-test 
 ## Caveats
 - **Few trades:** about 2 a month. The uncertainty is large, and a few unlucky trades can erase the edge.
 - **Data:** tested on Nifty ETF data, not futures.
+
+## Update 15 Dec: broader version, "Quiet-day breakout"
+- **Quiet day:** NR7 **or** inside day (yesterday's high and low both inside the day before's).
+- **Opening range:** **15 minutes** (09:15–09:30).
+- **Exits:** stop at the other side of the range, 2R target, 15:10 exit.
+- **Backtest:** 81 trades, 58% win, +0.158R a trade, **+12.8R**, profit factor 1.45, max drawdown **−3.4R**, Year 1 +6.5R / Year 2 +6.3R.
+- **Why it's preferred:** the most even split between the two years of anything tested so far, and about 3 trades a month instead of 2.

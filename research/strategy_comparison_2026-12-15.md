@@ -84,3 +84,27 @@ Longs and shorts separately:
   - The two trade on the same day 27 times.
 
 **Caveat:** only 47 trades in 2 years (about 2 a month), so the win rate and average are uncertain. It's a paper-test candidate.
+
+## Round 3: Tradetron library "team idioms" that run on index prices (research/strats3.py)
+
+| Strategy | Trades | Win% | Avg R | Total R | PF | Max DD | Yr1 | Yr2 | Longs | Shorts |
+|---|---|---|---|---|---|---|---|---|---|---|
+| Inside day → 15-min ORB | 44 | 52 | +0.099 | +4.3 | 1.25 | −4.4 | +2.9 | +1.4 | 0.0 | +4.3 |
+| Narrow CPR (<0.25%) → ORB | 283 | 49 | −0.045 | −12.6 | 0.90 | −20.5 | −7.1 | −5.5 | −13.5 | +0.9 |
+| Narrow CPR (<0.15%) → ORB | 180 | 52 | +0.009 | +1.7 | 1.02 | −12.7 | −2.8 | +4.5 | −6.5 | +8.2 |
+| Donchian 20 breakout (15-min) | 236 | 50 | −0.004 | −1.0 | 0.98 | −7.5 | +0.2 | −1.2 | −15.1 | +14.1 |
+| MACD cross + EMA50 (15-min) | 170 | 48 | −0.026 | −4.4 | 0.93 | −12.9 | −1.2 | −3.2 | −6.7 | +2.3 |
+| Bollinger fade (15-min) | 186 | 37 | −0.282 | −52.4 | 0.59 | −56.9 | −23.2 | −29.2 | −25.6 | −26.8 |
+| Heikin-Ashi + SMA20 (15-min) | 492 | 30 | −0.317 | −156.0 | 0.67 | −171.1 | −63.1 | −92.9 | −75.5 | −80.5 |
+
+### Quiet-day family (research/compress.py): the most consistent finding so far
+
+| Quiet day | Opening range | Trades | Win% | Avg R | Total R | PF | Max DD | Yr1 | Yr2 |
+|---|---|---|---|---|---|---|---|---|---|
+| NR7 | 15-min | 53 | 62 | +0.215 | +11.4 | 1.65 | −4.0 | +4.9 | +6.5 |
+| NR7 | 30-min | 47 | 64 | +0.161 | +7.6 | 1.58 | −2.8 | +3.5 | +4.0 |
+| Inside day | 15-min | 43 | 53 | +0.127 | +5.5 | 1.33 | −4.4 | +4.0 | +1.4 |
+| **NR7 or inside day** | **15-min** | **81** | **58** | **+0.158** | **+12.8** | **1.45** | **−3.4** | **+6.5** | **+6.3** |
+| NR7 and inside day | 15-min | 15 | 60 | +0.270 | +4.0 | 1.72 | −2.2 | +2.4 | +1.7 |
+
+Options strategies from the Tradetron library (short straddle, strangle, iron condor and others) can't be tested on our data: they need options prices. Tradetron's own backtest costs ₹20 a run, and the wallet is ₹0.
