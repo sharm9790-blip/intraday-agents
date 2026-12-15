@@ -56,3 +56,31 @@ Longs and shorts separately:
 - No entry filter predicts the losers. The share of bad trades barely moves (28.6% → 24–29%).
 - Early-fail exits hurt badly: many slow starters end up winning at 15:10.
 - The only mild improvement is "confirm within 3", which cuts drawdown and has similar total R, but Year 1 turns negative. It's a candidate for paper-testing only, not a fix.
+
+## Round 2: new ideas (research/strats2.py, robustness in research/nr_robust.py)
+
+| Strategy | Trades | Win% | Avg R | Total R | PF | Max DD | Yr1 | Yr2 |
+|---|---|---|---|---|---|---|---|---|
+| First-hour → last-hour momentum | 264 | 44 | −0.074 | −19.6 | 0.74 | −20.3 | −7.9 | −11.7 |
+| Late-day trend (14:30, day ≥0.5%) | 179 | 39 | −0.143 | −25.6 | 0.69 | −26.2 | −19.7 | −5.9 |
+| **NR7 day → 30-min ORB, 2R** | **47** | **64** | **+0.161** | **+7.6** | **1.58** | **−2.8** | **+3.5** | **+4.0** |
+| Trend-day first VWAP touch | 16 | 44 | −0.207 | −3.3 | 0.71 | −5.5 | −5.5 | +2.2 |
+| ORB 15 with daily trend | 193 | 47 | −0.093 | −18.0 | 0.79 | −26.3 | −17.0 | −0.9 |
+| Yesterday close-strength continuation | 129 | 42 | −0.166 | −21.5 | 0.75 | −29.5 | +0.1 | −21.6 |
+
+### NR7 robustness (does it survive changed settings?)
+
+- **Narrow-day definition:**
+  - NR4 −0.6R; NR5 +4.9R; NR6 +5.9R; NR7 +7.6R; NR8 +7.2R; NR10 +4.9R.
+  - NR6 and narrower are positive in both years. The narrower the day, the better.
+- **Opening-range length:**
+  - 15-min +11.4R (both years +); 30-min +7.6R.
+  - 45/60-min only +1.6/+1.8R.
+- **Target:** every target is positive (1R +5.3R, 1.5R +8.6R, 2R +7.6R, 3R or none +6.0R).
+- **The NR7 filter carries the edge:** the same 30-min ORB on non-NR7 days is −39.9R (296 trades).
+- **Combined with the Hybrid:**
+  - Hybrid alone: 248 trades, +19.3R, max drawdown −14.1R.
+  - Hybrid + NR7: 295 trades, **+26.9R**, max drawdown **−11.0R**, Year 1 +5.6R, Year 2 +21.3R.
+  - The two trade on the same day 27 times.
+
+**Caveat:** only 47 trades in 2 years (about 2 a month), so the win rate and average are uncertain. It's a paper-test candidate.
