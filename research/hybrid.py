@@ -58,7 +58,15 @@ def run(ds, days):
             px, why = res
             Rv = got + side*(px - e)/r*(0.5 if half else 1) - S.COST*e/r
             pcts = Rv * r / e * 100
-            out.append(dict(day=d, side=side, R=Rv, pct=pcts, why=why, risk_pct=r/e*100))
+            xt = bars[q][0] if res and q < len(bars) else bars[-1][0]
+            mfe = 0.0
+            for qq in range(k+1, min(q+1, len(bars))):
+                bq = bars[qq]; mfe = max(mfe, side*((bq[2] if side > 0 else bq[3]) - e)/r)
+            out.append(dict(day=d, side=side, R=Rv, pct=pcts, why=why, risk_pct=r/e*100,
+                            sig=b[0], entry=e, stop=st, exit=px, exit_time=xt, t1=half,
+                            day_pct=(pct-1)*100, gap_pct=(bars[0][1]/pdc-1)*100,
+                            open_pct=(cl/bars[0][1]-1)*100, mfe=mfe, vwap_dist=(cl/vw-1)*100,
+                            e21_dist=(cl/e21[i]-1)*100))
             break
         base += len(bars); pdc = bars[-1][4]
     return out
