@@ -1,13 +1,19 @@
-⚪ <b>NO TRADE</b>
-🕐 12:38 IST  ·  Confidence 7/10
+🔴 <b>NO TRADE — 13:36 IST</b>
 
-Market choppy, Nifty +0.2%
-44% stocks above VWAP
+<pre>₹ Stock     Buy>   R:R
+GRANULES  863.5   1.2
+PGEL      568.6   1.0
+BHARATFORG 1984   0.9
+HDBFS     529.6   1.0</pre>
 
-<pre>₹        Why         Flips&gt;
-BHARATFO 1967 rejected 1968
-HDFCLIFE R:R 1.29    613.5</pre>
+All four fail net R:R 1.5.
+Choppy tape, risk-off cues.
+Entries sit on day highs.
 
-💡 No setup passes net R:R 1.5.
+Flip levels (5-min close):
+• GRANULES &gt; ₹866
+• PGEL &gt; ₹576
 
-<i>Analysis only, not advice. You place orders yourself.</i>
+💡 Sitting out is fine: no setup passes net R:R 1.5.
+
+<i>Educational analysis from market data, not SEBI-registered investment advice. Intraday trading is high risk; you place and manage any order yourself.</i>
