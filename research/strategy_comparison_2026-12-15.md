@@ -34,3 +34,25 @@ Longs and shorts separately:
 | Prev-day high/low | +4.1 | −5.6 |
 | ORB 15-min | −24.1 | −1.8 |
 | Supertrend | −8.1 | −6.3 |
+
+## Hybrid: fixes tried for "wrong from the start" entries (research/hybrid_fix.py)
+
+"bad%" is the share of trades that lost and never moved even 0.5R in our favour.
+
+| Variant | Trades | Win% | Avg R | Total R | PF | Max DD | Yr1 | Yr2 | bad% |
+|---|---|---|---|---|---|---|---|---|---|
+| Hybrid now | 248 | 54 | +0.078 | +19.3 | 1.18 | −14.1 | +2.1 | +17.2 | 28.6 |
+| Confirm: break the signal candle within 1 | 185 | 51 | +0.030 | +5.5 | 1.07 | −12.4 | −6.5 | +12.0 | 28.6 |
+| Confirm: within 2 | 200 | 52 | +0.069 | +13.8 | 1.17 | −11.0 | −6.5 | +20.3 | 27.5 |
+| Confirm: within 3 | 207 | 54 | +0.085 | +17.6 | 1.22 | **−8.3** | −1.3 | +18.9 | 26.1 |
+| Strong close (top 30% of range) | 205 | 55 | +0.075 | +15.3 | 1.19 | −11.1 | +2.8 | +12.5 | **23.9** |
+| Shallow pullback (stays beyond EMA21) | 246 | 53 | +0.074 | +18.2 | 1.17 | −14.5 | +1.2 | +17.0 | 28.9 |
+| RSI agrees | 248 | — | same as the Hybrid (never filters anything) | | | | | | |
+| Volume > previous candle | 236 | 53 | +0.060 | +14.1 | 1.14 | −14.3 | −1.7 | +15.8 | 29.7 |
+| Early-fail exit (3 candles, <0.3R) | 248 | 34 | −0.021 | −5.2 | 0.93 | −14.3 | −12.0 | +6.8 | — |
+| Early-fail exit (6 candles, <0.5R) | 248 | 36 | −0.059 | −14.6 | 0.83 | −23.3 | −6.0 | −8.6 | — |
+
+**Verdict:**
+- No entry filter predicts the losers. The share of bad trades barely moves (28.6% → 24–29%).
+- Early-fail exits hurt badly: many slow starters end up winning at 15:10.
+- The only mild improvement is "confirm within 3", which cuts drawdown and has similar total R, but Year 1 turns negative. It's a candidate for paper-testing only, not a fix.
