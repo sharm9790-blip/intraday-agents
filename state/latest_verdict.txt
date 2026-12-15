@@ -1,12 +1,12 @@
 ⚪ <b>NO TRADE</b>
-🕐 11:36 IST  ·  Confidence 8/10
+🕐 12:38 IST  ·  Confidence 7/10
 
-Market choppy, Nifty +0.0%
-47% stocks above VWAP
+Market choppy, Nifty +0.2%
+44% stocks above VWAP
 
 <pre>₹        Why         Flips&gt;
-PPLPHARM R:R 0.6     277.5
-COROMAND wick reject 2135</pre>
+BHARATFO 1967 rejected 1968
+HDFCLIFE R:R 1.29    613.5</pre>
 
 💡 No setup passes net R:R 1.5.
 
