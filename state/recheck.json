@@ -1,12 +1,26 @@
 {
- "date": "2026-12-14",
+ "date": "2026-12-15",
  "symbols": {
-  "LODHA": {
-   "at": "13:30",
-   "rejected_at": "11:38",
-   "level": 1246.0,
+  "COROMANDEL": {
+   "at": "11:25",
+   "rejected_at": "10:38",
+   "level": 2101.0,
    "kind": "flip level",
-   "close": 1248.9
+   "close": 2114.5
+  },
+  "RKFORGE": {
+   "at": "11:10",
+   "rejected_at": "10:38",
+   "level": 887.0,
+   "kind": "flip level",
+   "close": 890.9
+  },
+  "BLUESTONE": {
+   "at": "10:50",
+   "rejected_at": "10:38",
+   "level": 740.1,
+   "kind": "day high",
+   "close": 741.65
   }
  }
 }
