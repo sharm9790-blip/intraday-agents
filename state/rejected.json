@@ -2,9 +2,10 @@
  "date": "2026-12-15",
  "symbols": {
   "MEDANTA": "10:38 net R:R ~1.2, entry at 52w high; flips on 5-min close >1565 vol>=2x",
-  "COROMANDEL": "10:38 call wall 2100, PCR 0.30, net R:R 0.85; flips on 5-min close >2101 vol>=3x",
+  "COROMANDEL": "11:36 wick rejection 2124, extended, net R:R 1.0; flips on 5-min close >2135 vol>=2x",
   "RKFORGE": "10:38 up 3.8%, RSI 77, net R:R ~1.06; flips on 5-min close >887 vol>=2x",
   "AGIIL": "10:38 up 5.6% RSI 78 no pullback",
-  "BLUESTONE": "10:38 up 5% RSI 78 no pullback"
+  "BLUESTONE": "10:38 up 5% RSI 78 no pullback",
+  "PPLPHARMA": "11:36 net R:R 0.6 first-test 52w high; flips on 5-min close >277.5 vol>=2x"
  }
 }

@@ -1,16 +1,13 @@
 ⚪ <b>NO TRADE</b>
-🕐 10:38 IST  ·  Confidence 8/10
+🕐 11:36 IST  ·  Confidence 8/10
 
-Market choppy, Nifty -0.1%
-Only 32% stocks above VWAP
+Market choppy, Nifty +0.0%
+47% stocks above VWAP
 
 <pre>₹        Why         Flips&gt;
-MEDANTA  R:R 1.2     1565
-COROMAND call wall   2101
-RKFORGE  up 3.8%     887</pre>
+PPLPHARM R:R 0.6     277.5
+COROMAND wick reject 2135</pre>
 
-AGIIL, BLUESTONE: up over 5%
-
-💡 No setup passes net R:R 1.5 today.
+💡 No setup passes net R:R 1.5.
 
 <i>Analysis only, not advice. You place orders yourself.</i>
