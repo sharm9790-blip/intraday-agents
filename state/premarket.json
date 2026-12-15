@@ -1,12 +1,12 @@
 {
- "date": "2026-12-14",
+ "date": "2026-12-15",
  "stage": "overnight",
- "id": "2026-12-14_0850",
+ "id": "2026-12-15_0846",
  "connectors": {
   "indmoney": null,
-  "investsights": true
+  "investsights": null
  },
- "cues": "Mild positive: Nasdaq +1.1%, S&P +0.3%, Nikkei +2.1%, Kospi +2.0%, Brent -1.4%, INR firmer; Nifty prev close 25922 (+0.8%), VIX 14.8; IT weak (AI/H-1B)",
+ "cues": "Risk-off: S&P -1.1%, Nasdaq -1.2%, Nikkei -0.7%, Hang Seng -1.3%, Kospi -3.5%; Brent 84.5, INR 92.17, VIX 15.0, Nifty prev 25931",
  "events": [],
  "stocks": []
 }
