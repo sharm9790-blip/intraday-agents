@@ -1,29 +1,19 @@
-🧪 <b>PAPER</b> · Nifty premarket
-🌍 Cues stale (Mon) · VIX 14.97
-📅 <b>Expiry today</b>: no paper trade
-📅 Trade balance (Nov) 09:00
+🧪 <b>PAPER</b> · Nifty options
+⚪ <b>NO TRADE — 09:33 IST</b>
 
-<pre>Level        Nifty
-Call wall    26,000
-Yday high    26,046
-Yday close   25,932
-Max pain     25,900
-Yday low     25,798
-Put floor    25,500</pre>
-PCR 0.65 · Puts 25,800 / 25,600
+📈 Nifty 25,939 (+0.03%) · VIX 14.97
+🧱 Calls 26,000 · Puts 25,900
+PCR 0.75 · 📅 Expiry today
 
-<b>Bull</b>
-• Closed above max pain 25,900
-• Puts written at 25,800
-• GIFT Nifty hints positive open
+<b>Why not</b>
+• Expiry day: no trade by rule
+• Gap-up 26,017 faded, but pinned
+  25,900–26,000 by writers
+• 25950 PE R:R only 1:0.7
+• Decay ~₹12–15/hr on expiry
 
-<b>Bear</b>
-• Heavy call writing 25,900–26,300
-• 26,000 wall only 70 pts away
-• IT and banks weak
+💡 Bias mild down, range day
 
-💡 Bias: range 25,800–26,000,
-pinned near 25,900. Rule: expiry
-day → NO TRADE. Watch only.
-
+🔎 Next check: 16 Dec 09:31 IST
+📊 Paper record: 1 trade · +₹1,435
 <i>Paper trade for testing only, not SEBI-registered investment advice. Options trading is high risk.</i>
