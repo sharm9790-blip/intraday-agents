@@ -21,6 +21,13 @@
    "level": 740.1,
    "kind": "day high",
    "close": 741.65
+  },
+  "BHARATFORG": {
+   "at": "13:05",
+   "rejected_at": "12:38",
+   "level": 1968.0,
+   "kind": "flip level",
+   "close": 1980.5
   }
  }
 }
