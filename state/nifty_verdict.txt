@@ -1,21 +1,15 @@
-🧪 <b>PAPER</b> · Nifty options
-⚪ <b>NO TRADE — 13:31 IST</b>
+🧪 <b>PAPER</b> · Nifty day report
 
-📈 Nifty 25,986 (+0.21%) · VIX 14.97
-🧱 Calls 26,000 · Puts 25,900
-PCR 0.93 · 📅 Expiry today
+<b>Today</b>
+<pre>Contract   Result      P&amp;L
+—          No trade       0</pre>
+Expiry day: no trade by rule
+(6 checks, all NO TRADE)
 
-<b>Why not</b>
-• Expiry day: no trade by rule
-• Inside OR 25,948–26,050;
-  26,001 rejected at 13:20
-• Writing both sides: 25,950 PE
-  +1124%, 26,000 CE 50.4M
-• 26000 CE ₹29 all time value,
-  θ −27.6: dies by close
+<b>Last 20 days</b> (after costs)
+Trades 1 · Win rate 100%
+Net ₹+1,435 · Profit factor n/a
+Not filled: 2
 
-💡 Expiry pin: buyers lose to decay
-
-🔎 Next check: 16 Dec 09:31 IST
-📊 Paper record: 1 trade · +₹1,435
+💡 &lt;3 weeks: too early to judge
 <i>Paper trade for testing only, not SEBI-registered investment advice. Options trading is high risk.</i>
