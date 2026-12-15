@@ -50,12 +50,12 @@ def run(ds, days, P, o=None):
     e9, e21, sma, htf, rs, vol = P["e9"], P["e21"], P["sma"], P["htf"], P["rsi"], P["vol"]
     out = []; base = 0; pdc = None
     for d in ds:
-        bars = days[d]; pv = vv = 0; done = False
+        bars = days[d]; pv = vv = 0; done = False; cnt = 0; free_k = 0
         for k, b in enumerate(bars):
             i = base + k
             pv += (b[2] + b[3] + b[4]) / 3 * b[5]; vv += b[5]; vw = pv / vv if vv else b[4]
             m = S.mins(b) + 5
-            if done or pdc is None or not (585 <= m <= 840) or k + 1 >= len(bars) or i < 3:
+            if done or k < free_k or pdc is None or not (585 <= m <= 840) or k + 1 >= len(bars) or i < 3:
                 continue
             cl, op, h, l, v = b[4], b[1], b[2], b[3], b[5]; pct = cl / pdc
             side = 0
@@ -114,8 +114,10 @@ def run(ds, days, P, o=None):
             if res is None: res = (bars[-1][4], "eod")
             px, why = res
             Rv = got + side*(px - e)/r*(0.5 if half else 1) - S.COST*e/r
-            out.append(dict(day=d, side=side, R=Rv, pct=Rv*r/e*100, why=why, risk_pct=r/e*100, mfe=mfe))
-            done = True
+            out.append(dict(day=d, side=side, R=Rv, pct=Rv*r/e*100, why=why, risk_pct=r/e*100, mfe=mfe,
+                            sig=b[0], n_in_day=cnt + 1))
+            cnt += 1; free_k = (q + 1) if res and res[1] != "eod" else len(bars)
+            done = cnt >= o.get("per_day", 1)
         base += len(bars); pdc = bars[-1][4]
     return out
 
