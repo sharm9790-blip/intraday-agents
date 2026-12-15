@@ -108,3 +108,16 @@ Longs and shorts separately:
 | NR7 and inside day | 15-min | 15 | 60 | +0.270 | +4.0 | 1.72 | −2.2 | +2.4 | +1.7 |
 
 Options strategies from the Tradetron library (short straddle, strangle, iron condor and others) can't be tested on our data: they need options prices. Tradetron's own backtest costs ₹20 a run, and the wallet is ₹0.
+
+## Merging Hybrid + quiet-day breakout (research/merge.py)
+
+| Version | Trades | Win% | Avg R | Total R | PF | Max DD | Yr1 | Yr2 | ₹1L @1% |
+|---|---|---|---|---|---|---|---|---|---|
+| Hybrid alone | 248 | 54 | +0.078 | +19.3 | 1.18 | −14.1 | +2.1 | +17.2 | +19,341 |
+| Quiet-day breakout alone | 81 | 58 | +0.158 | +12.8 | 1.45 | −3.4 | +6.5 | +6.3 | +12,808 |
+| A: split days (quiet day → breakout only) | 282 | 54 | +0.078 | +22.1 | 1.19 | −9.3 | +6.7 | +15.4 | +22,090 |
+| B: first signal wins (1 trade/day) | 287 | 55 | +0.089 | +25.6 | 1.22 | −11.8 | +8.3 | +17.3 | +25,622 |
+| **C: both run (up to 2 trades on a quiet day)** | **329** | **55** | **+0.098** | **+32.1** | **1.24** | **−11.2** | **+8.6** | **+23.5** | **+32,150** |
+
+- **The Hybrid on quiet days:** 47 trades, +10.1R. On other days: 201 trades, +9.3R. The two strategies add up rather than cancel.
+- **Option C** risks up to 2R on quiet days.
