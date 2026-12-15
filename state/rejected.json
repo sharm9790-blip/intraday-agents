@@ -1,19 +1,10 @@
 {
- "date": "2026-12-14",
+ "date": "2026-12-15",
  "symbols": {
-  "BAJAJFINSV": "10:38 extended RSI 74, trigger R:R 0.4, lenders weak; flips on 5-min close >1912 vol>=2x",
-  "IREDA": "10:38 at VWAP, EQ/ASM unchecked, lenders weak; flips on 5-min close >123.8 vol>=1.5x",
-  "IIFLCAPS": "10:38 retest net R:R 1.2; flips on 5-min close >331 vol>=2x",
-  "LODHA": "11:38 net R:R 1.1-1.3, T1 on day high, volume dried up; flips on 5-min close >1246 vol>=2x",
-  "MPHASIS": "11:38 net R:R 1.3, 2500 call wall, IT weak; flips on 5-min close >2459 vol>=40k",
-  "HDFCLIFE": "11:38 net R:R ~1, 600 call wall; flips on 5-min close >608.4 vol>=2x",
-  "COROMANDEL": "11:38 entry missed, call writing caps; flips on 5-min close >2029 vol>=2x",
-  "KRN": "11:38 ASM/EQ unverified, ask-heavy, up 4.3%; flips on 5-min close >1058.5 vol>=2x",
-  "EMCURE": "12:39 up 3.1% at day high, net R:R 0.5-1.3, spiky volume; flips on 5-min close >2244 vol>=3k",
-  "STYLEBAAZA": "12:39 up 4% at 52w high, net R:R ~1.2; flips on 5-min close >649.8 vol>=2x",
-  "SUNPHARMA": "12:39 net R:R 0.98, 2000 call wall; flips on 5-min close >2000 vol>=1.5x",
-  "GREAVESCOT": "12:39 entry missed, ask-heavy, net R:R 1.3; flips on 5-min close >362 vol>=2x",
-  "HDFCAMC": "13:37 net R:R ~1.2, 2800 call wall, vol_x<2, weak tape; flips on 5-min close >2762 vol>=2x",
-  "BALUFORGE": "13:37 net R:R ~0.6, ASM unverified, weak sector; flips on 5-min close >534 vol>=2.5x"
+  "MEDANTA": "10:38 net R:R ~1.2, entry at 52w high; flips on 5-min close >1565 vol>=2x",
+  "COROMANDEL": "10:38 call wall 2100, PCR 0.30, net R:R 0.85; flips on 5-min close >2101 vol>=3x",
+  "RKFORGE": "10:38 up 3.8%, RSI 77, net R:R ~1.06; flips on 5-min close >887 vol>=2x",
+  "AGIIL": "10:38 up 5.6% RSI 78 no pullback",
+  "BLUESTONE": "10:38 up 5% RSI 78 no pullback"
  }
 }

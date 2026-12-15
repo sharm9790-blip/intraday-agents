@@ -1,18 +1,16 @@
-🔴 <b>NO TRADE</b> — 13:37 IST
+⚪ <b>NO TRADE</b>
+🕐 10:38 IST  ·  Confidence 8/10
 
-Weak tape, nothing clears
-net R:R 1.5 after costs.
+Market choppy, Nifty -0.1%
+Only 32% stocks above VWAP
 
-<pre>Stock    Why             Flips&gt;
-HDFCAMC  R:R 1.2, wall   2762
-BALUFORG R:R 0.6, ASM?   534</pre>
-Flip = 5-min close above, on volume
-(HDFCAMC 2x, BALUFORGE 2.5x).
+<pre>₹        Why         Flips&gt;
+MEDANTA  R:R 1.2     1565
+COROMAND call wall   2101
+RKFORGE  up 3.8%     887</pre>
 
-📊 Nifty -0.37%
-Only 26% of stocks above VWAP
-Capital mkts +2% (narrow)
+AGIIL, BLUESTONE: up over 5%
 
-💡 HDFCAMC T1 sits under 2800 call wall. Needs Nifty above VWAP too.
+💡 No setup passes net R:R 1.5 today.
 
-<i>Educational analysis from market data, not SEBI-registered investment advice. Intraday trading is high risk; you place and manage any order yourself.</i>
+<i>Analysis only, not advice. You place orders yourself.</i>
