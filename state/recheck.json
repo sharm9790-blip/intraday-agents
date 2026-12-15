@@ -8,6 +8,13 @@
    "kind": "flip level",
    "close": 890.9
   },
+  "AGIIL": {
+   "at": "12:00",
+   "rejected_at": "10:38",
+   "level": 373.5,
+   "kind": "day high",
+   "close": 374.75
+  },
   "BLUESTONE": {
    "at": "10:50",
    "rejected_at": "10:38",
