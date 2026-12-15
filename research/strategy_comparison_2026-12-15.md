@@ -150,3 +150,26 @@ The cost used is 0.06% round trip, typical for stock intraday.
 - Stock trading costs wipe that out.
 - The Nifty result (+0.158R after costs, 81 trades) is **much stronger than the stock evidence**, so part of it is likely luck. Expect less in live paper trading.
 - No stock-level strategy tested here is profitable after costs.
+
+## Same Hybrid + Quiet-Day signals with weekly ATM OPTIONS (modelled; research/options_sim.py)
+
+**How the options were modelled:**
+- **Pricing:** Black-Scholes, using the previous day's India VIX as the implied volatility.
+- **Contract:** the nearest weekly expiry (Thursday until Aug 2025, Tuesday after), at the ATM strike.
+- **Direction:** a long signal buys a CE; a short signal buys a PE.
+- **Timing:** the same entry and exit times as the futures trades.
+- **Costs:** 1.5 points slippage per side, ₹40 brokerage and 0.1% STT on the sell premium.
+- **Size:** 2 lots (130 qty).
+
+| Part | Trades | Options net | Options max DD | Options Yr1 / Yr2 | Avg premium paid | Futures net | Futures max DD |
+|---|---|---|---|---|---|---|---|
+| **Combined** | 329 | **+₹2,65,874** | **−₹39,120** | +₹67,612 / +₹1,98,262 | ₹14,305 | +₹3,00,794 | −₹1,11,188 |
+| Hybrid | 248 | +₹1,40,313 | −₹52,321 | +₹7,408 / +₹1,32,905 | ₹14,605 | +₹1,57,336 | −₹1,20,519 |
+| Quiet day | 81 | +₹1,25,562 | −₹31,134 | +₹60,204 / +₹65,357 | ₹13,389 | +₹1,43,458 | −₹61,438 |
+
+**By days to expiry:** 0 DTE: 71 trades, +₹57,101; 1 DTE: 63, +₹90,046; 2 DTE: 33, −₹24,346; 3 DTE: 26, +₹12,653; 4+ DTE: 136, +₹1,30,419.
+
+**Caveats:**
+- **The model is optimistic near expiry:** IV is held flat all day (no intraday IV crush), and real 0–1 DTE spreads and IV behave differently.
+- About 55% of the options profit comes from 0–1 DTE trades, which is exactly where the model is least reliable.
+- The model needs validating against real option prices: a Tradetron options backtest at ₹20 a run, or a paper test.
