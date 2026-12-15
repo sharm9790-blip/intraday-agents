@@ -1,18 +1,20 @@
 🧪 <b>PAPER</b> · Nifty options
-⚪ <b>NO TRADE — 11:31 IST</b>
+⚪ <b>NO TRADE — 12:31 IST</b>
 
-📈 Nifty 25,907 (−0.09%) · VIX 14.97
+📈 Nifty 25,952 (+0.08%) · VIX 14.97
 🧱 Calls 26,000 · Puts 25,800
-PCR 0.67 · 📅 Expiry today
+PCR 0.72 · 📅 Expiry today
 
 <b>Why not</b>
 • Expiry day: no trade by rule
-• Boxed 25,815–25,914 since 09:55
-• Below VWAP 25,919 and OR 25,948
-• Calls written at 25,900/26,000
-• ₹51 of ₹58 premium is decay
+• Broke 25,914 box, but walls
+  at 25,900 PE / 26,000 CE
+• 25900 CE ₹70 → ₹86 before
+  a 5-min close: entry missed
+• T1 on the 26,000 wall: R:R 1.0
+• ₹33 time value dies by close
 
-💡 Pinned near max pain to close
+💡 Expiry pin: buyers lose to decay
 
 🔎 Next check: 16 Dec 09:31 IST
 📊 Paper record: 1 trade · +₹1,435
