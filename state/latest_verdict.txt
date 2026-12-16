@@ -1,22 +1,20 @@
-🔎 <b>Scan 10:43</b>
+🔴 <b>NO TRADE</b>
+🕐 11:40 IST
 
-🚫 <b>NO TRADE</b>
+Weak market: Nifty -0.6%,
+34% stocks above VWAP.
 
-Weak market:
-Nifty -0.57%, only 34%
-of stocks above VWAP.
+<pre>Stock     Why not
+LT        conf 5/10, RSI 78
+DATAPATTNS up 7%, no chase
+PACEDIGITK R:R 0.8, thin</pre>
 
-❌ <b>SIEMENS</b>
-Call wall 3800, R:R 1.3
-Flips: close &gt;3802
+<b>Flips on</b>
+• LT: 5-min close above ₹4358
+  on volume, Nifty recovering
+• DATAPATTNS: VWAP dip, close
+  above ₹4925
 
-❌ <b>TORNTPHARM</b>
-At 52w high, RSI 73
-Wall 5300, R:R 1.0
-Flips: close &gt;5302
-
-❌ <b>LT</b>
-Data unverified, sector weak
-Flips: close &gt;4345
+💡 Weak tape, poor recent record — sitting out is fine.
 
 <i>Educational analysis from market data, not SEBI-registered investment advice. Intraday trading is high risk; you place and manage any order yourself.</i>
