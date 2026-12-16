@@ -1,27 +1,27 @@
 {
- "date": "2026-12-15",
+ "date": "2026-12-16",
  "open": [
   {
-   "symbol": "IDFCFIRSTB",
-   "yahoo": "IDFCFIRSTB.NS",
-   "price": 82.35,
-   "sl": 83.2,
-   "t1": 81.07,
-   "t2": 80.22,
-   "qty": 1176,
-   "sector": "Financial Services",
-   "at": "10:33"
+   "symbol": "PIIND",
+   "yahoo": "PIIND.NS",
+   "price": 1303.5,
+   "sl": 1323.94,
+   "t1": 1272.84,
+   "t2": 1252.4,
+   "qty": 48,
+   "sector": "Chemicals",
+   "at": "10:35"
   },
   {
-   "symbol": "PREMIERENE",
-   "yahoo": "PREMIERENE.NS",
-   "price": 787.45,
-   "sl": 792.71,
-   "t1": 779.56,
-   "t2": 774.3,
-   "qty": 126,
-   "sector": "Capital Goods",
-   "at": "10:33"
+   "symbol": "UNIONBANK",
+   "yahoo": "UNIONBANK.NS",
+   "price": 196.33,
+   "sl": 199.18,
+   "t1": 192.06,
+   "t2": 189.21,
+   "qty": 350,
+   "sector": "Financial Services",
+   "at": "10:35"
   }
  ],
  "days": {
