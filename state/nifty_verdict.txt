@@ -1,15 +1,30 @@
-🧪 <b>PAPER</b> · Nifty day report
+🧪 <b>PAPER</b> · Nifty premarket
+🌍 VIX 14.3 (−4.8%) · Asia n/a
+📅 Events: India flash PMI only
+New weekly: 22 Dec · lot 65
 
-<b>Today</b>
-<pre>Contract   Result      P&amp;L
-—          No trade       0</pre>
-Expiry day: no trade by rule
-(5 checks, all NO TRADE)
+<pre>Level        Nifty
+Call wall    26,000
+Yday high    26,050
+Max pain     25,950
+Yday close   25,901
+Yday low     25,815
+Put floor    25,500</pre>
+PCR 0.84 · Puts 26,000 / 25,800
 
-<b>Last 20 days</b> (after costs)
-Trades 1 · Win rate 100%
-Net ₹+1,435 · Profit factor n/a
-Not filled: 2
+<b>Bull</b>
+• VIX down to 14.3
+• Fresh put writing 25,600–25,950
+• Higher lows since 10 Dec
 
-💡 &lt;3 weeks: too early to judge
+<b>Bear</b>
+• 26,000 call OI 6.5M (top wall)
+• 26,050 rejected two days running
+• Banks weak (Bank Nifty −0.5%)
+
+💡 Bias: range 25,815–26,050.
+CE only above 26,050, PE only
+below 25,815. Wait for 09:30.
+⚠️ Overnight cues not refreshed
+
 <i>Paper trade for testing only, not SEBI-registered investment advice. Options trading is high risk.</i>
