@@ -1,22 +1,19 @@
 🔴 <b>NO TRADE</b>
-🕐 12:45 IST
+🕐 13:38 IST  ·  Weak day
 
-Weak market: Nifty -1.05%,
-19% stocks above VWAP.
+<b>Why</b>
+• Nifty -0.7%, near day low
+• Only 33% stocks above VWAP
 
-<pre>Stock     Why not
-THELEELA  conf 5/10, R:R 1.4
-FSL       R:R 1.0, RSI 74
-LGEINDIA  RSI 83, R:R 0.6
-ABDL      R:R 0.5, vol 1.2x</pre>
+<pre>Stock       Why
+NESTLEIND   no breakout yet
+LUPIN       failed at 2144</pre>
 
-<b>Flips on</b>
-• THELEELA: 5-min close above
-  ₹779 on 2x volume
-• FSL: close above ₹298
-• LGEINDIA: close above ₹1800
-• ABDL: close above ₹830
+<b>Watch</b>
+• NESTLEIND 5-min close
+  above ₹1,324.5, vol 20k+
+  before 14:30, Nifty &gt;25,662
 
-💡 Weak tape, poor recent record — sitting out is fine.
+💡 Weak tape, thin volume, far targets — wait.
 
 <i>Educational analysis from market data, not SEBI-registered investment advice. Intraday trading is high risk; you place and manage any order yourself.</i>
