@@ -173,3 +173,24 @@ The cost used is 0.06% round trip, typical for stock intraday.
 - **The model is optimistic near expiry:** IV is held flat all day (no intraday IV crush), and real 0–1 DTE spreads and IV behave differently.
 - About 55% of the options profit comes from 0–1 DTE trades, which is exactly where the model is least reliable.
 - The model needs validating against real option prices: a Tradetron options backtest at ₹20 a run, or a paper test.
+
+## Options version: profit-lock rules (research/options_lock.py, 2 lots, modelled premiums)
+
+| Rule | Win% | Net | Avg win | Avg loss | PF | Max DD | Yr1 | Yr2 |
+|---|---|---|---|---|---|---|---|---|
+| **Base (normal exits)** | 48 | **+₹2,65,440** | ₹5,218 | −₹3,420 | **1.46** | −₹37,983 | +₹67,297 | +₹1,98,142 |
+| Premium target +20% | 64 | +₹30,811 | ₹2,017 | −₹3,345 | 1.08 | −₹42,681 | −₹10,228 | +₹41,038 |
+| Premium target +30% | 60 | +₹94,170 | ₹2,714 | −₹3,478 | 1.21 | −₹38,680 | +₹21,055 | +₹73,114 |
+| Premium target +50% | 55 | +₹1,24,890 | ₹3,556 | −₹3,505 | 1.24 | −₹41,591 | −₹16,469 | +₹1,41,359 |
+| Premium target +75% | 53 | +₹1,97,022 | ₹4,124 | −₹3,506 | 1.37 | −₹40,343 | +₹30,692 | +₹1,66,330 |
+| Lock after +20%, keep 50% | 61 | +₹58,907 | ₹2,265 | −₹3,096 | 1.15 | −₹37,988 | −₹9,052 | +₹67,959 |
+| Lock after +30%, keep 50% | 60 | +₹1,18,570 | ₹2,865 | −₹3,425 | 1.26 | −₹37,744 | +₹23,439 | +₹95,131 |
+| Lock after +30%, keep 60% | 60 | +₹1,10,432 | ₹2,796 | −₹3,478 | 1.25 | −₹35,781 | +₹25,163 | +₹85,269 |
+| Lock after +40%, keep 50% | 56 | +₹1,10,760 | ₹3,230 | −₹3,474 | 1.22 | −₹46,959 | +₹8 | +₹1,10,752 |
+| Lock after +50%, keep 60% | 55 | +₹1,46,900 | ₹3,678 | −₹3,505 | 1.28 | −₹44,456 | +₹7,762 | +₹1,39,138 |
+| Lock after +20%, keep 30% | 56 | +₹87,557 | ₹2,635 | −₹2,777 | 1.22 | −₹46,120 | −₹19,370 | +₹1,06,928 |
+
+**Verdict:**
+- Every profit lock **cuts net profit by 26–88%** and **does not reduce the drawdown**.
+- They raise the win rate, but they also shrink the big winners that pay for the losers.
+- Keep the normal exits.
