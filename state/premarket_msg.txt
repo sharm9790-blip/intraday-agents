@@ -1,13 +1,13 @@
 🌅 <b>PREMARKET WATCHLIST · 08:46</b>
 
-🌍 US -1.1% · Kospi -3.5%
-Hang Seng -1.3% · Nikkei -0.7%
-🛢 Brent 84.5 · VIX 15.0
+🌍 US -1.3% · Dow -1.6%
+Nikkei -2.0% · Hang Seng -2.0%
+Kospi -2.2% · Brent 82.5
 
 <b>Watchlist: none today</b>
-• Momentum ranking file is stale
+• Momentum ranking is stale
   (dated 9 Dec, empty)
-• Weak global cues: gap-down risk
+• Heavy global sell-off: gap-down risk
 
 💡 Risk-off open: no long breakouts pre-selected
 
