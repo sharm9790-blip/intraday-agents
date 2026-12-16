@@ -7,6 +7,13 @@
    "level": 4925.0,
    "kind": "flip level",
    "close": 4965.0
+  },
+  "FSL": {
+   "at": "13:30",
+   "rejected_at": "12:45",
+   "level": 298.0,
+   "kind": "flip level",
+   "close": 298.85
   }
  }
 }
