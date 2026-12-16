@@ -1,7 +1,7 @@
 {
  "date": "2026-12-16",
  "sent": [],
- "settled": false,
+ "settled": true,
  "ratio": 1.0,
  "src": "fut",
  "days": {
@@ -167,6 +167,7 @@
     "closed": true,
     "risk_pts": 50
    }
-  ]
+  ],
+  "2026-12-16": []
  }
 }

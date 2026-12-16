@@ -1,40 +1,6 @@
 {
  "date": "2026-12-16",
- "open": [
-  {
-   "symbol": "PIIND",
-   "yahoo": "PIIND.NS",
-   "price": 1303.5,
-   "sl": 1323.94,
-   "t1": 1272.84,
-   "t2": 1252.4,
-   "qty": 48,
-   "sector": "Chemicals",
-   "at": "10:35"
-  },
-  {
-   "symbol": "UNIONBANK",
-   "yahoo": "UNIONBANK.NS",
-   "price": 196.33,
-   "sl": 199.18,
-   "t1": 192.06,
-   "t2": 189.21,
-   "qty": 350,
-   "sector": "Financial Services",
-   "at": "10:35"
-  },
-  {
-   "symbol": "MAHABANK",
-   "yahoo": "MAHABANK.NS",
-   "price": 93.5,
-   "sl": 95.1,
-   "t1": 91.1,
-   "t2": 89.5,
-   "qty": 625,
-   "sector": "Financial Services",
-   "at": "11:35"
-  }
- ],
+ "open": [],
  "days": {
   "2026-11-16": [
    {
@@ -769,6 +735,59 @@
     "steps": [
      "11:40 sold short 480.05",
      "15:00 time stop 478.30"
+    ]
+   }
+  ],
+  "2026-12-16": [
+   {
+    "symbol": "PIIND",
+    "yahoo": "PIIND.NS",
+    "price": 1303.5,
+    "sl": 1323.94,
+    "t1": 1272.84,
+    "t2": 1252.4,
+    "qty": 48,
+    "sector": "Chemicals",
+    "at": "10:35",
+    "entry": 1304.9,
+    "pnl": -989,
+    "steps": [
+     "10:40 sold short 1304.90",
+     "11:15 SL"
+    ]
+   },
+   {
+    "symbol": "UNIONBANK",
+    "yahoo": "UNIONBANK.NS",
+    "price": 196.33,
+    "sl": 199.18,
+    "t1": 192.06,
+    "t2": 189.21,
+    "qty": 350,
+    "sector": "Financial Services",
+    "at": "10:35",
+    "entry": 197.0,
+    "pnl": 36,
+    "steps": [
+     "10:40 sold short 197.00",
+     "15:00 time stop 196.66"
+    ]
+   },
+   {
+    "symbol": "MAHABANK",
+    "yahoo": "MAHABANK.NS",
+    "price": 93.5,
+    "sl": 95.1,
+    "t1": 91.1,
+    "t2": 89.5,
+    "qty": 625,
+    "sector": "Financial Services",
+    "at": "11:35",
+    "entry": 93.52,
+    "pnl": -1058,
+    "steps": [
+     "11:40 sold short 93.52",
+     "14:30 SL"
     ]
    }
   ]
