@@ -1,16 +1,8 @@
 {
- "date": "2026-12-15",
+ "date": "2026-12-16",
  "symbols": {
-  "MEDANTA": "10:38 net R:R ~1.2, entry at 52w high; flips on 5-min close >1565 vol>=2x",
-  "COROMANDEL": "11:36 wick rejection 2124, extended, net R:R 1.0; flips on 5-min close >2135 vol>=2x",
-  "RKFORGE": "10:38 up 3.8%, RSI 77, net R:R ~1.06; flips on 5-min close >887 vol>=2x",
-  "AGIIL": "10:38 up 5.6% RSI 78 no pullback",
-  "BLUESTONE": "10:38 up 5% RSI 78 no pullback",
-  "PPLPHARMA": "11:36 net R:R 0.6 first-test 52w high; flips on 5-min close >277.5 vol>=2x",
-  "BHARATFORG": "13:36 up 3.4%, no VWAP data, R:R 0.9; flips on 5-min close >2005",
-  "HDFCLIFE": "12:38 net R:R 1.29 at 609.5 dip, call wall 620; flips on 5-min close >613.5 vol>=1.5x",
-  "GRANULES": "13:36 net R:R 1.2, entry on twice-rejected day high; flips on 5-min close >866 vol>=1.5x",
-  "PGEL": "13:36 range-bound, net R:R 1.0; flips on 5-min close >576 vol>=1.5x",
-  "HDBFS": "13:36 late ramp RSI 72.6, R:R 1.0; flips on 5-min close >536 vol>=1.5x"
+  "SIEMENS": "10:43 call wall 3800, net R:R 1.3, weak day; flips on 5-min close >3802 vol>=1.5x",
+  "TORNTPHARM": "10:43 52w high RSI 73, call wall 5300, R:R 1.0; flips on 5-min close >5302 vol>=1.5x",
+  "LT": "10:43 unverified data, weak sector, conf 4; flips on 5-min close >4345 vol>=2x"
  }
 }
