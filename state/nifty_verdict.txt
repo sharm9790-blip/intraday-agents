@@ -1,20 +1,21 @@
 🧪 <b>PAPER</b> · Nifty options
-⚪ <b>NO TRADE — 10:35 IST</b>
+⚪ <b>NO TRADE — 11:32 IST</b>
 
-📈 Nifty 25,790 (−0.43%) · VIX 14.2
+📈 Nifty 25,781 (−0.46%) · VIX 14.5
 🧱 Calls 26,000 · Puts 25,800
-PCR 0.78 · Max pain ~25,950
+PCR 0.79 · Max pain ~25,950
 
 <b>Why not</b>
-• 09:35 break to 25,696 failed
-• Back on VWAP, 25,745–25,812
-• Writers both sides at spot
-• Best PE plan R:R 0.93 &lt; 1.5
+• Range day, spot on VWAP
+• 31-pt band since 10:50
+• Both sides written at 25800
+• PE R:R ≈1.2 &lt; 1.5
 
 💡 PE only on 5-min close
-below 25,695 with 25700 PE OI
-falling. CE only &gt; 26,050.
+below 25,695 on &gt;25k vol with
+25700/25600 PE OI falling.
+CE only &gt; 26,050. By 13:30.
 
-🔎 Next check: 11:30 IST
+🔎 Next check: 12:30 IST
 📊 Paper record: 1 trade · +₹1,435
 <i>Paper trade for testing only, not SEBI-registered investment advice. Options trading is high risk.</i>
