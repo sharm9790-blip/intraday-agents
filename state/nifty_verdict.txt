@@ -1,21 +1,21 @@
 🧪 <b>PAPER</b> · Nifty options
-⚪ <b>NO TRADE — 12:32 IST</b>
+⚪ <b>NO TRADE — 13:31 IST</b>
 
-📈 Nifty 25,666 (−0.91%) · VIX 14.7
+📈 Nifty 25,705 (−0.76%) · VIX 14.6
 🧱 Calls 25,800 · Puts 25,600
-PCR 0.66 · New day low
+PCR 0.65 · Range 25,663–25,738
 
 <b>Why not</b>
-• T1 past 25,600 put wall
-• RSI 26, oversold after −235
-• R:R 1.5 needs ~300-pt day
-• 25700 PE ₹193, up 142% today
+• 25,663 low held 1h, higher lows
+• Puts still written at 25,600
+• R:R 0.7 to 25,600 wall
+• Needs ~380-pt day for 1.5
 
 💡 PE only on 5-min close
-below 25,600 on &gt;25k vol with
-25600 PE OI falling, T1 ~25,510,
-net R:R ≥ 1.5. By 13:30.
+below 25,650 on &gt;25k vol,
+25600 PE OI −5%, by 14:15,
+net R:R ≥ 1.5. No CE &lt; VWAP.
 
-🔎 Next check: 13:30 IST
+🔎 Next check: 14:30 IST
 📊 Paper record: 1 trade · +₹1,435
 <i>Paper trade for testing only, not SEBI-registered investment advice. Options trading is high risk.</i>
