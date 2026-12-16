@@ -5,6 +5,10 @@
   "TORNTPHARM": "10:43 52w high RSI 73, call wall 5300, R:R 1.0; flips on 5-min close >5302 vol>=1.5x",
   "LT": "11:35 conf 5<6 weak day, RSI 78, weak sector, call wall 4400; flips on 5-min close >4358 vol>=1.5x",
   "DATAPATTNS": "11:35 up 7% no-chase, dip plans banned weak day; flips on 5-min close >4925 after VWAP pullback",
-  "PACEDIGITK": "11:35 net R:R 0.84, thin liquidity; flips on 5-min close >177 vol>=2x"
+  "PACEDIGITK": "11:35 net R:R 0.84, thin liquidity; flips on 5-min close >177 vol>=2x",
+  "THELEELA": "12:45 conf 5<6 weak day, net R:R 1.4, breakout at 52w high; flips on 5-min close >779 vol>=2x",
+  "FSL": "12:45 net R:R 0.98, RSI 74, thin; flips on 5-min close >298 vol>=3x",
+  "LGEINDIA": "12:45 RSI 83, R:R 0.6; flips on 5-min close >1800 vol>=2x",
+  "ABDL": "12:45 R:R 0.5, T1 at pdh, vol 1.2x; flips on 5-min close >830 vol>=2x"
  }
 }

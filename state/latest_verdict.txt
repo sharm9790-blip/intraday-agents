@@ -1,19 +1,21 @@
 🔴 <b>NO TRADE</b>
-🕐 11:40 IST
+🕐 12:45 IST
 
-Weak market: Nifty -0.6%,
-34% stocks above VWAP.
+Weak market: Nifty -1.05%,
+19% stocks above VWAP.
 
 <pre>Stock     Why not
-LT        conf 5/10, RSI 78
-DATAPATTNS up 7%, no chase
-PACEDIGITK R:R 0.8, thin</pre>
+THELEELA  conf 5/10, R:R 1.4
+FSL       R:R 1.0, RSI 74
+LGEINDIA  RSI 83, R:R 0.6
+ABDL      R:R 0.5, vol 1.2x</pre>
 
 <b>Flips on</b>
-• LT: 5-min close above ₹4358
-  on volume, Nifty recovering
-• DATAPATTNS: VWAP dip, close
-  above ₹4925
+• THELEELA: 5-min close above
+  ₹779 on 2x volume
+• FSL: close above ₹298
+• LGEINDIA: close above ₹1800
+• ABDL: close above ₹830
 
 💡 Weak tape, poor recent record — sitting out is fine.
 
