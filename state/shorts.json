@@ -22,6 +22,17 @@
    "qty": 350,
    "sector": "Financial Services",
    "at": "10:35"
+  },
+  {
+   "symbol": "MAHABANK",
+   "yahoo": "MAHABANK.NS",
+   "price": 93.5,
+   "sl": 95.1,
+   "t1": 91.1,
+   "t2": 89.5,
+   "qty": 625,
+   "sector": "Financial Services",
+   "at": "11:35"
   }
  ],
  "days": {

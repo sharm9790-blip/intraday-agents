@@ -1,33 +1,12 @@
 {
- "date": "2026-12-15",
+ "date": "2026-12-16",
  "symbols": {
-  "RKFORGE": {
-   "at": "11:10",
-   "rejected_at": "10:38",
-   "level": 887.0,
+  "LT": {
+   "at": "11:30",
+   "rejected_at": "10:43",
+   "level": 4345.0,
    "kind": "flip level",
-   "close": 890.9
-  },
-  "AGIIL": {
-   "at": "12:00",
-   "rejected_at": "10:38",
-   "level": 373.5,
-   "kind": "day high",
-   "close": 374.75
-  },
-  "BLUESTONE": {
-   "at": "10:50",
-   "rejected_at": "10:38",
-   "level": 740.1,
-   "kind": "day high",
-   "close": 741.65
-  },
-  "BHARATFORG": {
-   "at": "13:05",
-   "rejected_at": "12:38",
-   "level": 1968.0,
-   "kind": "flip level",
-   "close": 1980.5
+   "close": 4354.2
   }
  }
 }
