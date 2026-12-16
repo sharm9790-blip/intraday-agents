@@ -1,12 +1,4 @@
 {
  "date": "2026-12-16",
- "symbols": {
-  "LT": {
-   "at": "11:30",
-   "rejected_at": "10:43",
-   "level": 4345.0,
-   "kind": "flip level",
-   "close": 4354.2
-  }
- }
+ "symbols": {}
 }
