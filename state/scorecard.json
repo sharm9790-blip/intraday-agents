@@ -2671,5 +2671,77 @@
    "trail": 0,
    "targets": 0
   }
+ },
+ {
+  "date": "2026-12-17",
+  "plans": [
+   {
+    "symbol": "POLICYBZR",
+    "start": "11:37",
+    "rules_v": "2026-11-16",
+    "sector": "Insurance",
+    "entry": 1234.0,
+    "qty": 81,
+    "sl": 1224.0,
+    "t1": 1262.0,
+    "t2": 1285.0,
+    "close": 1206.0,
+    "rules": {
+     "pnl": 0,
+     "steps": [
+      "closed below cancel level"
+     ]
+    },
+    "trail": {
+     "pnl": 0,
+     "steps": [
+      "closed below cancel level"
+     ]
+    },
+    "limit": {
+     "pnl": -930,
+     "steps": [
+      "11:40 filled",
+      "12:40 SL"
+     ]
+    },
+    "price_at_plan": 1230.1,
+    "targets": {
+     "cash": 100000,
+     "qty": 81,
+     "half": 40,
+     "rest": 41,
+     "pf1": 1120,
+     "pf2": 2091,
+     "total": 3211,
+     "t1_hit": false,
+     "t2_hit": false,
+     "entry_hit": true,
+     "high": 1235.3
+    },
+    "market": {
+     "pnl": -614,
+     "steps": [
+      "bought 1230.10",
+      "12:40 SL"
+     ]
+    },
+    "lock": {
+     "pnl": -614,
+     "steps": [
+      "bought 1230.10",
+      "12:40 SL"
+     ]
+    }
+   }
+  ],
+  "totals": {
+   "rules": 0,
+   "limit": -930,
+   "market": -614,
+   "lock": -614,
+   "trail": 0,
+   "targets": 0
+  }
  }
 ]
