@@ -1,26 +1,26 @@
 🧪 <b>PAPER</b> · Nifty options
-⚪ <b>NO TRADE — 12:32 IST</b>
+⚪ <b>NO TRADE — 13:31 IST</b>
 
-📈 Nifty 25,625 (−0.2%) · VIX 14.6
+📈 Nifty 25,606 (−0.2%) · VIX 14.6
 🧱 Calls 25,700 · 25,800
 🧱 Puts 25,600 · 25,500
-PCR 0.68 · Exp 22 Dec
+PCR 0.67 · Max pain ~25,600
 
 <b>Why not</b>
-• Broke 25,620 but stuck at
-  25,618–25,656 for 30 min
-• 25600/25650 CE OI still rising,
-  puts written at 25,600 too
-• CE to T1 25,700: net R:R ~1:0.6
-  (need 1.5), call wall 7.5M
-💡 Range day: buyers lose to decay
+• Stuck 25,591–25,628 since 13:05,
+  25,665 high rejected at 12:55
+• Writers on both sides: 25600 PE
+  8.4M, 25650/25700 CE rising
+• Best PE to T1 25,545: net R:R
+  ~1:0.6 (need 1.5); CE ~1:0.6
+💡 Pinned at max pain: decay wins
 
-<b>Flips to GO if</b>
-• CE: 5-min close &gt; 25,660,
-  25600 CE OI &lt; 5.60M, T1 25,750
+<b>Flips to GO if (by 14:15)</b>
 • PE: 5-min close &lt; 25,545,
-  25600 PE OI unwinding
+  25600 PE OI &lt; 8.0M, CE OI up
+• CE: 5-min close &gt; 25,665,
+  25700 CE OI &lt; 7.5M
 
-🔎 Next check: 13:32 IST
+🔎 Next: day report ~15:10 IST
 📊 Paper record: 1 trade · +₹1,435
 <i>Paper trade for testing only, not SEBI-registered investment advice. Options trading is high risk.</i>
