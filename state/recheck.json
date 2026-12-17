@@ -1,19 +1,4 @@
 {
  "date": "2026-12-17",
- "symbols": {
-  "TRENT": {
-   "at": "12:05",
-   "rejected_at": "10:39",
-   "level": 3240.0,
-   "kind": "flip level",
-   "close": 3246.8
-  },
-  "THELEELA": {
-   "at": "12:05",
-   "rejected_at": "11:37",
-   "level": 783.0,
-   "kind": "flip level",
-   "close": 787.9
-  }
- }
+ "symbols": {}
 }

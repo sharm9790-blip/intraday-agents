@@ -1,6 +1,6 @@
 {
  "date": "2026-12-17",
- "verdict_id": "2026-12-17_1137",
+ "verdict_id": "2026-12-17_1243",
  "live": [
   {
    "symbol": "POLICYBZR",
@@ -32,15 +32,17 @@
     "start": "11:37",
     "buy_at": "12:35"
    },
-   "status": "in_zone",
+   "status": "closed",
    "since": "11:37",
    "paper_booked": 0,
-   "triggered": "12:35"
+   "triggered": "12:35",
+   "paper_result": -599
   }
  ],
  "log": [
   "11:37 POLICYBZR 1235.50 VWAP \u20b91,229.13 status waiting",
-  "12:35 POLICYBZR 1227.00 VWAP \u20b91,229.05 status in_zone"
+  "12:35 POLICYBZR 1227.00 VWAP \u20b91,229.05 status in_zone",
+  "12:40 POLICYBZR 1225.40 VWAP \u20b91,229.02 status closed"
  ],
  "health": {
   "ready": true,
@@ -48,7 +50,7 @@
   "gap_10:38": true,
   "gap_11:37": true
  },
- "last_run": "12:35",
+ "last_run": "12:40",
  "taken": [],
  "trades": 1,
  "day_trades": 1,
@@ -61,7 +63,8 @@
   "10:35",
   "11:30",
   "11:35",
-  "12:35"
+  "12:35",
+  "12:40"
  ],
  "cues": [
   "pre"
@@ -77,7 +80,7 @@
  "scan_slot": "12:30",
  "last_fire": "12:30",
  "fired_at": "12:35",
- "verdicts": 2,
+ "verdicts": 3,
  "plans": [
   {
    "symbol": "POLICYBZR",
@@ -105,5 +108,6 @@
    "rules_v": "2026-11-16",
    "start": "11:37"
   }
- ]
+ ],
+ "day_pnl": -599
 }
