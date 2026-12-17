@@ -50,9 +50,11 @@
   "gap_09:34": true,
   "gap_10:38": true,
   "gap_11:37": true,
-  "gap_12:40": true
+  "gap_12:40": true,
+  "gap_13:37": true,
+  "pinger": true
  },
- "last_run": "13:37",
+ "last_run": "14:54",
  "taken": [],
  "trades": 0,
  "day_trades": 0,
@@ -83,7 +85,7 @@
  },
  "scan_slot": "13:30",
  "last_fire": "13:30",
- "fired_at": "13:34",
+ "fired_at": null,
  "verdicts": 4,
  "plans": [
   {
@@ -113,5 +115,6 @@
    "start": "11:37"
   }
  ],
- "day_pnl": -599
+ "day_pnl": -599,
+ "done_sent": true
 }
