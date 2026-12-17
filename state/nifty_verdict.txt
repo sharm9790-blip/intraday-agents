@@ -1,28 +1,25 @@
-🧪 <b>PAPER</b> · Nifty premarket
-🌍 Global cues not refreshed
-(cues.json is from 16 Dec)
-VIX 14.6 (+2.3%) · Exp 22 Dec
+🧪 <b>PAPER</b> · Nifty options
+⚪ <b>NO TRADE — 09:36 IST</b>
 
-📅 Event: Accenture results
-(IT weak) · MPC minutes Fri
+📈 Nifty 25,484 (−0.7%) · VIX 14.6
+🧱 Calls 25,550–25,800
+🧱 Puts 25,500 · 25,400 · 25,200
+PCR 0.60 · Exp 22 Dec
 
-<pre>Level        Nifty
-Call wall    26,000
-Call OI      25,800
-Max pain     25,800
-Yday high    25,880
-Yday close   25,667
-Yday low     25,637
-Put OI       25,500
-Put floor    25,200</pre>
-PCR 0.87 near ATM · 0.60 overall
+<b>Why not</b>
+• Gap-down sitting on range floor
+  25,450–25,500 · RSI 24 oversold
+• Put writers still adding at
+  25,500 / 25,450 / 25,400
+• 25550 PE already ₹187: net
+  R:R ~1:1 to T1 (need 1.5)
+• Strong global cues: bounce risk
 
-<b>Bull</b>: max pain 25,800 above,
-put writers at 25,500
-<b>Bear</b>: closed near low, fresh
-call writing 25,700–25,850
+<b>Flips to GO if</b>
+• 5-min close &lt; 25,450, puts
+  unwind, 25500 PE ≤ ₹180
+❌ Dead if close &gt; 25,545 (VWAP)
 
-💡 Bias: mild down, range
-25,500–25,800. Wait for 09:30
-
+🔎 Next check: 10:32 IST
+📊 Paper record: 1 trade · +₹1,435
 <i>Paper trade for testing only, not SEBI-registered investment advice. Options trading is high risk.</i>
