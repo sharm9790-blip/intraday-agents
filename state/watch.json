@@ -1,14 +1,50 @@
 {
  "date": "2026-12-17",
- "verdict_id": "2026-12-17_1039",
- "live": [],
- "log": [],
+ "verdict_id": "2026-12-17_1137",
+ "live": [
+  {
+   "symbol": "POLICYBZR",
+   "vid": "2026-12-17_1137",
+   "plan": {
+    "symbol": "POLICYBZR",
+    "yahoo": "POLICYBZR.NS",
+    "name": "PB Fintech",
+    "side": "long",
+    "zone_low": 1231.5,
+    "zone_high": 1234.5,
+    "entry": 1234.0,
+    "max_entry": 1235.0,
+    "trigger_close_above": 1231.5,
+    "sl": 1224.0,
+    "t1": 1262.0,
+    "t2": 1285.0,
+    "qty": 81,
+    "atr5": 7.14,
+    "deadline": "13:15",
+    "cancel_if_high_reaches": 1252.0,
+    "cancel_if_close_below": 1226.0,
+    "exit_if_close_below_after_entry": 1228.5,
+    "time_stop": "15:00",
+    "entry_type": "dip",
+    "confidence": 5,
+    "sector": "Insurance",
+    "rules_v": "2026-11-16",
+    "start": "11:37"
+   },
+   "status": "waiting",
+   "since": "11:37",
+   "paper_booked": 0
+  }
+ ],
+ "log": [
+  "11:37 POLICYBZR 1235.50 VWAP \u20b91,229.13 status waiting"
+ ],
  "health": {
   "ready": true,
   "gap_09:34": true,
   "gap_10:38": true
  },
- "last_run": "11:34",
+ "last_run": "11:37",
  "taken": [],
  "trades": 0,
  "day_trades": 0,
@@ -19,7 +55,8 @@
  "ema_slots": [
   "10:30",
   "10:35",
-  "11:30"
+  "11:30",
+  "11:35"
  ],
  "cues": [
   "pre"
@@ -35,5 +72,33 @@
  "scan_slot": "11:30",
  "last_fire": "11:30",
  "fired_at": "11:34",
- "verdicts": 1
+ "verdicts": 2,
+ "plans": [
+  {
+   "symbol": "POLICYBZR",
+   "yahoo": "POLICYBZR.NS",
+   "name": "PB Fintech",
+   "side": "long",
+   "zone_low": 1231.5,
+   "zone_high": 1234.5,
+   "entry": 1234.0,
+   "max_entry": 1235.0,
+   "trigger_close_above": 1231.5,
+   "sl": 1224.0,
+   "t1": 1262.0,
+   "t2": 1285.0,
+   "qty": 81,
+   "atr5": 7.14,
+   "deadline": "13:15",
+   "cancel_if_high_reaches": 1252.0,
+   "cancel_if_close_below": 1226.0,
+   "exit_if_close_below_after_entry": 1228.5,
+   "time_stop": "15:00",
+   "entry_type": "dip",
+   "confidence": 5,
+   "sector": "Insurance",
+   "rules_v": "2026-11-16",
+   "start": "11:37"
+  }
+ ]
 }
