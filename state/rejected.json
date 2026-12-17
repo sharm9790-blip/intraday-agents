@@ -4,6 +4,9 @@
   "TRENT": "10:39 net R:R 1.2, weakest sector, vol fading; flips on 5-min close >3240 vol>=1.8x",
   "MAXHEALTH": "10:39 net R:R 0.95, court headline risk; flips on 5-min close >1140 vol>=2x",
   "LAURUSLABS": "10:39 supply 2750-2800, net R:R 0.9; flips on 5-min close >2760 vol>=1.5x",
-  "APLAPOLLO": "10:39 net R:R 0.8, weak sector, climax vol; flips on 5-min close >1665"
+  "APLAPOLLO": "10:39 net R:R 0.8, weak sector, climax vol; flips on 5-min close >1665",
+  "THELEELA": "11:37 net R:R ~1.0, under PDH 782; flips on 5-min close >783 vol>=2x",
+  "SEDEMAC": "11:37 T1=day high, MACD neg, thin; flips on 5-min close >3597",
+  "CROMPTON": "11:37 no pack data, no plan; flips on 5-min close >211.2"
  }
 }
