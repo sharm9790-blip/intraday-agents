@@ -10,6 +10,11 @@
   "CROMPTON": "11:37 no pack data, no plan; flips on 5-min close >211.2",
   "ASHOKA": "12:43 blocked: net R:R 1.47 at 107.75; spike fading; flips on 5-min close >110.75 vol>=100k",
   "APARINDS": "12:43 lower highs, bounce sold, PCR 0.33; flips on 5-min close >15684 vol>=1.5x",
-  "TEMPSENS": "12:43 faded spike, net R:R 1.1; flips on 5-min close >569.2 vol>=2x"
+  "TEMPSENS": "12:43 faded spike, net R:R 1.1; flips on 5-min close >569.2 vol>=2x",
+  "HONASA": "13:47 net R:R 1.26, volume faded; flips on 5-min close >559.2 vol>=100k",
+  "TEXRAIL": "13:47 net R:R 1.47, wick rejection; flips on 5-min close >117.05 vol>=50k",
+  "CPPLUS": "13:47 net R:R 1.37, vol 1.4x; flips on 5-min close >4460 vol>=2x",
+  "NYKAA": "13:47 net R:R 0.7 under 52w high; flips on 5-min close >384.6 vol>=100k",
+  "HBLENGINE": "13:47 net R:R 0.72, thin vol; flips on 5-min close >746 vol>=1.5x"
  }
 }

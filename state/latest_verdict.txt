@@ -1,16 +1,15 @@
-⚪ <b>NO TRADE — 12:43 IST</b>
+🔴 <b>NO TRADE — 13:47 IST</b>
 
-📈 Nifty -0.09%  ·  Mood: choppy
-POLICYBZR plan still live
+Choppy day, Nifty -0.13%.
+No setup reaches net R:R 1.5.
 
-<b>Why nothing passed</b>
-<pre>Stock      R:R  Reason
-ASHOKA    1.47  risk check block
-APARINDS   1.0  bounce sold, PCR .33
-TEMPSENS   1.1  faded spike
-THELEELA   0.9  volume faded
-TRENT        -  flip failed</pre>
-💡 Spikes fading, no clean setup
+<pre>Stock     R:R  Flips on close
+HONASA    1.3  &gt;559.2
+CPPLUS    1.4  &gt;4460
+TEXRAIL   1.5  &gt;117.05
+NYKAA     0.7  &gt;384.6
+HBLENGINE 0.7  &gt;746</pre>
 
-🔎 Next scan: 12:45 IST
-<i>Educational analysis, not SEBI-registered advice. You place orders yourself.</i>
+💡 Breakouts keep fading; wait for a volume close above the flip price.
+
+<i>Educational analysis, not SEBI-registered advice. Intraday trading is high risk; you place and manage any order yourself.</i>

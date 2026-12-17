@@ -1,16 +1,10 @@
 {
  "date": "2026-12-17",
- "verdict_id": "2026-12-17_1243",
+ "verdict_id": "2026-12-17_1347",
  "go_count": 1,
  "connectors": {
   "indmoney": true,
   "investsights": true
  },
- "plan": null,
- "blocked": {
-  "symbol": "ASHOKA",
-  "reasons": [
-   "net R:R 1.47 below 1.5"
-  ]
- }
+ "plan": null
 }
