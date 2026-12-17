@@ -1,32 +1,16 @@
 {
  "date": "2026-12-17",
- "verdict_id": "2026-12-17_1137",
+ "verdict_id": "2026-12-17_1243",
  "go_count": 1,
  "connectors": {
-  "indmoney": null,
+  "indmoney": true,
   "investsights": true
  },
- "plan": {
-  "symbol": "POLICYBZR",
-  "yahoo": "POLICYBZR.NS",
-  "name": "PB Fintech",
-  "side": "long",
-  "zone_low": 1231.5,
-  "zone_high": 1234.5,
-  "entry": 1234.0,
-  "max_entry": 1235.0,
-  "trigger_close_above": 1231.5,
-  "sl": 1224.0,
-  "t1": 1262.0,
-  "t2": 1285.0,
-  "qty": 81,
-  "atr5": 7.12,
-  "deadline": "13:15",
-  "cancel_if_high_reaches": 1252.0,
-  "cancel_if_close_below": 1226.0,
-  "exit_if_close_below_after_entry": 1228.5,
-  "time_stop": "15:00",
-  "entry_type": "dip",
-  "confidence": 5
+ "plan": null,
+ "blocked": {
+  "symbol": "ASHOKA",
+  "reasons": [
+   "net R:R 1.47 below 1.5"
+  ]
  }
 }

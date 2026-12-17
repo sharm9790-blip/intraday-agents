@@ -1,12 +1,15 @@
 {
  "date": "2026-12-17",
  "symbols": {
-  "TRENT": "10:39 net R:R 1.2, weakest sector, vol fading; flips on 5-min close >3240 vol>=1.8x",
+  "TRENT": "12:43 failed flip, vol dull; flips on 5-min close >3250 vol>=1.8x",
   "MAXHEALTH": "10:39 net R:R 0.95, court headline risk; flips on 5-min close >1140 vol>=2x",
   "LAURUSLABS": "10:39 supply 2750-2800, net R:R 0.9; flips on 5-min close >2760 vol>=1.5x",
   "APLAPOLLO": "10:39 net R:R 0.8, weak sector, climax vol; flips on 5-min close >1665",
-  "THELEELA": "11:37 net R:R ~1.0, under PDH 782; flips on 5-min close >783 vol>=2x",
+  "THELEELA": "12:43 net R:R 0.9, volume faded; flips on 5-min close >791.5 vol>=20k",
   "SEDEMAC": "11:37 T1=day high, MACD neg, thin; flips on 5-min close >3597",
-  "CROMPTON": "11:37 no pack data, no plan; flips on 5-min close >211.2"
+  "CROMPTON": "11:37 no pack data, no plan; flips on 5-min close >211.2",
+  "ASHOKA": "12:43 blocked: net R:R 1.47 at 107.75; spike fading; flips on 5-min close >110.75 vol>=100k",
+  "APARINDS": "12:43 lower highs, bounce sold, PCR 0.33; flips on 5-min close >15684 vol>=1.5x",
+  "TEMPSENS": "12:43 faded spike, net R:R 1.1; flips on 5-min close >569.2 vol>=2x"
  }
 }

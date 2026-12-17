@@ -1,46 +1,16 @@
-🟢 <b>GO — POLICYBZR</b>
-🕐 11:37 IST  ·  Confidence 5/10
+⚪ <b>NO TRADE — 12:43 IST</b>
 
-📥 Buy  <b>₹1,234</b>  (max ₹1,235)
-⏳ <b>Wait for dip</b>
-🛑 Stop loss  <b>₹1,224</b>
-🎯 Target 1  <b>₹1,262</b>  (sell half)
-🎯 Target 2  <b>₹1,285</b>
-📦 Qty  <b>81</b> shares
+📈 Nifty -0.09%  ·  Mood: choppy
+POLICYBZR plan still live
 
-📝 <b>Draft order</b> (you place it)
-⏳ <b>Don't place the buy yet</b>
-Wait for 🔔 BUY TRIGGER (green
-5-min close above 1231.5)
-Then: Qty <code>81</code> · Limit <code>1235</code>
-SL-M trigger  <code>1224</code>
-Sell half  <code>40</code> @ <code>1262</code>
-📲 INDmoney: search <code>POLICYBZR</code>
+<b>Why nothing passed</b>
+<pre>Stock      R:R  Reason
+ASHOKA    1.47  risk check block
+APARINDS   1.0  bounce sold, PCR .33
+TEMPSENS   1.1  faded spike
+THELEELA   0.9  volume faded
+TRENT        -  flip failed</pre>
+💡 Spikes fading, no clean setup
 
-<b>✅ Buy only if</b>
-• Dips to ₹1,231.5–1,234.5
-• Holds above VWAP ₹1,228.5
-• Nifty not at day low
-
-<b>❌ Cancel if</b>
-• Not triggered by 13:15
-• Runs above ₹1,252 unfilled
-• 5-min close below ₹1,226
-
-<b>💰 Risk vs reward</b>
-Max loss ≈ ₹890
-Reward ≈ 2.5× the risk (T1)
-Exit all by 15:00
-
-<b>Why this stock</b>
-• Up while Nifty is down
-• Volume 2× usual, RSI 59
-• Puts written near 1,200
-
-<b>Skipped</b>
-• THELEELA — R:R ~1.0
-• SEDEMAC — T1 at day high
-• CROMPTON — no data
-
-💡 Choppy tape, 0 wins in last 2 buys: small size, dip only.
-<i>Educational analysis, not SEBI-registered advice. Intraday is high risk; you place orders yourself.</i>
+🔎 Next scan: 12:45 IST
+<i>Educational analysis, not SEBI-registered advice. You place orders yourself.</i>
