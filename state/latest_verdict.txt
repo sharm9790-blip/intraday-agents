@@ -1,19 +1,22 @@
 🔴 <b>NO TRADE</b>
-🕐 13:38 IST  ·  Weak day
+🕐 10:39 IST  ·  Choppy tape
 
 <b>Why</b>
-• Nifty -0.7%, near day low
-• Only 33% stocks above VWAP
+• Nifty -0.35%, 46% above VWAP
+• No idea reaches net R:R 1.5
+• Recent bought plans: 0 for 2
 
 <pre>Stock       Why
-NESTLEIND   no breakout yet
-LUPIN       failed at 2144</pre>
+TRENT       R:R 1.2, weak sector
+MAXHEALTH   R:R 0.95, headline
+LAURUSLABS  supply 2750-2800
+APLAPOLLO   R:R 0.8, climax vol</pre>
 
 <b>Watch</b>
-• NESTLEIND 5-min close
-  above ₹1,324.5, vol 20k+
-  before 14:30, Nifty &gt;25,662
+• TRENT 5-min close above
+  ₹3,240, vol 1.8x+, Nifty
+  back above VWAP
 
-💡 Weak tape, thin volume, far targets — wait.
+💡 Setups are marginal, targets too close — wait.
 
 <i>Educational analysis from market data, not SEBI-registered investment advice. Intraday trading is high risk; you place and manage any order yourself.</i>
