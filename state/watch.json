@@ -36,7 +36,8 @@
    "since": "11:37",
    "paper_booked": 0,
    "triggered": "12:35",
-   "paper_result": -599
+   "paper_result": -599,
+   "missed": "13:34"
   }
  ],
  "log": [
@@ -48,12 +49,13 @@
   "ready": true,
   "gap_09:34": true,
   "gap_10:38": true,
-  "gap_11:37": true
+  "gap_11:37": true,
+  "gap_12:40": true
  },
- "last_run": "12:40",
+ "last_run": "13:34",
  "taken": [],
- "trades": 1,
- "day_trades": 1,
+ "trades": 0,
+ "day_trades": 0,
  "nifty_id": "2026-12-17_1232",
  "open_slots": [
   "09:30"
@@ -64,7 +66,8 @@
   "11:30",
   "11:35",
   "12:35",
-  "12:40"
+  "12:40",
+  "13:30"
  ],
  "cues": [
   "pre"
@@ -77,9 +80,9 @@
  "pre_done": {
   "TORNTPHARM": "fell below SL 5183"
  },
- "scan_slot": "12:30",
- "last_fire": "12:30",
- "fired_at": "12:35",
+ "scan_slot": "13:30",
+ "last_fire": "13:30",
+ "fired_at": "13:34",
  "verdicts": 3,
  "plans": [
   {
