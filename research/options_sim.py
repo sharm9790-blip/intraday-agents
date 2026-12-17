@@ -50,10 +50,23 @@ def bs(S0, K, Ty, sig, call):
     return S0 * N(d1) - K * N(d2) if call else K * N(-d2) - S0 * N(-d1)
 
 
+CLOCK = os.environ.get("OPT_CLOCK", "trading")   # "trading" (default) or "calendar"
+
+
 def years_left(t):
+    """Time to expiry. 'trading' clock: only market minutes count (375 a day, 252 days a year),
+    so a day's decay happens during the session, as it does in real option prices.
+    'calendar' clock (the first, optimistic version): wall-clock time incl. nights/weekends."""
     ex = expiry(t.date())
     end = datetime(ex.year, ex.month, ex.day, 15, 30, tzinfo=t.tzinfo)
-    return max((end - t).total_seconds(), 60) / (365 * 24 * 3600)
+    if CLOCK == "calendar":
+        return max((end - t).total_seconds(), 60) / (365 * 24 * 3600)
+    today_left = max(0, (15 * 60 + 30) - (t.hour * 60 + t.minute))
+    d, full = t.date() + timedelta(days=1), 0
+    while d <= ex:
+        if d.weekday() < 5: full += 1
+        d += timedelta(days=1)
+    return max(today_left + full * 375, 1) / (252 * 375)
 
 
 def opt_trade(d, side, t_in, s_in, t_out, s_out):
