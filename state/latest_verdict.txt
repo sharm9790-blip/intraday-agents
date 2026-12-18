@@ -1,15 +1,48 @@
-🔎 <b>Scan 10:38 — NO TRADE</b>
+🟢 <b>GO — GROWW</b>
+🕐 11:40 IST  ·  Confidence 5/10
 
-Market choppy: Nifty flat,
-only 32% stocks above VWAP.
+📥 Buy  <b>₹242</b>  (max ₹242.2)
+⏳ <b>Wait for dip</b>
+🛑 Stop loss  <b>₹239.9</b>
+🎯 Target 1  <b>₹246.3</b>  (sell half)
+🎯 Target 2  <b>₹249.5</b>
+📦 Qty  <b>413</b> shares
 
-❌ <b>FRACTAL</b>
-Net R:R ~1.0 (need 1.5).
-Flips: 5-min close &gt;860.4
-on 1.5x volume.
+📝 <b>Draft order</b> (you place it)
+⏳ <b>Don't place the buy yet</b>
+Wait for 🔔 BUY TRIGGER (green
+5-min close back above 241.6)
+Then: Qty <code>413</code> · Limit <code>242.2</code>
+SL-M trigger  <code>239.9</code>
+Sell half  <code>206</code> @ <code>246.3</code>
+📲 INDmoney: search <code>GROWW</code>
 
-❌ <b>ACE</b>
-Up 3.4%, no news, weak sector.
-Flips: 5-min close &gt;1408.
+<b>✅ Buy only if</b>
+• Dips to ₹241.6–242.2
+• Holds above VWAP ₹240.8
+• Green 5-min close in zone
 
+<b>❌ Cancel if</b>
+• Not filled by 13:30
+• Hits ₹246.3 before the dip
+• 5-min close below ₹240.6
+
+<b>💰 Risk vs reward</b>
+Max loss ≈ ₹950
+Reward 1.8× the risk
+
+<b>Why this stock</b>
+• Liquid, 0.9% above VWAP
+• Fresh 52-wk high, no news risk
+• Banks/financials firm
+
+<b>Skipped</b>
+• URBANCO — T1 on resistance
+• TEMPSENS — chased, series?
+• GRANULES — reserve, RSI 77
+
+⚠️ Choppy day, recent plans lost.
+Dip entry only, no chasing.
+
+📡 Watcher checks every 5 min
 <i>Educational analysis from market data, not SEBI-registered investment advice. Intraday trading is high risk; you place and manage any order yourself.</i>

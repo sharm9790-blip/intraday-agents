@@ -1,10 +1,32 @@
 {
  "date": "2026-12-18",
- "verdict_id": "2026-12-18_1038",
- "go_count": 0,
+ "verdict_id": "2026-12-18_1140",
+ "go_count": 1,
  "connectors": {
   "indmoney": false,
   "investsights": true
  },
- "plan": null
+ "plan": {
+  "symbol": "GROWW",
+  "yahoo": "GROWW.NS",
+  "name": "Groww",
+  "side": "long",
+  "zone_low": 241.6,
+  "zone_high": 242.2,
+  "entry": 242.0,
+  "max_entry": 242.2,
+  "trigger_close_above": 241.6,
+  "sl": 239.9,
+  "t1": 246.3,
+  "t2": 249.5,
+  "qty": 413,
+  "deadline": "13:30",
+  "cancel_if_high_reaches": 246.3,
+  "cancel_if_close_below": 240.6,
+  "exit_if_close_below_after_entry": 240.6,
+  "time_stop": "15:00",
+  "entry_type": "dip",
+  "confidence": 5,
+  "atr5": 0.74
+ }
 }
