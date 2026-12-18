@@ -1,21 +1,13 @@
 🧪 <b>PAPER</b> · Nifty options
-⚪ <b>NO TRADE — 09:37 IST</b>
+⚪ <b>NO TRADE — 10:33 IST</b>
 
-📈 Nifty 25,560 (−0.4%) · VIX 14.3
-🧱 Calls 25,700 · Puts 25,500
-PCR 0.63 · Max pain 25,700
+⚠️ INDmoney connector offline —
+reconnect
 
 <b>Why not</b>
-• Gap-up faded, below VWAP, but
-  no 5-min close &lt; 25,555 yet
-• Put wall 25,500 caps PE room:
-  R:R 1.1 to first target
-• Strong US cues may draw buyers
+• No live Nifty candles or option
+  chain this run, so no debate
+• No open paper trades to settle
 
-👀 <b>Watch</b>: 25600 PE (22 Dec)
-only on 5-min close &lt; 25,555
-and premium ≤ ₹161; cancel if
-Nifty back above 25,605
-
-🔎 Next check: 10:30 IST
-<i>Paper trade for testing only, not SEBI-registered investment advice. Options trading is high risk.</i>
+🔎 Next check: 11:30 IST
+<i>Paper trade only, not advice.</i>
