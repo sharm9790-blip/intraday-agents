@@ -1,30 +1,21 @@
-🧪 <b>PAPER</b> · Nifty premarket
-🌍 Cues stale (17 Dec): US up,
-Asia mixed · VIX 14.6
-📅 IT weak after Accenture
-⏳ Expiry Tue 22 Dec
+🧪 <b>PAPER</b> · Nifty options
+⚪ <b>NO TRADE — 09:37 IST</b>
 
-<pre>Level        Nifty
-Call wall    26,000
-Call wall 2  25,800
-Max pain     25,700
-Yday high    25,680
-Yday close   25,660
-Put floor    25,500
-Yday low     25,456</pre>
-PCR 0.68 · ATM band 0.82
+📈 Nifty 25,560 (−0.4%) · VIX 14.3
+🧱 Calls 25,700 · Puts 25,500
+PCR 0.63 · Max pain 25,700
 
-<b>Bull</b>
-• Bounced off 25,456, closed
-  near high
-• Put writing at 25,500/25,600
+<b>Why not</b>
+• Gap-up faded, below VWAP, but
+  no 5-min close &lt; 25,555 yet
+• Put wall 25,500 caps PE room:
+  R:R 1.1 to first target
+• Strong US cues may draw buyers
 
-<b>Bear</b>
-• Lower highs since 26,142
-• Heavy calls 25,800–26,000
+👀 <b>Watch</b>: 25600 PE (22 Dec)
+only on 5-min close &lt; 25,555
+and premium ≤ ₹161; cancel if
+Nifty back above 25,605
 
-💡 Bias: neutral, range
-25,500–25,800. Wait for 09:30;
-check gap at 09:08 pre-open
-
+🔎 Next check: 10:30 IST
 <i>Paper trade for testing only, not SEBI-registered investment advice. Options trading is high risk.</i>
