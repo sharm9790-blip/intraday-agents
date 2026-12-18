@@ -1,14 +1,30 @@
-🧪 <b>PAPER</b> · Nifty day report
+🧪 <b>PAPER</b> · Nifty premarket
+🌍 Cues stale (17 Dec): US up,
+Asia mixed · VIX 14.6
+📅 IT weak after Accenture
+⏳ Expiry Tue 22 Dec
 
-<b>Today</b> · 17 Dec
-No paper trade: 5 debates,
-all NO TRADE (range near max
-pain 25,600, R:R too thin)
+<pre>Level        Nifty
+Call wall    26,000
+Call wall 2  25,800
+Max pain     25,700
+Yday high    25,680
+Yday close   25,660
+Put floor    25,500
+Yday low     25,456</pre>
+PCR 0.68 · ATM band 0.82
 
-<b>Last 20 days</b> (after costs)
-Trades 1 · Win rate 100%
-Net ₹+1,435 · Profit factor –
-Not filled: 2
+<b>Bull</b>
+• Bounced off 25,456, closed
+  near high
+• Put writing at 25,500/25,600
 
-💡 Only 1 fill: too early to judge
+<b>Bear</b>
+• Lower highs since 26,142
+• Heavy calls 25,800–26,000
+
+💡 Bias: neutral, range
+25,500–25,800. Wait for 09:30;
+check gap at 09:08 pre-open
+
 <i>Paper trade for testing only, not SEBI-registered investment advice. Options trading is high risk.</i>
