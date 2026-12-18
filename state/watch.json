@@ -1,15 +1,51 @@
 {
  "date": "2026-12-18",
- "verdict_id": "2026-12-18_1038",
- "live": [],
- "log": [],
+ "verdict_id": "2026-12-18_1140",
+ "live": [
+  {
+   "symbol": "GROWW",
+   "vid": "2026-12-18_1140",
+   "plan": {
+    "symbol": "GROWW",
+    "yahoo": "GROWW.NS",
+    "name": "Groww",
+    "side": "long",
+    "zone_low": 241.6,
+    "zone_high": 242.2,
+    "entry": 242.0,
+    "max_entry": 242.2,
+    "trigger_close_above": 241.6,
+    "sl": 239.9,
+    "t1": 246.3,
+    "t2": 249.5,
+    "qty": 413,
+    "deadline": "13:30",
+    "cancel_if_high_reaches": 246.3,
+    "cancel_if_close_below": 240.6,
+    "exit_if_close_below_after_entry": 240.6,
+    "time_stop": "15:00",
+    "entry_type": "dip",
+    "confidence": 5,
+    "atr5": 0.68,
+    "sector": "Capital markets",
+    "rules_v": "2026-11-16",
+    "start": "11:40"
+   },
+   "status": "waiting",
+   "since": "11:40",
+   "paper_booked": 0
+  }
+ ],
+ "log": [
+  "11:36 GROWW 243.72 VWAP \u20b9240.94 status waiting"
+ ],
  "health": {
   "ready": true,
   "gap_09:36": true,
   "down_indmoney": true,
   "gap_10:34": true
  },
- "last_run": "11:32",
+ "last_run": "11:36",
  "taken": [],
  "trades": 0,
  "day_trades": 0,
@@ -19,7 +55,8 @@
  ],
  "ema_slots": [
   "10:30",
-  "11:30"
+  "11:30",
+  "11:35"
  ],
  "cues": [
   "pre"
@@ -35,5 +72,33 @@
  "scan_slot": "11:30",
  "last_fire": "11:30",
  "fired_at": "11:32",
- "verdicts": 1
+ "verdicts": 2,
+ "plans": [
+  {
+   "symbol": "GROWW",
+   "yahoo": "GROWW.NS",
+   "name": "Groww",
+   "side": "long",
+   "zone_low": 241.6,
+   "zone_high": 242.2,
+   "entry": 242.0,
+   "max_entry": 242.2,
+   "trigger_close_above": 241.6,
+   "sl": 239.9,
+   "t1": 246.3,
+   "t2": 249.5,
+   "qty": 413,
+   "deadline": "13:30",
+   "cancel_if_high_reaches": 246.3,
+   "cancel_if_close_below": 240.6,
+   "exit_if_close_below_after_entry": 240.6,
+   "time_stop": "15:00",
+   "entry_type": "dip",
+   "confidence": 5,
+   "atr5": 0.68,
+   "sector": "Capital markets",
+   "rules_v": "2026-11-16",
+   "start": "11:40"
+  }
+ ]
 }
