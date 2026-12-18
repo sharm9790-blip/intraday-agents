@@ -1,29 +1,6 @@
 {
  "date": "2026-12-18",
- "open": [
-  {
-   "symbol": "COROMANDEL",
-   "yahoo": "COROMANDEL.NS",
-   "price": 2023.2,
-   "sl": 2052.67,
-   "t1": 1978.99,
-   "t2": 1949.53,
-   "qty": 33,
-   "sector": "Chemicals",
-   "at": "10:32"
-  },
-  {
-   "symbol": "INDIGO",
-   "yahoo": "INDIGO.NS",
-   "price": 5476.0,
-   "sl": 5504.75,
-   "t1": 5432.88,
-   "t2": 5404.12,
-   "qty": 18,
-   "sector": "Services",
-   "at": "10:32"
-  }
- ],
+ "open": [],
  "days": {
   "2026-11-16": [
    {
@@ -811,6 +788,42 @@
     "steps": [
      "11:40 sold short 93.52",
      "14:30 SL"
+    ]
+   }
+  ],
+  "2026-12-18": [
+   {
+    "symbol": "COROMANDEL",
+    "yahoo": "COROMANDEL.NS",
+    "price": 2023.2,
+    "sl": 2052.67,
+    "t1": 1978.99,
+    "t2": 1949.53,
+    "qty": 33,
+    "sector": "Chemicals",
+    "at": "10:32",
+    "entry": 2014.6,
+    "pnl": -1336,
+    "steps": [
+     "10:40 sold short 2014.60",
+     "10:50 SL"
+    ]
+   },
+   {
+    "symbol": "INDIGO",
+    "yahoo": "INDIGO.NS",
+    "price": 5476.0,
+    "sl": 5504.75,
+    "t1": 5432.88,
+    "t2": 5404.12,
+    "qty": 18,
+    "sector": "Services",
+    "at": "10:32",
+    "entry": 5485.5,
+    "pnl": -465,
+    "steps": [
+     "10:40 sold short 5485.50",
+     "11:15 SL"
     ]
    }
   ]

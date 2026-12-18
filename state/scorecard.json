@@ -2743,5 +2743,77 @@
    "trail": 0,
    "targets": 0
   }
+ },
+ {
+  "date": "2026-12-18",
+  "plans": [
+   {
+    "symbol": "GROWW",
+    "start": "11:40",
+    "rules_v": "2026-11-16",
+    "sector": "Capital markets",
+    "entry": 242.0,
+    "qty": 413,
+    "sl": 239.9,
+    "t1": 246.3,
+    "t2": 249.5,
+    "close": 246.12,
+    "rules": {
+     "pnl": 0,
+     "steps": [
+      "not triggered by 13:30"
+     ]
+    },
+    "trail": {
+     "pnl": 0,
+     "steps": [
+      "not triggered by 13:30"
+     ]
+    },
+    "limit": {
+     "pnl": 954,
+     "steps": [
+      "13:00 filled",
+      "15:00 time stop 244.60"
+     ]
+    },
+    "price_at_plan": 243.8,
+    "targets": {
+     "cash": 100000,
+     "qty": 413,
+     "half": 206,
+     "rest": 207,
+     "pf1": 886,
+     "pf2": 1552,
+     "total": 2438,
+     "t1_hit": false,
+     "t2_hit": false,
+     "entry_hit": true,
+     "high": 244.92
+    },
+    "market": {
+     "pnl": 210,
+     "steps": [
+      "bought 243.80",
+      "15:00 time stop 244.60"
+     ]
+    },
+    "lock": {
+     "pnl": 210,
+     "steps": [
+      "bought 243.80",
+      "15:00 time stop 244.60"
+     ]
+    }
+   }
+  ],
+  "totals": {
+   "rules": 0,
+   "limit": 954,
+   "market": 210,
+   "lock": 210,
+   "trail": 0,
+   "targets": 0
+  }
  }
 ]
