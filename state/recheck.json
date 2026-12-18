@@ -1,12 +1,12 @@
 {
- "date": "2026-12-17",
+ "date": "2026-12-18",
  "symbols": {
-  "SEDEMAC": {
-   "at": "13:05",
-   "rejected_at": "11:37",
-   "level": 3597.0,
+  "GRANULES": {
+   "at": "11:40",
+   "rejected_at": "11:40",
+   "level": 870.0,
    "kind": "flip level",
-   "close": 3607.7
+   "close": 874.4
   }
  }
 }
