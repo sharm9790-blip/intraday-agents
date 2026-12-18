@@ -1,9 +1,9 @@
 {
- "date": "2026-12-17",
- "verdict_id": "2026-12-17_1347",
- "go_count": 1,
+ "date": "2026-12-18",
+ "verdict_id": "2026-12-18_1038",
+ "go_count": 0,
  "connectors": {
-  "indmoney": true,
+  "indmoney": false,
   "investsights": true
  },
  "plan": null
