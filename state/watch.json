@@ -31,7 +31,7 @@
     "rules_v": "2026-11-16",
     "start": "11:40"
    },
-   "status": "waiting",
+   "status": "cancelled",
    "since": "11:40",
    "paper_booked": 0
   }
@@ -39,20 +39,22 @@
  "log": [
   "11:36 GROWW 243.72 VWAP \u20b9240.94 status waiting",
   "12:32 GROWW 243.43 VWAP \u20b9241.87 status waiting",
-  "12:34 GROWW 243.22 VWAP \u20b9241.88 status waiting"
+  "12:34 GROWW 243.22 VWAP \u20b9241.88 status waiting",
+  "13:32 GROWW 243.46 VWAP \u20b9242 status cancelled"
  ],
  "health": {
   "ready": true,
   "gap_09:36": true,
   "down_indmoney": true,
   "gap_10:34": true,
-  "gap_11:36": true
+  "gap_11:36": true,
+  "gap_12:34": true
  },
- "last_run": "12:34",
+ "last_run": "13:32",
  "taken": [],
  "trades": 0,
  "day_trades": 0,
- "nifty_id": "2026-12-18_1232",
+ "nifty_id": "2026-12-18_1331",
  "open_slots": [
   "09:35"
  ],
@@ -60,7 +62,8 @@
   "10:30",
   "11:30",
   "11:35",
-  "12:30"
+  "12:30",
+  "13:30"
  ],
  "cues": [
   "pre"
@@ -73,9 +76,9 @@
  "pre_done": {
   "ICICIBANK": "fell below SL 1658"
  },
- "scan_slot": "12:30",
- "last_fire": "12:30",
- "fired_at": "12:32",
+ "scan_slot": "13:30",
+ "last_fire": "13:30",
+ "fired_at": "13:32",
  "verdicts": 3,
  "plans": [
   {

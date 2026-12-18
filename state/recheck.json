@@ -7,6 +7,20 @@
    "level": 870.0,
    "kind": "flip level",
    "close": 874.4
+  },
+  "CIPLA": {
+   "at": "12:40",
+   "rejected_at": "12:38",
+   "level": 1564.0,
+   "kind": "flip level",
+   "close": 1574.5
+  },
+  "SBCL": {
+   "at": "12:45",
+   "rejected_at": "12:38",
+   "level": 1263.6,
+   "kind": "day high",
+   "close": 1266.3
   }
  }
 }
