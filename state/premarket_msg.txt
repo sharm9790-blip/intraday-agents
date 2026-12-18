@@ -1,23 +1,20 @@
-🌅 <b>PREMARKET WATCHLIST · 08:58</b>
+🌅 <b>PREMARKET WATCHLIST · 09:00</b>
 
-🌍 US +1.2% · Nasdaq +1.5%
-Nikkei +2.6% · Kospi +1.9%
-Nifty prev -0.9% (closed at low)
+🌍 US +3-4% · Asia up · crude -2%
+📅 No big events today
 
-<b>Watch: 1 stock</b>
-<pre>Stock       Buy>  SL   T1
-TORNTPHARM 5258 5183 5410</pre>
-📦 Qty 12 · risk ≈ ₹965
-⏱ Needs 5-min close above ₹5258 by 09:45
-• Breakout of 52-wk high, vol 1.26x
+<b>Watchlist</b> (₹; buy only above, never before 09:20)
+<pre>Stock      Above   SL   T1  Qty
+BHEL       457.6  454 466.5 218
+ICICIBANK   1667 1658 1689   59</pre>
+<b>Why</b>
+• BHEL — pdh breakout, capital goods lead
+• ICICIBANK — weak momentum, marginal
+💡 Gap-up likely: most breakouts too stretched; only 2 of 8 survived
 
-<b>Dropped</b>
-• GLENMARK, SUNPHARMA: overbought
-• APOLLOHOSP: same sector as Torrent
-• EICHERMOT: thin volume
-• ETERNAL: stop too tight
-
-💡 Weak breadth: one pharma setup only
-
-⏳ Pre-open check follows ~09:08.
+⏳ <b>Don't buy before 09:20.</b>
+🔔 The bot sends BUY NOW when the
+first 5-min candle closes above the
+level on good volume. Not by 09:40 → dropped.
+Final list follows ~09:12.
 <i>Analysis only, not advice. You place orders yourself.</i>
