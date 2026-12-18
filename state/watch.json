@@ -4,17 +4,20 @@
  "live": [],
  "log": [],
  "health": {
-  "ready": true
+  "ready": true,
+  "gap_09:36": true
  },
- "last_run": "09:36",
+ "last_run": "10:32",
  "taken": [],
  "trades": 0,
  "day_trades": 0,
- "nifty_id": "2026-12-18_0937",
+ "nifty_id": "2026-12-18_1033",
  "open_slots": [
   "09:35"
  ],
- "ema_slots": [],
+ "ema_slots": [
+  "10:30"
+ ],
  "cues": [
   "pre"
  ],
@@ -25,5 +28,8 @@
  "pre_id": "2026-12-18_0900",
  "pre_done": {
   "ICICIBANK": "fell below SL 1658"
- }
+ },
+ "scan_slot": "10:30",
+ "last_fire": "10:30",
+ "fired_at": "10:32"
 }

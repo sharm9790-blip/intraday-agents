@@ -1,6 +1,29 @@
 {
- "date": "2026-12-16",
- "open": [],
+ "date": "2026-12-18",
+ "open": [
+  {
+   "symbol": "COROMANDEL",
+   "yahoo": "COROMANDEL.NS",
+   "price": 2023.2,
+   "sl": 2052.67,
+   "t1": 1978.99,
+   "t2": 1949.53,
+   "qty": 33,
+   "sector": "Chemicals",
+   "at": "10:32"
+  },
+  {
+   "symbol": "INDIGO",
+   "yahoo": "INDIGO.NS",
+   "price": 5476.0,
+   "sl": 5504.75,
+   "t1": 5432.88,
+   "t2": 5404.12,
+   "qty": 18,
+   "sector": "Services",
+   "at": "10:32"
+  }
+ ],
  "days": {
   "2026-11-16": [
    {
