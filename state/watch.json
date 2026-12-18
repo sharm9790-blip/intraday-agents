@@ -1,121 +1,21 @@
 {
- "date": "2026-12-17",
- "verdict_id": "2026-12-17_1347",
- "live": [
-  {
-   "symbol": "POLICYBZR",
-   "vid": "2026-12-17_1137",
-   "plan": {
-    "symbol": "POLICYBZR",
-    "yahoo": "POLICYBZR.NS",
-    "name": "PB Fintech",
-    "side": "long",
-    "zone_low": 1231.5,
-    "zone_high": 1234.5,
-    "entry": 1234.0,
-    "max_entry": 1235.0,
-    "trigger_close_above": 1231.5,
-    "sl": 1224.0,
-    "t1": 1262.0,
-    "t2": 1285.0,
-    "qty": 81,
-    "atr5": 7.14,
-    "deadline": "13:15",
-    "cancel_if_high_reaches": 1252.0,
-    "cancel_if_close_below": 1226.0,
-    "exit_if_close_below_after_entry": 1228.5,
-    "time_stop": "15:00",
-    "entry_type": "dip",
-    "confidence": 5,
-    "sector": "Insurance",
-    "rules_v": "2026-11-16",
-    "start": "11:37",
-    "buy_at": "12:35"
-   },
-   "status": "closed",
-   "since": "11:37",
-   "paper_booked": 0,
-   "triggered": "12:35",
-   "paper_result": -599,
-   "missed": "13:34"
-  }
- ],
- "log": [
-  "11:37 POLICYBZR 1235.50 VWAP \u20b91,229.13 status waiting",
-  "12:35 POLICYBZR 1227.00 VWAP \u20b91,229.05 status in_zone",
-  "12:40 POLICYBZR 1225.40 VWAP \u20b91,229.02 status closed"
- ],
- "health": {
-  "ready": true,
-  "gap_09:34": true,
-  "gap_10:38": true,
-  "gap_11:37": true,
-  "gap_12:40": true,
-  "gap_13:37": true,
-  "pinger": true
- },
- "last_run": "21:28",
+ "date": "2026-12-18",
+ "verdict_id": null,
+ "live": [],
+ "log": [],
+ "health": {},
+ "last_run": "08:44",
  "taken": [],
  "trades": 0,
  "day_trades": 0,
- "nifty_id": "2026-12-17_1512_eod",
- "open_slots": [
-  "09:30"
- ],
- "ema_slots": [
-  "10:30",
-  "10:35",
-  "11:30",
-  "11:35",
-  "12:35",
-  "12:40",
-  "13:30",
-  "13:35"
- ],
+ "nifty_id": "2026-12-18_0845_pre",
+ "open_slots": [],
+ "ema_slots": [],
  "cues": [
   "pre"
  ],
  "pre_fired": [
   "pre"
  ],
- "fire_error": null,
- "pre_id": "2026-12-17_0858",
- "pre_done": {
-  "TORNTPHARM": "fell below SL 5183"
- },
- "scan_slot": "13:30",
- "last_fire": "13:30",
- "fired_at": null,
- "verdicts": 4,
- "plans": [
-  {
-   "symbol": "POLICYBZR",
-   "yahoo": "POLICYBZR.NS",
-   "name": "PB Fintech",
-   "side": "long",
-   "zone_low": 1231.5,
-   "zone_high": 1234.5,
-   "entry": 1234.0,
-   "max_entry": 1235.0,
-   "trigger_close_above": 1231.5,
-   "sl": 1224.0,
-   "t1": 1262.0,
-   "t2": 1285.0,
-   "qty": 81,
-   "atr5": 7.14,
-   "deadline": "13:15",
-   "cancel_if_high_reaches": 1252.0,
-   "cancel_if_close_below": 1226.0,
-   "exit_if_close_below_after_entry": 1228.5,
-   "time_stop": "15:00",
-   "entry_type": "dip",
-   "confidence": 5,
-   "sector": "Insurance",
-   "rules_v": "2026-11-16",
-   "start": "11:37"
-  }
- ],
- "day_pnl": -599,
- "done_sent": true,
- "scorecard_sent": true
+ "fire_error": null
 }
