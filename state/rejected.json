@@ -11,6 +11,8 @@
   "CIPLA": "12:38 call wall 1600, net R:R ~1.3, RSI 76; flips on 5-min close >1564 on 2x volume with T1>=1600",
   "KAYNES": "12:38 RSI 75, R:R ~1.25",
   "SBCL": "12:38 +5% chased, vol 1.5x",
-  "PAISALO": "12:38 distribution off 77.45 high"
+  "PAISALO": "12:38 distribution off 77.45 high",
+  "KIMS": "13:37 net R:R ~1.0, not verifiable; flips on 5-min close >767.5 on 2x volume with T1>=785",
+  "CEMPRO": "13:37 net R:R ~0.8, stalled on VWAP; flips on 5-min close >1381.5 on 2x volume with T1>=1410"
  }
 }

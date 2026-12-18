@@ -1,19 +1,16 @@
-🔴 <b>NO TRADE — 12:38 IST</b>
+🔴 <b>NO TRADE — 13:37 IST</b>
 
-Market choppy: Nifty +0.34%
-Only 43% stocks above VWAP
+Market choppy: Nifty +0.2%
+Only 36% stocks above VWAP
 
 <b>Checked</b>
-<pre>Stock    R:R  Why
-MARKSANS 1.0  vol 1.6x
-CIPLA    1.3  call wall 1600
-KAYNES   1.25 RSI 75
-SBCL     -    +5% chased
-PAISALO  -    off high
-GRANULES -    RSI 77</pre>
+<pre>Stock   R:R  Why
+KIMS    1.0  at day high
+CEMPRO  0.8  stalled on VWAP
+GRANULES -   no fresh data
+CIPLA    -   no fresh data
+SBCL     -   no fresh data</pre>
 
-GROWW plan still live (watcher).
-
-💡 Gainers sit 1% under day highs; no setup clears R:R 1.5.
+💡 Flip: KIMS close &gt;767.5, CEMPRO &gt;1381.5, both on 2x volume.
 
 <i>Educational analysis from market data, not SEBI-registered investment advice. Intraday trading is high risk; you place and manage any order yourself.</i>
