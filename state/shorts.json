@@ -22,6 +22,17 @@
    "qty": 66,
    "sector": "Consumer Durables",
    "at": "10:32"
+  },
+  {
+   "symbol": "NHPC",
+   "yahoo": "NHPC.NS",
+   "price": 75.33,
+   "sl": 75.63,
+   "t1": 74.88,
+   "t2": 74.58,
+   "qty": 1327,
+   "sector": "Power",
+   "at": "11:32"
   }
  ],
  "days": {

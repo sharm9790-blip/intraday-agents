@@ -1,26 +1,26 @@
 {
- "date": "2026-12-18",
+ "date": "2026-12-21",
  "symbols": {
-  "GRANULES": {
-   "at": "11:40",
-   "rejected_at": "11:40",
-   "level": 870.0,
-   "kind": "flip level",
-   "close": 874.4
-  },
-  "CIPLA": {
-   "at": "12:40",
-   "rejected_at": "12:38",
-   "level": 1564.0,
-   "kind": "flip level",
-   "close": 1574.5
-  },
-  "SBCL": {
-   "at": "12:45",
-   "rejected_at": "12:38",
-   "level": 1263.6,
+  "MVELECTRO": {
+   "at": "10:50",
+   "rejected_at": "10:40",
+   "level": 748.5,
    "kind": "day high",
-   "close": 1266.3
+   "close": 750.2
+  },
+  "INOXGREEN": {
+   "at": "11:15",
+   "rejected_at": "10:40",
+   "level": 122.6,
+   "kind": "day high",
+   "close": 124.08
+  },
+  "ENGINERSIN": {
+   "at": "11:20",
+   "rejected_at": "10:40",
+   "level": 314.85,
+   "kind": "day high",
+   "close": 316.3
   }
  }
 }
