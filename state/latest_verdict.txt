@@ -1,19 +1,16 @@
-⚪ <b>NO TRADE — 12:36 IST</b>
+🔴 <b>NO TRADE — 13:37 IST</b>
 
-📉 Nifty -0.93%
-Only 39% stocks above VWAP
-Mode: weak
+Weak day: Nifty -0.86%
+Only 35% stocks above VWAP
 
-<b>Why nothing passed</b>
-JSL: net R:R 0.9
-NAZARA: +6.5% chased, 78x vol unexplained
-KEC: R:R under 1
-CHEMPLASTS: RSI 74
-ACUTAAS: call wall 4400
+<pre>Stock     Why
+TEJASNET  +7% chase, RR 0.8
+JLHL      RSI 77, RR 0.9
+KMEW      RR 0.7
+SHALPAINT momentum gone
+TONBO     flip unverified
+PRIVISCL  RSI 81, no data</pre>
 
-💡 Weak tape, no dip buys allowed
-
-Flip: JSL close &gt;720.2
-on 1.5x vol, breadth &gt;45%.
+💡 Rewards too small vs risk in a weak tape; sit out.
 
 <i>Educational analysis from market data, not SEBI-registered investment advice. Intraday trading is high risk; you place and manage any order yourself.</i>

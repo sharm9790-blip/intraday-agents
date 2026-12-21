@@ -18,6 +18,9 @@
   "KEC": "12:35 R:R 0.5-0.85, vol 1.6x",
   "CHEMPLASTS": "12:35 RSI 74, R:R <1",
   "ACUTAAS": "12:35 at 4400 call wall, capped",
-  "PRIVISCL": "12:35 RSI 81 chased"
+  "PRIVISCL": "12:35 RSI 81 chased",
+  "TEJASNET": "13:37 +7% chased, R:R ~0.8; flips on 5-min close >419 on 1.5x volume with T1>=430",
+  "JLHL": "13:37 RSI 77, R:R ~0.9",
+  "KMEW": "13:37 R:R ~0.7 weak day; flips on 5-min close >728.5 on 2x volume with T1>=745"
  }
 }
