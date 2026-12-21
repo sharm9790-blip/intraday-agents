@@ -1,6 +1,29 @@
 {
- "date": "2026-12-18",
- "open": [],
+ "date": "2026-12-21",
+ "open": [
+  {
+   "symbol": "DRREDDY",
+   "yahoo": "DRREDDY.NS",
+   "price": 1338.0,
+   "sl": 1343.35,
+   "t1": 1329.98,
+   "t2": 1324.63,
+   "qty": 74,
+   "sector": "Healthcare",
+   "at": "10:32"
+  },
+  {
+   "symbol": "VOLTAS",
+   "yahoo": "VOLTAS.NS",
+   "price": 1161.2,
+   "sl": 1176.23,
+   "t1": 1138.66,
+   "t2": 1123.62,
+   "qty": 66,
+   "sector": "Consumer Durables",
+   "at": "10:32"
+  }
+ ],
  "days": {
   "2026-11-16": [
    {
