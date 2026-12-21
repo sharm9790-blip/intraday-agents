@@ -5,9 +5,13 @@
   "DATAPATTNS": "10:40 weak day no dip plans, vol 1.13x, R:R <1 at live price; flips on 5-min close >5294 on 1.5x volume with T1>=5400",
   "MVELECTRO": "10:40 +10% parabolic, RSI 85",
   "AZAD": "10:40 +7% chased, MACD turning",
-  "INOXGREEN": "10:40 +4.7% chased, RSI 78",
+  "INOXGREEN": "11:36 +7% chased, R:R 1.2; flips on 5-min close >125.4 after VWAP bounce",
   "LOTUSDEV": "10:40 +5.4% chased at 52w high",
   "ENGINERSIN": "10:40 RSI 86 stretched",
-  "SOLARINDS": "10:40 at 20500 call wall, capped"
+  "SOLARINDS": "10:40 at 20500 call wall, capped",
+  "GLENMARK": "11:36 net R:R 1.1, vol 1.38x, weak day; flips on 5-min close >3312 on 1.5x volume with T1>=3368",
+  "KIRLOSENG": "11:36 +3.4% chased, dip barred weak day, R:R 1.09; flips on 5-min close >1725 on 1.5x volume",
+  "UGROCAP": "11:36 NBFC sector weak, R:R 1.1; flips on 5-min close >82.44 on 3x volume",
+  "GRSE": "11:36 MACD negative, R:R 1.0; flips on 5-min close >2229.4 on 1.5x volume"
  }
 }
