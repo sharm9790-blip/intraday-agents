@@ -1,6 +1,6 @@
 {
  "date": "2026-12-21",
- "verdict_id": "2026-12-21_1236",
+ "verdict_id": "2026-12-21_1337",
  "live": [],
  "log": [],
  "health": {
@@ -9,13 +9,14 @@
   "down_indmoney": true,
   "gap_10:36": true,
   "gap_11:36": true,
-  "gap_12:36": true
+  "gap_12:36": true,
+  "gap_13:32": true
  },
- "last_run": "13:32",
+ "last_run": "15:13",
  "taken": [],
  "trades": 0,
  "day_trades": 0,
- "nifty_id": "2026-12-21_1331",
+ "nifty_id": "2026-12-21_1512_eod",
  "open_slots": [
   "09:30"
  ],
@@ -39,6 +40,7 @@
  "pre_done": {},
  "scan_slot": "13:30",
  "last_fire": "13:30",
- "fired_at": "13:32",
- "verdicts": 3
+ "fired_at": null,
+ "verdicts": 4,
+ "done_sent": true
 }
