@@ -1,15 +1,19 @@
-🧪 <b>PAPER</b> · Nifty day report
+🧪 <b>PAPER</b> · Nifty premarket
+🌍 Cues stale (Fri) · VIX 13.39
+📅 Event: Infra output 11:30 (low)
+⚠️ Weekly expiry likely Tue 22 Dec
 
-<b>Today</b>
-No paper trades (NO TRADE all
-day; INDmoney data offline
-for the later checks)
+<pre>Level        Nifty
+Call wall    26,000*
+Yday high    25,820
+Yday close   25,729
+Yday low     25,543
+Put floor    25,500*</pre>
+<i>* 17 Dec OI (Geojit); INDmoney
+offline, PCR / max pain n/a</i>
 
-<b>Last 20 days</b> (after costs)
-Trades 1 · Win rate 100%
-Net ₹+1,435 · Profit factor n/a
-Not filled: 2
+💡 Bias: neutral, range
+25,540–25,820; wait for 09:30
+and the pre-open gap
 
-💡 1 filled trade: too early
-to judge
 <i>Paper trade only, not advice.</i>
