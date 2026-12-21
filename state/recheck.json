@@ -1,6 +1,13 @@
 {
  "date": "2026-12-21",
  "symbols": {
+  "TONBO": {
+   "at": "12:40",
+   "rejected_at": "10:40",
+   "level": 1673.5,
+   "kind": "flip level",
+   "close": 1687.7
+  },
   "MVELECTRO": {
    "at": "10:50",
    "rejected_at": "10:40",
@@ -14,6 +21,13 @@
    "level": 314.85,
    "kind": "day high",
    "close": 316.3
+  },
+  "PRIVISCL": {
+   "at": "13:20",
+   "rejected_at": "12:35",
+   "level": 4159.5,
+   "kind": "day high",
+   "close": 4168.0
   }
  }
 }
