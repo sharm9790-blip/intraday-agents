@@ -1,19 +1,8 @@
-🧪 <b>PAPER</b> · Nifty premarket
-🌍 Cues stale (Fri) · VIX 13.39
-📅 Event: Infra output 11:30 (low)
-⚠️ Weekly expiry likely Tue 22 Dec
+🧪 <b>PAPER</b> · Nifty 09:32 · <b>NO TRADE</b>
+🆔 2026-12-21_0932
 
-<pre>Level        Nifty
-Call wall    26,000*
-Yday high    25,820
-Yday close   25,729
-Yday low     25,543
-Put floor    25,500*</pre>
-<i>* 17 Dec OI (Geojit); INDmoney
-offline, PCR / max pain n/a</i>
+⚠️ INDmoney connector offline — reconnect
+No spot candles or option chain, so no debate ran.
+No open or pending paper trades to settle.
 
-💡 Bias: neutral, range
-25,540–25,820; wait for 09:30
-and the pre-open gap
-
-<i>Paper trade only, not advice.</i>
+<i>Paper trade for testing only, not SEBI-registered investment advice. Options trading is high risk.</i>
