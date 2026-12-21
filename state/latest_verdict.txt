@@ -1,16 +1,18 @@
-🔴 <b>NO TRADE — 13:37 IST</b>
+⚪ <b>NO TRADE — 10:40 IST</b>
 
-Market choppy: Nifty +0.2%
-Only 36% stocks above VWAP
+📉 Nifty -0.87%
+Only 34% stocks above VWAP
+Mode: weak
 
-<b>Checked</b>
-<pre>Stock   R:R  Why
-KIMS    1.0  at day high
-CEMPRO  0.8  stalled on VWAP
-GRANULES -   no fresh data
-CIPLA    -   no fresh data
-SBCL     -   no fresh data</pre>
+<b>Why nothing passed</b>
+<pre>Stock       R:R  Reason
+TONBO       1.1  RSI 76, T1 at high
+DATAPATTNS  &lt;1   vol 1.1x, no dip
+MVELECTRO    -   +10% parabolic
+AZAD         -   +7% chased</pre>
+💡 Weak tape, no dip buys allowed
 
-💡 Flip: KIMS close &gt;767.5, CEMPRO &gt;1381.5, both on 2x volume.
+Flip: TONBO close &gt;1673.5,
+DATAPATTNS &gt;5294, both 1.5x vol.
 
 <i>Educational analysis from market data, not SEBI-registered investment advice. Intraday trading is high risk; you place and manage any order yourself.</i>

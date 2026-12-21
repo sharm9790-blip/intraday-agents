@@ -1,18 +1,13 @@
 {
- "date": "2026-12-18",
+ "date": "2026-12-21",
  "symbols": {
-  "FRACTAL": "10:38 R:R 1.0 net, conf 5; flips on 5-min close >860.4 on 1.5x volume with T1>=877",
-  "ACE": "10:38 chased +3.4%, no catalyst, weak sector; flips on 5-min close >1408 on volume with T1>=1452",
-  "URBANCO": "11:40 +5.1% chased, T1 on 205 resistance, weak sector; flips on 5-min close >205.2 on 1.5x volume with T1>=209",
-  "TEMPSENS": "11:40 +4.6% no catalyst, stalled at 598.2, series unverified; flips on 5-min close >598.3 on 2x volume (EQ series confirmed)",
-  "GRANULES": "11:40 reserve, RSI 77, +3%; flips on dip to 868-870 holding VWAP 866.4 then 5-min close >870",
-  "KMEW": "11:40 +4% watch only; flips on retest 709-711 holding VWAP 708.6",
-  "MARKSANS": "12:38 net R:R ~1.0, vol 1.6x; flips on 5-min close >295.1 on 2x volume with T1>=301",
-  "CIPLA": "12:38 call wall 1600, net R:R ~1.3, RSI 76; flips on 5-min close >1564 on 2x volume with T1>=1600",
-  "KAYNES": "12:38 RSI 75, R:R ~1.25",
-  "SBCL": "12:38 +5% chased, vol 1.5x",
-  "PAISALO": "12:38 distribution off 77.45 high",
-  "KIMS": "13:37 net R:R ~1.0, not verifiable; flips on 5-min close >767.5 on 2x volume with T1>=785",
-  "CEMPRO": "13:37 net R:R ~0.8, stalled on VWAP; flips on 5-min close >1381.5 on 2x volume with T1>=1410"
+  "TONBO": "10:40 RSI 75.7, T1 on day high, net R:R ~1.1, weak mkt; flips on 5-min close >1673.5 on 1.5x volume with T1>=1700",
+  "DATAPATTNS": "10:40 weak day no dip plans, vol 1.13x, R:R <1 at live price; flips on 5-min close >5294 on 1.5x volume with T1>=5400",
+  "MVELECTRO": "10:40 +10% parabolic, RSI 85",
+  "AZAD": "10:40 +7% chased, MACD turning",
+  "INOXGREEN": "10:40 +4.7% chased, RSI 78",
+  "LOTUSDEV": "10:40 +5.4% chased at 52w high",
+  "ENGINERSIN": "10:40 RSI 86 stretched",
+  "SOLARINDS": "10:40 at 20500 call wall, capped"
  }
 }
