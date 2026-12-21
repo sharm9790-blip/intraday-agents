@@ -1,8 +1,10 @@
-🧪 <b>PAPER</b> · Nifty 11:32 · <b>NO TRADE</b>
-🆔 2026-12-21_1132
+🧪 <b>PAPER</b> · Nifty 12:31 · <b>NO TRADE</b>
+🆔 2026-12-21_1231
 
 ⚠️ INDmoney connector offline — reconnect
 No spot candles or option chain, so no debate ran.
 No open or pending paper trades to settle.
+
+📊 Paper record: 1 trade · +₹1,435
 
 <i>Paper trade for testing only, not SEBI-registered investment advice. Options trading is high risk.</i>
