@@ -1,74 +1,74 @@
 {
- "date": "2026-12-18",
- "at": "08:44",
+ "date": "2026-12-21",
+ "at": "08:45",
  "items": {
   "S&P 500": {
-   "price": 7196.6,
-   "pct": 3.19,
-   "time": "18 Dec 03:34",
+   "price": 7301.33,
+   "pct": 1.46,
+   "time": "19 Dec 03:10",
    "kind": "US close"
   },
   "Nasdaq": {
-   "price": 24420.176,
-   "pct": 4.14,
-   "time": "18 Dec 03:45",
+   "price": 24888.18,
+   "pct": 1.92,
+   "time": "19 Dec 03:45",
    "kind": "US close"
   },
   "Dow": {
-   "price": 48973.79,
-   "pct": 2.21,
-   "time": "18 Dec 03:34",
+   "price": 49574.63,
+   "pct": 1.23,
+   "time": "19 Dec 03:10",
    "kind": "US close"
   },
   "Nikkei": {
-   "price": 60352.19,
-   "pct": 0.98,
-   "time": "18 Dec 08:05",
+   "price": 61236.37,
+   "pct": 1.25,
+   "time": "21 Dec 08:05",
    "kind": "Asia live"
   },
   "Hang Seng": {
-   "price": 22096.19,
-   "pct": 1.02,
-   "time": "18 Dec 08:29",
+   "price": 22205.97,
+   "pct": 0.91,
+   "time": "21 Dec 08:30",
    "kind": "Asia live"
   },
   "Kospi": {
-   "price": 5170.73,
-   "pct": 0.33,
-   "time": "18 Dec 08:24",
+   "price": 5226.72,
+   "pct": 1.48,
+   "time": "21 Dec 08:25",
    "kind": "Asia live"
   },
   "Brent": {
-   "price": 87.59,
-   "pct": -2.31,
-   "time": "18 Dec 08:34",
+   "price": 88.17,
+   "pct": -2.06,
+   "time": "21 Dec 08:33",
    "kind": "crude"
   },
   "WTI": {
-   "price": 80.74,
-   "pct": -0.94,
-   "time": "18 Dec 08:34",
+   "price": 81.17,
+   "pct": -0.1,
+   "time": "21 Dec 08:35",
    "kind": "crude"
   },
   "USD/INR": {
-   "price": 92.188,
-   "pct": 0.1,
-   "time": "18 Dec 08:44",
+   "price": 92.295,
+   "pct": -0.0,
+   "time": "21 Dec 07:14",
    "kind": "currency"
   },
   "India VIX": {
-   "price": 14.163,
-   "pct": -0.61,
-   "time": "17 Dec 15:48",
+   "price": 13.392,
+   "pct": -5.42,
+   "time": "18 Dec 15:48",
    "kind": "prev close"
   },
   "Nifty": {
-   "price": 25660.25,
-   "pct": -0.03,
-   "time": "17 Dec 15:41",
+   "price": 25728.55,
+   "pct": 0.27,
+   "time": "18 Dec 15:41",
    "kind": "prev close"
   }
  },
- "line": "S&P 500 +3.2% \u00b7 Nasdaq +4.1% \u00b7 Dow +2.2% \u00b7 Nikkei +1.0% \u00b7 Hang Seng +1.0% \u00b7 Kospi +0.3% \u00b7 Brent -2.3% \u00b7 WTI -0.9% \u00b7 USD/INR +0.1% \u00b7 India VIX -0.6% \u00b7 Nifty -0.0%",
+ "line": "S&P 500 +1.5% \u00b7 Nasdaq +1.9% \u00b7 Dow +1.2% \u00b7 Nikkei +1.2% \u00b7 Hang Seng +0.9% \u00b7 Kospi +1.5% \u00b7 Brent -2.1% \u00b7 WTI -0.1% \u00b7 USD/INR -0.0% \u00b7 India VIX -5.4% \u00b7 Nifty +0.3%",
  "note": "GIFT Nifty is not available from this source; read the gap from Asia live + US close, then the 09:08 pre-open price."
 }

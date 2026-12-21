@@ -1,116 +1,21 @@
 {
- "date": "2026-12-18",
- "verdict_id": "2026-12-18_1337",
- "live": [
-  {
-   "symbol": "GROWW",
-   "vid": "2026-12-18_1140",
-   "plan": {
-    "symbol": "GROWW",
-    "yahoo": "GROWW.NS",
-    "name": "Groww",
-    "side": "long",
-    "zone_low": 241.6,
-    "zone_high": 242.2,
-    "entry": 242.0,
-    "max_entry": 242.2,
-    "trigger_close_above": 241.6,
-    "sl": 239.9,
-    "t1": 246.3,
-    "t2": 249.5,
-    "qty": 413,
-    "deadline": "13:30",
-    "cancel_if_high_reaches": 246.3,
-    "cancel_if_close_below": 240.6,
-    "exit_if_close_below_after_entry": 240.6,
-    "time_stop": "15:00",
-    "entry_type": "dip",
-    "confidence": 5,
-    "atr5": 0.68,
-    "sector": "Capital markets",
-    "rules_v": "2026-11-16",
-    "start": "11:40"
-   },
-   "status": "cancelled",
-   "since": "11:40",
-   "paper_booked": 0
-  }
- ],
- "log": [
-  "11:36 GROWW 243.72 VWAP \u20b9240.94 status waiting",
-  "12:32 GROWW 243.43 VWAP \u20b9241.87 status waiting",
-  "12:34 GROWW 243.22 VWAP \u20b9241.88 status waiting",
-  "13:32 GROWW 243.46 VWAP \u20b9242 status cancelled"
- ],
- "health": {
-  "ready": true,
-  "gap_09:36": true,
-  "down_indmoney": true,
-  "gap_10:34": true,
-  "gap_11:36": true,
-  "gap_12:34": true,
-  "gap_13:34": true,
-  "pinger": true,
-  "gap_14:46": true
- },
- "last_run": "21:24",
+ "date": "2026-12-21",
+ "verdict_id": null,
+ "live": [],
+ "log": [],
+ "health": {},
+ "last_run": "08:45",
  "taken": [],
  "trades": 0,
  "day_trades": 0,
- "nifty_id": "2026-12-18_1512_eod",
- "open_slots": [
-  "09:35"
- ],
- "ema_slots": [
-  "10:30",
-  "11:30",
-  "11:35",
-  "12:30",
-  "13:30"
- ],
+ "nifty_id": "2026-12-21_0844_pre",
+ "open_slots": [],
+ "ema_slots": [],
  "cues": [
   "pre"
  ],
  "pre_fired": [
   "pre"
  ],
- "fire_error": null,
- "pre_id": "2026-12-18_0900",
- "pre_done": {
-  "ICICIBANK": "fell below SL 1658"
- },
- "scan_slot": "13:30",
- "last_fire": "13:30",
- "fired_at": null,
- "verdicts": 4,
- "plans": [
-  {
-   "symbol": "GROWW",
-   "yahoo": "GROWW.NS",
-   "name": "Groww",
-   "side": "long",
-   "zone_low": 241.6,
-   "zone_high": 242.2,
-   "entry": 242.0,
-   "max_entry": 242.2,
-   "trigger_close_above": 241.6,
-   "sl": 239.9,
-   "t1": 246.3,
-   "t2": 249.5,
-   "qty": 413,
-   "deadline": "13:30",
-   "cancel_if_high_reaches": 246.3,
-   "cancel_if_close_below": 240.6,
-   "exit_if_close_below_after_entry": 240.6,
-   "time_stop": "15:00",
-   "entry_type": "dip",
-   "confidence": 5,
-   "atr5": 0.68,
-   "sector": "Capital markets",
-   "rules_v": "2026-11-16",
-   "start": "11:40"
-  }
- ],
- "done_sent": true,
- "scorecard_sent": true
+ "fire_error": null
 }
