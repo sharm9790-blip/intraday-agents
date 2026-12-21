@@ -1,19 +1,19 @@
-⚪ <b>NO TRADE — 11:36 IST</b>
+⚪ <b>NO TRADE — 12:36 IST</b>
 
-📉 Nifty -0.85%
-Only 35% stocks above VWAP
+📉 Nifty -0.93%
+Only 39% stocks above VWAP
 Mode: weak
 
 <b>Why nothing passed</b>
-GLENMARK: R:R 1.1, vol 1.4x
-KIRLOSENG: +3.4% chased, R:R 1.1
-UGROCAP: NBFCs weak, R:R 1.1
-GRSE: MACD neg, R:R 1.0
-INOXGREEN: +7% chased
+JSL: net R:R 0.9
+NAZARA: +6.5% chased, 78x vol unexplained
+KEC: R:R under 1
+CHEMPLASTS: RSI 74
+ACUTAAS: call wall 4400
 
 💡 Weak tape, no dip buys allowed
 
-Flip: GLENMARK close &gt;3312
-on 1.5x vol with T1 ≥3368.
+Flip: JSL close &gt;720.2
+on 1.5x vol, breadth &gt;45%.
 
 <i>Educational analysis from market data, not SEBI-registered investment advice. Intraday trading is high risk; you place and manage any order yourself.</i>

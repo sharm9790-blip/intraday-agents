@@ -12,6 +12,12 @@
   "GLENMARK": "11:36 net R:R 1.1, vol 1.38x, weak day; flips on 5-min close >3312 on 1.5x volume with T1>=3368",
   "KIRLOSENG": "11:36 +3.4% chased, dip barred weak day, R:R 1.09; flips on 5-min close >1725 on 1.5x volume",
   "UGROCAP": "11:36 NBFC sector weak, R:R 1.1; flips on 5-min close >82.44 on 3x volume",
-  "GRSE": "11:36 MACD negative, R:R 1.0; flips on 5-min close >2229.4 on 1.5x volume"
+  "GRSE": "11:36 MACD negative, R:R 1.0; flips on 5-min close >2229.4 on 1.5x volume",
+  "JSL": "12:35 net R:R 0.9 to T1, weak day; flips on 5-min close >720.2 on 1.5x volume, breadth >45%, T2 734.2",
+  "NAZARA": "12:35 78x unexplained vol, EMA9<EMA21; flips on 5-min close >398 with EMA9>EMA21, vol_x>=3, clean news",
+  "KEC": "12:35 R:R 0.5-0.85, vol 1.6x",
+  "CHEMPLASTS": "12:35 RSI 74, R:R <1",
+  "ACUTAAS": "12:35 at 4400 call wall, capped",
+  "PRIVISCL": "12:35 RSI 81 chased"
  }
 }
