@@ -1,20 +1,18 @@
 🌅 <b>PREMARKET WATCHLIST · 09:00</b>
 
-🌍 US +3-4% · Asia up · crude -2%
+🌍 US +1.5-1.9% · Asia up · crude -2%
 📅 No big events today
 
-<b>Watchlist</b> (₹; buy only above, never before 09:20)
-<pre>Stock      Above   SL   T1  Qty
-BHEL       457.6  454 466.5 218
-ICICIBANK   1667 1658 1689   59</pre>
-<b>Why</b>
-• BHEL — pdh breakout, capital goods lead
-• ICICIBANK — weak momentum, marginal
-💡 Gap-up likely: most breakouts too stretched; only 2 of 8 survived
+<b>Watchlist: none</b>
 
-⏳ <b>Don't buy before 09:20.</b>
-🔔 The bot sends BUY NOW when the
-first 5-min candle closes above the
-level on good volume. Not by 09:40 → dropped.
-Final list follows ~09:12.
+<b>Why</b>
+• HAL — low volume, R:R ~1:1
+• MARICO — range, R:R ~1:1
+• COFORGE — vol 0.3x, IT fade risk
+• LT — 52w high 2.6% above
+• TECHM — only on dip 950-955, no breakout plan
+
+💡 Gap-up likely; breakouts at pdh are chases. Data was EOD only (live feed down).
+
+Final list ~09:12.
 <i>Analysis only, not advice. You place orders yourself.</i>

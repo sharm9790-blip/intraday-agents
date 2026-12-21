@@ -1,61 +1,12 @@
 {
- "date": "2026-12-18",
+ "date": "2026-12-21",
  "stage": "overnight",
- "id": "2026-12-18_0900",
+ "id": "2026-12-21_0900",
  "connectors": {
-  "indmoney": true,
+  "indmoney": null,
   "investsights": true
  },
- "cues": "Risk-on: S&P +3.2%, Nasdaq +4.1%, Asia +0.3-1.0%, Brent 87.6 (-2.3%), INR 92.19, VIX 14.2; Nifty prev 25660; gap-up likely 0.5-1%",
+ "cues": "Risk-on: S&P +1.5%, Nasdaq +1.9%, Asia +0.9-1.5%, Brent -2.1%, VIX -5.4%; Nifty prev 25728; gap-up likely",
  "events": [],
- "stocks": [
-  {
-   "symbol": "BHEL",
-   "yahoo": "BHEL.NS",
-   "name": "Bharat Heavy Electricals",
-   "side": "long",
-   "buy_above": 457.6,
-   "zone_low": 457.6,
-   "trigger_close_above": 457.6,
-   "zone_high": 458.8,
-   "entry": 458.1,
-   "max_entry": 458.8,
-   "sl": 454.0,
-   "t1": 466.5,
-   "t2": 470.0,
-   "qty": 218,
-   "deadline": "09:45",
-   "cancel_if_high_reaches": 466.5,
-   "cancel_if_close_below": 454.0,
-   "exit_if_close_below_after_entry": 456.0,
-   "time_stop": "15:00",
-   "keep": true,
-   "why": "pdh breakout, capital goods lead, 450 calls unwinding",
-   "confidence": 6
-  },
-  {
-   "symbol": "ICICIBANK",
-   "yahoo": "ICICIBANK.NS",
-   "name": "ICICI Bank",
-   "side": "long",
-   "buy_above": 1667.0,
-   "zone_low": 1667.0,
-   "trigger_close_above": 1667.0,
-   "zone_high": 1670.0,
-   "entry": 1668.7,
-   "max_entry": 1670.0,
-   "sl": 1658.0,
-   "t1": 1689.0,
-   "t2": 1700.0,
-   "qty": 59,
-   "deadline": "09:45",
-   "cancel_if_high_reaches": 1689.0,
-   "cancel_if_close_below": 1658.0,
-   "exit_if_close_below_after_entry": 1660.0,
-   "time_stop": "15:00",
-   "keep": true,
-   "why": "needs hold above 1660 call wall; weak momentum",
-   "confidence": 4.5
-  }
- ]
+ "stocks": []
 }
