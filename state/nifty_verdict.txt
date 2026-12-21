@@ -1,10 +1,13 @@
-🧪 <b>PAPER</b> · Nifty 13:31 · <b>NO TRADE</b>
-🆔 2026-12-21_1331
+🧪 <b>PAPER</b> · Nifty day report
 
-⚠️ INDmoney connector offline — reconnect
-No spot candles or option chain, so no debate ran.
-No open or pending paper trades to settle.
+<b>Today</b>
+No paper trades (all NO TRADE)
+<pre>P&amp;L today      ₹0</pre>
 
-📊 Paper record: 1 trade · +₹1,435
+<b>Last 20 days</b> (after costs)
+Trades 1 · Win rate 100%
+Net ₹+1,435 · Profit factor n/a
+Not filled: 2
 
+💡 &lt;3 weeks, 1 trade: too early
 <i>Paper trade for testing only, not SEBI-registered investment advice. Options trading is high risk.</i>
