@@ -1,14 +1,11 @@
-🧪 <b>PAPER</b> · Nifty premarket
-🌍 Cues stale (21 Dec): US up Fri · Asia was +1% Mon · VIX 13.4 (18 Dec)
-📅 Event: none major · Bank Nifty −1.6% yday, watch banks
+🧪 <b>PAPER</b> · Nifty options
+⚪ <b>NO TRADE — 09:31 IST</b>
 
-<pre>Level        Nifty
-Call wall    n/a
-Yday high    25,761
-Yday close   25,563
-Yday low     25,533
-Put floor    n/a</pre>
-💡 Bias: mild down (closed near low), wait for 09:30
-⚠️ Option chain (walls, PCR, max pain) not fetched this run
+<b>Why not</b>
+• INDmoney connector offline —
+  reconnect
+• No spot candles or option chain
+• No pending/open paper trades
 
-<i>Paper trade for testing only, not SEBI-registered investment advice. Options trading is high risk.</i>
+🔎 Next check: next scheduled run
+<i>Paper trade only, not advice.</i>
