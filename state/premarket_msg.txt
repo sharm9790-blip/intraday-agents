@@ -1,18 +1,14 @@
-🌅 <b>PREMARKET WATCHLIST · 09:00</b>
+🌅 <b>PREMARKET WATCHLIST · 08:50</b>
 
-🌍 US +1.5-1.9% · Asia up · crude -2%
-📅 No big events today
+🌍 US +0.5-0.7% · Asia mixed
+🛢 Brent -2.4% · VIX 13.6
+📉 Nifty prev -0.65%
 
 <b>Watchlist: none</b>
 
-<b>Why</b>
-• HAL — low volume, R:R ~1:1
-• MARICO — range, R:R ~1:1
-• COFORGE — vol 0.3x, IT fade risk
-• LT — 52w high 2.6% above
-• TECHM — only on dip 950-955, no breakout plan
+⚠️ No candidate data: the premarket
+scan failed (Yahoo blocked).
+Not guessing picks.
 
-💡 Gap-up likely; breakouts at pdh are chases. Data was EOD only (live feed down).
-
-Final list ~09:12.
+Final check ~09:12.
 <i>Analysis only, not advice. You place orders yourself.</i>

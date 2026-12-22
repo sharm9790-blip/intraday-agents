@@ -1,12 +1,12 @@
 {
- "date": "2026-12-21",
+ "date": "2026-12-22",
  "stage": "overnight",
- "id": "2026-12-21_0900",
+ "id": "2026-12-22_0850",
  "connectors": {
   "indmoney": null,
-  "investsights": true
+  "investsights": null
  },
- "cues": "Risk-on: S&P +1.5%, Nasdaq +1.9%, Asia +0.9-1.5%, Brent -2.1%, VIX -5.4%; Nifty prev 25728; gap-up likely",
+ "cues": "US +0.5-0.7%, Asia mixed (Kospi -1.7%), Brent -2.4%, VIX 13.6; Nifty prev 25563 (-0.65%); mild gap-up/flat",
  "events": [],
  "stocks": []
 }
