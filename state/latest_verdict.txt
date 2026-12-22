@@ -1,18 +1,18 @@
-🔴 <b>NO TRADE — 12:36 IST</b>
+🔴 <b>NO TRADE — 13:36 IST</b>
 
-Weak day: Nifty -0.94%
-Only 14% stocks above VWAP
+Weak day: Nifty -0.91%
+Only 30% stocks above VWAP
 
-<pre>Stock     Why
-LTTS      +2.9%, dip not allowed
-ACUTAAS   RR 1.05, call wall 4500
-SFCTECH   RR &lt;1, day-high entry</pre>
+<pre>Stock      Why
+LAURUSLABS +5.7%, RR 1.0
+INTEGRIS   +4%, RR 0.9 now
+FSL        RR 0.45</pre>
 
 <b>Flips if</b>
-• LTTS holds 4600-4610, breadth &gt;35%
-• LTTS 5m close &gt;4670, 2x vol, RR 1.5
-• ACUTAAS 5m close &gt;4450, 2x vol
+• LAURUSLABS 5m close &gt;2850, 2x vol
+• INTEGRIS 5m close &gt;539, 2x vol, RR 1.5
+• FSL 5m close &gt;306.5, 2x vol
 
-💡 Best idea LTTS only 4/10 in a falling tape; sit out.
+💡 Leaders already ran; late and weak tape, sit out.
 
 <i>Educational analysis from market data, not SEBI-registered investment advice. Intraday trading is high risk; you place and manage any order yourself.</i>
