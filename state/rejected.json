@@ -1,26 +1,8 @@
 {
- "date": "2026-12-21",
+ "date": "2026-12-22",
  "symbols": {
-  "TONBO": "10:40 RSI 75.7, T1 on day high, net R:R ~1.1, weak mkt; flips on 5-min close >1673.5 on 1.5x volume with T1>=1700",
-  "DATAPATTNS": "10:40 weak day no dip plans, vol 1.13x, R:R <1 at live price; flips on 5-min close >5294 on 1.5x volume with T1>=5400",
-  "MVELECTRO": "10:40 +10% parabolic, RSI 85",
-  "AZAD": "10:40 +7% chased, MACD turning",
-  "INOXGREEN": "11:36 +7% chased, R:R 1.2; flips on 5-min close >125.4 after VWAP bounce",
-  "LOTUSDEV": "10:40 +5.4% chased at 52w high",
-  "ENGINERSIN": "10:40 RSI 86 stretched",
-  "SOLARINDS": "10:40 at 20500 call wall, capped",
-  "GLENMARK": "11:36 net R:R 1.1, vol 1.38x, weak day; flips on 5-min close >3312 on 1.5x volume with T1>=3368",
-  "KIRLOSENG": "11:36 +3.4% chased, dip barred weak day, R:R 1.09; flips on 5-min close >1725 on 1.5x volume",
-  "UGROCAP": "11:36 NBFC sector weak, R:R 1.1; flips on 5-min close >82.44 on 3x volume",
-  "GRSE": "11:36 MACD negative, R:R 1.0; flips on 5-min close >2229.4 on 1.5x volume",
-  "JSL": "12:35 net R:R 0.9 to T1, weak day; flips on 5-min close >720.2 on 1.5x volume, breadth >45%, T2 734.2",
-  "NAZARA": "12:35 78x unexplained vol, EMA9<EMA21; flips on 5-min close >398 with EMA9>EMA21, vol_x>=3, clean news",
-  "KEC": "12:35 R:R 0.5-0.85, vol 1.6x",
-  "CHEMPLASTS": "12:35 RSI 74, R:R <1",
-  "ACUTAAS": "12:35 at 4400 call wall, capped",
-  "PRIVISCL": "12:35 RSI 81 chased",
-  "TEJASNET": "13:37 +7% chased, R:R ~0.8; flips on 5-min close >419 on 1.5x volume with T1>=430",
-  "JLHL": "13:37 RSI 77, R:R ~0.9",
-  "KMEW": "13:37 R:R ~0.7 weak day; flips on 5-min close >728.5 on 2x volume with T1>=745"
+  "CYIENT": "10:40 net R:R ~1.0, T1 = day/52w high, IT weak; flips on 5-min close >1504 on 1.5x volume with T2>=1535",
+  "SAKSOFT": "10:40 T1 = rejected day high, SL under 1 ATR, R:R ~0.9; flips on 5-min close >157.4 on 1.5x volume with T2>=164",
+  "LAURUSLABS": "10:40 RSI 76, +5% chased, net R:R ~1.2; flips on 5-min close >2826 on 1.5x volume"
  }
 }

@@ -1,15 +1,17 @@
-🔴 <b>NO TRADE — 13:37 IST</b>
+🔴 <b>NO TRADE — 10:40 IST</b>
 
-Weak day: Nifty -0.86%
-Only 35% stocks above VWAP
+Choppy day: Nifty -0.47%
+Only 41% stocks above VWAP
 
 <pre>Stock     Why
-TEJASNET  +7% chase, RR 0.8
-JLHL      RSI 77, RR 0.9
-KMEW      RR 0.7
-SHALPAINT momentum gone
-TONBO     flip unverified
-PRIVISCL  RSI 81, no data</pre>
+CYIENT    RR 1.0, T1=day high
+SAKSOFT   T1=rejected high
+LAURUSLAB RSI 76, +5% chase</pre>
+
+<b>Flips if</b>
+• CYIENT 5m close &gt;1504, 1.5x vol
+• SAKSOFT 5m close &gt;157.4, 1.5x vol
+• LAURUSLABS holds 2785-2792 bounce
 
 💡 Rewards too small vs risk in a weak tape; sit out.
 
