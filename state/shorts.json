@@ -1,40 +1,6 @@
 {
  "date": "2026-12-22",
- "open": [
-  {
-   "symbol": "ASHOKLEY",
-   "yahoo": "ASHOKLEY.NS",
-   "price": 140.5,
-   "sl": 142.01,
-   "t1": 138.24,
-   "t2": 136.73,
-   "qty": 662,
-   "sector": "Capital Goods",
-   "at": "11:32"
-  },
-  {
-   "symbol": "BANDHANBNK",
-   "yahoo": "BANDHANBNK.NS",
-   "price": 149.69,
-   "sl": 151.05,
-   "t1": 147.65,
-   "t2": 146.29,
-   "qty": 668,
-   "sector": "Financial Services",
-   "at": "11:32"
-  },
-  {
-   "symbol": "SRF",
-   "yahoo": "SRF.NS",
-   "price": 2501.7,
-   "sl": 2519.7,
-   "t1": 2474.7,
-   "t2": 2456.7,
-   "qty": 39,
-   "sector": "Chemicals",
-   "at": "12:32"
-  }
- ],
+ "open": [],
  "days": {
   "2026-11-16": [
    {
@@ -858,6 +824,60 @@
     "steps": [
      "10:40 sold short 5485.50",
      "11:15 SL"
+    ]
+   }
+  ],
+  "2026-12-22": [
+   {
+    "symbol": "ASHOKLEY",
+    "yahoo": "ASHOKLEY.NS",
+    "price": 140.5,
+    "sl": 142.01,
+    "t1": 138.24,
+    "t2": 136.73,
+    "qty": 662,
+    "sector": "Capital Goods",
+    "at": "11:32",
+    "entry": 140.72,
+    "pnl": -966,
+    "steps": [
+     "11:40 sold short 140.72",
+     "13:50 SL"
+    ]
+   },
+   {
+    "symbol": "BANDHANBNK",
+    "yahoo": "BANDHANBNK.NS",
+    "price": 149.69,
+    "sl": 151.05,
+    "t1": 147.65,
+    "t2": 146.29,
+    "qty": 668,
+    "sector": "Financial Services",
+    "at": "11:32",
+    "entry": 149.47,
+    "pnl": 1550,
+    "steps": [
+     "11:40 sold short 149.47",
+     "12:15 T1",
+     "12:35 T2"
+    ]
+   },
+   {
+    "symbol": "SRF",
+    "yahoo": "SRF.NS",
+    "price": 2501.7,
+    "sl": 2519.7,
+    "t1": 2474.7,
+    "t2": 2456.7,
+    "qty": 39,
+    "sector": "Chemicals",
+    "at": "12:32",
+    "entry": 2495.8,
+    "pnl": -1049,
+    "steps": [
+     "12:40 sold short 2495.80",
+     "13:25 SL"
     ]
    }
   ]
