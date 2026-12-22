@@ -1,17 +1,16 @@
-🔴 <b>NO TRADE — 10:40 IST</b>
+🔴 <b>NO TRADE — 11:46 IST</b>
 
-Choppy day: Nifty -0.47%
-Only 41% stocks above VWAP
+Weak day: Nifty -0.62%
+Only 22% stocks above VWAP
 
 <pre>Stock     Why
-CYIENT    RR 1.0, T1=day high
-SAKSOFT   T1=rejected high
-LAURUSLAB RSI 76, +5% chase</pre>
+WABAG     RR 1.3, +2.8% chase
+VOLTAS    RR 1.2, call wall 1240</pre>
 
 <b>Flips if</b>
-• CYIENT 5m close &gt;1504, 1.5x vol
-• SAKSOFT 5m close &gt;157.4, 1.5x vol
-• LAURUSLABS holds 2785-2792 bounce
+• WABAG 5m close &gt;1896, 1.5x vol
+• VOLTAS 5m close &gt;1206, 2x vol
+• Nifty reclaims VWAP, breadth &gt;35%
 
 💡 Rewards too small vs risk in a weak tape; sit out.
 
