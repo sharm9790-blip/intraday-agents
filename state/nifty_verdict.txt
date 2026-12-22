@@ -1,11 +1,15 @@
-🧪 <b>PAPER</b> · Nifty options
-⚪ <b>NO TRADE — 13:31 IST</b>
+🧪 <b>PAPER</b> · Nifty day report
 
-<b>Why not</b>
-• INDmoney connector offline —
-  reconnect
-• No spot candles or option chain
-• No pending/open paper trades
+<b>Today</b>
+<pre>No paper trades today
+P&amp;L          ₹0</pre>
+• INDmoney offline all session —
+  no data, no debate
 
-🔎 Next check: next scheduled run
-<i>Paper trade only, not advice.</i>
+<b>Last 20 days</b> (after costs)
+Trades 1 · Win rate 100%
+Net ₹+1,435 · Profit factor —
+Not filled: 2
+
+💡 Only 1 fill: too early to judge
+<i>Paper trade for testing only, not SEBI-registered investment advice. Options trading is high risk.</i>
