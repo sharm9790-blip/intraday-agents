@@ -5,6 +5,9 @@
   "SAKSOFT": "10:40 T1 = rejected day high, SL under 1 ATR, R:R ~0.9; flips on 5-min close >157.4 on 1.5x volume with T2>=164",
   "LAURUSLABS": "10:40 RSI 76, +5% chased, net R:R ~1.2; flips on 5-min close >2826 on 1.5x volume",
   "WABAG": "11:45 net R:R ~1.3, +2.8% chase, MACD neg, weak tape; flips on 5-min close >1896 on 1.5x volume with net R:R>=1.5 and weak flag cleared",
-  "VOLTAS": "11:45 net R:R ~1.2, weak sector, call wall 1240; flips on 5-min close >1206 on 2x volume with T1>=1230"
+  "VOLTAS": "11:45 net R:R ~1.2, weak sector, call wall 1240; flips on 5-min close >1206 on 2x volume with T1>=1230",
+  "LTTS": "12:36 weak day: dip entry not allowed, BUY NOW R:R<1.5, conf 4/10; flips on 5-min close >4670 on 2x volume with net R:R>=1.5",
+  "ACUTAAS": "12:36 net R:R ~1.05, call wall 4500; flips on 5-min close >4450 on 2x volume with T1>=4520",
+  "SFCTECH": "12:36 net R:R <1, entry at day high; flips on 5-min close >469 on 3x volume"
  }
 }

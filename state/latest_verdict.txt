@@ -1,17 +1,18 @@
-🔴 <b>NO TRADE — 11:46 IST</b>
+🔴 <b>NO TRADE — 12:36 IST</b>
 
-Weak day: Nifty -0.62%
-Only 22% stocks above VWAP
+Weak day: Nifty -0.94%
+Only 14% stocks above VWAP
 
 <pre>Stock     Why
-WABAG     RR 1.3, +2.8% chase
-VOLTAS    RR 1.2, call wall 1240</pre>
+LTTS      +2.9%, dip not allowed
+ACUTAAS   RR 1.05, call wall 4500
+SFCTECH   RR &lt;1, day-high entry</pre>
 
 <b>Flips if</b>
-• WABAG 5m close &gt;1896, 1.5x vol
-• VOLTAS 5m close &gt;1206, 2x vol
-• Nifty reclaims VWAP, breadth &gt;35%
+• LTTS holds 4600-4610, breadth &gt;35%
+• LTTS 5m close &gt;4670, 2x vol, RR 1.5
+• ACUTAAS 5m close &gt;4450, 2x vol
 
-💡 Rewards too small vs risk in a weak tape; sit out.
+💡 Best idea LTTS only 4/10 in a falling tape; sit out.
 
 <i>Educational analysis from market data, not SEBI-registered investment advice. Intraday trading is high risk; you place and manage any order yourself.</i>
