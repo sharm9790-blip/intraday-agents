@@ -9,6 +9,8 @@
   "GRWRHITECH": "11:35 +4.0% R:R ~1:1; flips on 5-min close >7166 on 2.5x volume",
   "ABDL": "11:35 +3.3% net R:R <1.5; flips on 5-min close >840 on 2x volume with T1>=860",
   "BALAMINES": "11:35 net R:R ~1.1, vol 1.37x; flips on 5-min close >1735 on 2x volume",
-  "VAML": "11:35 RSI 76 pinned at highs; flips on 5-min close >353 held two candles"
+  "VAML": "11:35 RSI 76 pinned at highs; flips on 5-min close >353 held two candles",
+  "BLUESTONE": "12:41 NSE ASM listing unresolved, +3.7% no VWAP pullback; flips on 5-min close >765 on 1.5x volume with ASM cleared",
+  "PWL": "12:41 +3.9% 1.25% above VWAP, consumer services weak; flips on VWAP touch ~145.8 holding then green close >146.4, or 5-min close >148.8 on 1.5x volume"
  }
 }
