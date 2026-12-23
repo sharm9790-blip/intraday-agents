@@ -1,14 +1,13 @@
 🌅 <b>PREMARKET WATCHLIST · 08:50</b>
 
-🌍 US +0.5-0.7% · Asia mixed
-🛢 Brent -2.4% · VIX 13.6
-📉 Nifty prev -0.65%
+🌍 US Nasdaq -1.1% · Asia mixed
+🛢 Brent -3.2% · VIX 13.4
+📉 Nifty prev -1.0%, gap-down likely
 
-<b>Watchlist: none</b>
+<b>No watchlist today</b>
+Momentum scan had no data
+(Yahoo blocked, file stale)
 
-⚠️ No candidate data: the premarket
-scan failed (Yahoo blocked).
-Not guessing picks.
+💡 Weak cues, no candidates: wait for the 09:40 scan.
 
-Final check ~09:12.
-<i>Analysis only, not advice. You place orders yourself.</i>
+<i>Educational analysis from market data, not SEBI-registered investment advice. Intraday trading is high risk; you place and manage any order yourself.</i>
