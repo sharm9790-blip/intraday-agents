@@ -1,6 +1,29 @@
 {
- "date": "2026-12-22",
- "open": [],
+ "date": "2026-12-23",
+ "open": [
+  {
+   "symbol": "DIXON",
+   "yahoo": "DIXON.NS",
+   "price": 12234.0,
+   "sl": 12447.09,
+   "t1": 11914.36,
+   "t2": 11701.27,
+   "qty": 4,
+   "sector": "Consumer Durables",
+   "at": "10:32"
+  },
+  {
+   "symbol": "BLUESTARCO",
+   "yahoo": "BLUESTARCO.NS",
+   "price": 1672.2,
+   "sl": 1686.41,
+   "t1": 1650.88,
+   "t2": 1636.67,
+   "qty": 59,
+   "sector": "Consumer Durables",
+   "at": "10:32"
+  }
+ ],
  "days": {
   "2026-11-16": [
    {
