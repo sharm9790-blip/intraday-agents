@@ -7,6 +7,13 @@
    "level": 7166.0,
    "kind": "flip level",
    "close": 7181.0
+  },
+  "PWL": {
+   "at": "12:45",
+   "rejected_at": "12:41",
+   "level": 146.4,
+   "kind": "flip level",
+   "close": 147.42
   }
  }
 }
