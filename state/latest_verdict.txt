@@ -1,18 +1,17 @@
-🔴 <b>NO TRADE — 13:36 IST</b>
+🔴 <b>NO TRADE</b>
+🕐 10:40 IST  ·  Weak market
 
-Weak day: Nifty -0.91%
-Only 30% stocks above VWAP
+<pre>Stock      Why out
+COHANCE    +4.9%, R:R 1.4
+SJVN       +5.9%, R:R 1.4
+ESCORTS    +4.6%, flat mom.</pre>
 
-<pre>Stock      Why
-LAURUSLABS +5.7%, RR 1.0
-INTEGRIS   +4%, RR 0.9 now
-FSL        RR 0.45</pre>
+<b>Flips on 5-min close above</b>
+• COHANCE ₹613
+• SJVN ₹68.75
+• ESCORTS ₹2,499
+(on 1.5× volume)
 
-<b>Flips if</b>
-• LAURUSLABS 5m close &gt;2850, 2x vol
-• INTEGRIS 5m close &gt;539, 2x vol, RR 1.5
-• FSL 5m close &gt;306.5, 2x vol
-
-💡 Leaders already ran; late and weak tape, sit out.
+💡 Nifty -0.5%, 30% above VWAP. All three already ran &gt;3%, so sitting out.
 
 <i>Educational analysis from market data, not SEBI-registered investment advice. Intraday trading is high risk; you place and manage any order yourself.</i>
