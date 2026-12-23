@@ -1,12 +1,12 @@
 {
- "date": "2026-12-22",
+ "date": "2026-12-23",
  "symbols": {
-  "WABAG": {
-   "at": "13:30",
-   "rejected_at": "11:45",
-   "level": 1896.0,
+  "GRWRHITECH": {
+   "at": "12:05",
+   "rejected_at": "11:35",
+   "level": 7166.0,
    "kind": "flip level",
-   "close": 1902.5
+   "close": 7181.0
   }
  }
 }
