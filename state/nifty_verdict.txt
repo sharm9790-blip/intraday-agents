@@ -1,21 +1,15 @@
-🧪 <b>PAPER</b> · Nifty premarket
-🌍 Asia mixed · US up · VIX 13.6
-⚠️ Cues are from 22 Dec (stale)
-📅 Event: M3 data 11:30 (low)
-🎄 25 Dec holiday, 2-day week
+🧪 <b>PAPER</b> · Nifty options
+⚪ <b>NO TRADE — 09:32 IST</b>
 
-<pre>Level        Nifty
-Yday high    25,610
-Yday close   25,465
-Yday low     25,248
-Prev close   25,563</pre>
-⚠️ Option chain n/a: walls,
-PCR, max pain missing today
+⚠️ <b>INDmoney connector offline
+— reconnect</b>
 
-💡 Bias: mildly weak (2 down
-days, IT selling, breadth
-33%). Wait for 09:30; above
-25,610 flips it up, below
-25,248 extends down
+<b>Why not</b>
+• No live Nifty candles
+• No option chain (walls, PCR,
+  premiums) to price a trade
+• No open paper trades to settle
 
+📊 Paper record: 1 trade · +₹1,435
+🔎 Next check: next scheduled run
 <i>Paper trade for testing only, not SEBI-registered investment advice. Options trading is high risk.</i>
