@@ -1,1 +1,14 @@
-{"date": "2026-12-23", "symbols": {"COHANCE": "10:40 +4.9% chase, net R:R ~1.4, T1 = 52w/day high; flips on 5-min close >613 on 1.5x volume with T2>=628", "SJVN": "10:40 +5.9% chase, net R:R ~1.4, MACD flat, faded from opening high; flips on 5-min close >68.75 on 1.5x volume with MACD positive", "ESCORTS": "10:40 +4.6% chase, EMA9=VWAP, weak sector, conf 5; flips on 5-min close >2499 on 1.5x volume"}}
+{
+ "date": "2026-12-23",
+ "symbols": {
+  "COHANCE": "10:40 +4.9% chase, net R:R ~1.4, T1 = 52w/day high; flips on 5-min close >613 on 1.5x volume with T2>=628",
+  "SJVN": "10:40 +5.9% chase, net R:R ~1.4, MACD flat, faded from opening high; flips on 5-min close >68.75 on 1.5x volume with MACD positive",
+  "ESCORTS": "10:40 +4.6% chase, EMA9=VWAP, weak sector, conf 5; flips on 5-min close >2499 on 1.5x volume",
+  "LLOYDSME": "11:35 +4.9% chase, R:R ~0.7, MACD neg; flips on 5-min close >1601 with MACD positive on 3x volume",
+  "CGCL": "11:35 +4.1% chase, net R:R ~1.4, PDH caps; flips on 5-min close >223.5 with MACD positive",
+  "GRWRHITECH": "11:35 +4.0% R:R ~1:1; flips on 5-min close >7166 on 2.5x volume",
+  "ABDL": "11:35 +3.3% net R:R <1.5; flips on 5-min close >840 on 2x volume with T1>=860",
+  "BALAMINES": "11:35 net R:R ~1.1, vol 1.37x; flips on 5-min close >1735 on 2x volume",
+  "VAML": "11:35 RSI 76 pinned at highs; flips on 5-min close >353 held two candles"
+ }
+}

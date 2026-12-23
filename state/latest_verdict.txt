@@ -1,17 +1,22 @@
 🔴 <b>NO TRADE</b>
-🕐 10:40 IST  ·  Weak market
+🕐 11:35 IST  ·  Weak market
 
 <pre>Stock      Why out
-COHANCE    +4.9%, R:R 1.4
-SJVN       +5.9%, R:R 1.4
-ESCORTS    +4.6%, flat mom.</pre>
+LLOYDSME   +4.9%, R:R 0.7
+CGCL       +4.1%, R:R 1.4
+GRWRHITECH +4.0%, R:R 1.0
+ABDL       +3.3%, R:R 1.4
+BALAMINES  vol thin, R:R 1.1
+VAML       RSI 76</pre>
 
 <b>Flips on 5-min close above</b>
-• COHANCE ₹613
-• SJVN ₹68.75
-• ESCORTS ₹2,499
-(on 1.5× volume)
+• LLOYDSME ₹1,601 (3× vol)
+• CGCL ₹223.5 (MACD +)
+• GRWRHITECH ₹7,166
+• ABDL ₹840
+• BALAMINES ₹1,735
+(on 2× volume)
 
-💡 Nifty -0.5%, 30% above VWAP. All three already ran &gt;3%, so sitting out.
+💡 Nifty -0.4%, 35% above VWAP, FIIs selling. Sitting out.
 
 <i>Educational analysis from market data, not SEBI-registered investment advice. Intraday trading is high risk; you place and manage any order yourself.</i>
