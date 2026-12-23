@@ -1,42 +1,18 @@
-🟢 <b>GO — TIPSMUSIC</b>
-🕐 12:41 IST  ·  Confidence 5/10
+⚪ <b>NO TRADE — 13:34 IST</b>
 
-📥 Buy  <b>₹776</b>  (max ₹777)
-⏳ <b>Wait for dip</b>
-🛑 Stop loss  <b>₹771.5</b>
-🎯 Target 1  <b>₹789</b>  (sell half)
-🎯 Target 2  <b>₹800</b>
-📦 Qty  <b>128</b> shares
-⏳ <b>Don't place the buy yet</b>
-Wait for 🔔 BUY TRIGGER (green
-5-min close above 775)
-Then: Qty <code>128</code> · Limit <code>777</code>
-SL-M trigger  <code>771.5</code>
-Sell half  <code>64</code> @ <code>789</code>
-📲 INDmoney: search <code>TIPSMUSIC</code>
+📉 Nifty -0.05%
+Mood: choppy, 43% above VWAP
 
-<b>✅ Buy only if</b>
-• Dips to ₹775–777
-• Green 5-min close above ₹775
-• Media sector stays above VWAP
+<b>Why nothing passed</b>
+<pre>Stock      R:R  Reason
+AMBUJACEM  1.1  at day high, 52w low
+LALITHAA   1.2  no sector, SL tight</pre>
 
-<b>❌ Cancel if</b>
-• Not triggered by 13:45
-• Hits ₹789.5 before the dip
-• 5-min close below ₹773
+🔔 Flips only on 5-min close
+AMBUJACEM &gt;₹333.2, 2× volume
+LALITHAA &gt;₹291.3, 2× volume
+(before 14:15)
 
-<b>💰 Risk vs reward</b>
-Max loss ≈ ₹656
-Reward 2.4× the risk
+💡 Late and choppy: skip marginal setups
 
-<b>Why this stock</b>
-• +5.5%, 3.4× volume
-• Media sector +1.0%
-• Above VWAP, EMAs stacked
-⚠️ Already extended, MACD flat
-
-<b>Skipped</b>
-• BLUESTONE — ASM listing
-• PWL — no VWAP pullback yet
-
-<i>Educational analysis, not SEBI-registered advice. Intraday is high risk; you place orders yourself.</i>
+<i>Educational analysis from market data, not SEBI-registered investment advice. Intraday trading is high risk; you place and manage any order yourself.</i>

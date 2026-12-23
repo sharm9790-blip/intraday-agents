@@ -11,6 +11,8 @@
   "BALAMINES": "11:35 net R:R ~1.1, vol 1.37x; flips on 5-min close >1735 on 2x volume",
   "VAML": "11:35 RSI 76 pinned at highs; flips on 5-min close >353 held two candles",
   "BLUESTONE": "12:41 NSE ASM listing unresolved, +3.7% no VWAP pullback; flips on 5-min close >765 on 1.5x volume with ASM cleared",
-  "PWL": "12:41 +3.9% 1.25% above VWAP, consumer services weak; flips on VWAP touch ~145.8 holding then green close >146.4, or 5-min close >148.8 on 1.5x volume"
+  "PWL": "12:41 +3.9% 1.25% above VWAP, consumer services weak; flips on VWAP touch ~145.8 holding then green close >146.4, or 5-min close >148.8 on 1.5x volume",
+  "AMBUJACEM": "13:34 net R:R ~1.1, bounce off 52w low, last30 flat; flips on 5-min close >333.2 on 2x volume, above VWAP, before 14:15, T1>=339.5",
+  "LALITHAA": "13:34 net R:R ~1.17, surveillance unverified; flips on 5-min close >291.3 on 2x volume with T1>=296.5"
  }
 }

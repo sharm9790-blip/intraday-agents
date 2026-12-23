@@ -1,30 +1,8 @@
 {
  "date": "2026-12-23",
- "verdict_id": "2026-12-23_1241",
+ "verdict_id": "2026-12-23_1334",
  "go_count": 1,
- "plan": {
-  "symbol": "TIPSMUSIC",
-  "yahoo": "TIPSMUSIC.NS",
-  "name": "Tips Music",
-  "side": "long",
-  "entry_type": "dip",
-  "zone_low": 775.0,
-  "zone_high": 777.0,
-  "entry": 776.0,
-  "max_entry": 777.0,
-  "trigger_close_above": 775.0,
-  "sl": 771.5,
-  "t1": 789.0,
-  "t2": 800.0,
-  "qty": 128,
-  "atr5": 2.05,
-  "deadline": "13:45",
-  "cancel_if_high_reaches": 789.5,
-  "cancel_if_close_below": 773.0,
-  "exit_if_close_below_after_entry": 773.0,
-  "time_stop": "15:00",
-  "confidence": 5
- },
+ "plan": null,
  "connectors": {
   "indmoney": null,
   "investsights": true
