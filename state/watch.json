@@ -1,8 +1,46 @@
 {
  "date": "2026-12-23",
- "verdict_id": "2026-12-23_1135",
- "live": [],
- "log": [],
+ "verdict_id": "2026-12-23_1241",
+ "live": [
+  {
+   "symbol": "TIPSMUSIC",
+   "vid": "2026-12-23_1241",
+   "plan": {
+    "symbol": "TIPSMUSIC",
+    "yahoo": "TIPSMUSIC.NS",
+    "name": "Tips Music",
+    "side": "long",
+    "entry_type": "now",
+    "zone_low": 775.7,
+    "zone_high": 778.8,
+    "entry": 777.25,
+    "max_entry": 778.8,
+    "trigger_close_above": 775.7,
+    "sl": 771.5,
+    "t1": 789.0,
+    "t2": 800.0,
+    "qty": 128,
+    "atr5": 2.33,
+    "deadline": "12:50",
+    "cancel_if_high_reaches": 789.5,
+    "cancel_if_close_below": 773.0,
+    "exit_if_close_below_after_entry": 773.0,
+    "time_stop": "15:00",
+    "confidence": 5,
+    "sector": "Media Entertainment & Publication",
+    "rules_v": "2026-11-16",
+    "start": "12:41",
+    "buy_at": "12:35"
+   },
+   "status": "in_zone",
+   "since": "12:41",
+   "paper_booked": 0,
+   "triggered": "12:35"
+  }
+ ],
+ "log": [
+  "12:35 TIPSMUSIC 777.25 VWAP \u20b9774.09 status in_zone"
+ ],
  "health": {
   "ready": true,
   "gap_09:32": true,
@@ -10,10 +48,10 @@
   "gap_10:35": true,
   "gap_11:34": true
  },
- "last_run": "12:32",
+ "last_run": "12:35",
  "taken": [],
- "trades": 0,
- "day_trades": 0,
+ "trades": 1,
+ "day_trades": 1,
  "nifty_id": "2026-12-23_1232",
  "open_slots": [
   "09:30"
@@ -22,7 +60,8 @@
   "10:30",
   "10:35",
   "11:30",
-  "12:30"
+  "12:30",
+  "12:35"
  ],
  "cues": [
   "pre"
@@ -36,5 +75,34 @@
  "scan_slot": "12:30",
  "last_fire": "12:30",
  "fired_at": "12:32",
- "verdicts": 2
+ "verdicts": 3,
+ "plans": [
+  {
+   "symbol": "TIPSMUSIC",
+   "yahoo": "TIPSMUSIC.NS",
+   "name": "Tips Music",
+   "side": "long",
+   "entry_type": "now",
+   "zone_low": 775.7,
+   "zone_high": 778.8,
+   "entry": 777.25,
+   "max_entry": 778.8,
+   "trigger_close_above": 775.7,
+   "sl": 771.5,
+   "t1": 789.0,
+   "t2": 800.0,
+   "qty": 128,
+   "atr5": 2.33,
+   "deadline": "12:50",
+   "cancel_if_high_reaches": 789.5,
+   "cancel_if_close_below": 773.0,
+   "exit_if_close_below_after_entry": 773.0,
+   "time_stop": "15:00",
+   "confidence": 5,
+   "sector": "Media Entertainment & Publication",
+   "rules_v": "2026-11-16",
+   "start": "12:41",
+   "buy_at": "12:35"
+  }
+ ]
 }
