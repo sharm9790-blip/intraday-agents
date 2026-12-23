@@ -2827,5 +2827,77 @@
    "trail": 0,
    "targets": 0
   }
+ },
+ {
+  "date": "2026-12-23",
+  "plans": [
+   {
+    "symbol": "TIPSMUSIC",
+    "start": "12:41",
+    "rules_v": "2026-11-16",
+    "sector": "Media Entertainment & Publication",
+    "entry": 777.25,
+    "qty": 128,
+    "sl": 771.5,
+    "t1": 789.0,
+    "t2": 800.0,
+    "close": 774.4,
+    "rules": {
+     "pnl": 0,
+     "steps": [
+      "closed below cancel level"
+     ]
+    },
+    "trail": {
+     "pnl": 0,
+     "steps": [
+      "closed below cancel level"
+     ]
+    },
+    "limit": {
+     "pnl": -855,
+     "steps": [
+      "12:45 filled",
+      "12:45 SL"
+     ]
+    },
+    "price_at_plan": 768.75,
+    "targets": {
+     "cash": 100000,
+     "qty": 128,
+     "half": 64,
+     "rest": 64,
+     "pf1": 752,
+     "pf2": 1456,
+     "total": 2208,
+     "t1_hit": false,
+     "t2_hit": false,
+     "entry_hit": true,
+     "high": 779.1
+    },
+    "market": {
+     "pnl": 234,
+     "steps": [
+      "bought 768.75",
+      "12:45 locked T1"
+     ]
+    },
+    "lock": {
+     "pnl": 234,
+     "steps": [
+      "bought 768.75",
+      "12:45 locked T1"
+     ]
+    }
+   }
+  ],
+  "totals": {
+   "rules": 0,
+   "limit": -855,
+   "market": 234,
+   "lock": 234,
+   "trail": 0,
+   "targets": 0
+  }
  }
 ]

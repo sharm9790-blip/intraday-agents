@@ -1,40 +1,6 @@
 {
  "date": "2026-12-23",
- "open": [
-  {
-   "symbol": "DIXON",
-   "yahoo": "DIXON.NS",
-   "price": 12234.0,
-   "sl": 12447.09,
-   "t1": 11914.36,
-   "t2": 11701.27,
-   "qty": 4,
-   "sector": "Consumer Durables",
-   "at": "10:32"
-  },
-  {
-   "symbol": "BLUESTARCO",
-   "yahoo": "BLUESTARCO.NS",
-   "price": 1672.2,
-   "sl": 1686.41,
-   "t1": 1650.88,
-   "t2": 1636.67,
-   "qty": 59,
-   "sector": "Consumer Durables",
-   "at": "10:32"
-  },
-  {
-   "symbol": "HAVELLS",
-   "yahoo": "HAVELLS.NS",
-   "price": 1025.4,
-   "sl": 1029.5,
-   "t1": 1019.25,
-   "t2": 1015.15,
-   "qty": 97,
-   "sector": "Consumer Durables",
-   "at": "11:32"
-  }
- ],
+ "open": [],
  "days": {
   "2026-11-16": [
    {
@@ -912,6 +878,60 @@
     "steps": [
      "12:40 sold short 2495.80",
      "13:25 SL"
+    ]
+   }
+  ],
+  "2026-12-23": [
+   {
+    "symbol": "DIXON",
+    "yahoo": "DIXON.NS",
+    "price": 12234.0,
+    "sl": 12447.09,
+    "t1": 11914.36,
+    "t2": 11701.27,
+    "qty": 4,
+    "sector": "Consumer Durables",
+    "at": "10:32",
+    "entry": 12262.0,
+    "pnl": -799,
+    "steps": [
+     "10:40 sold short 12262.00",
+     "12:20 SL"
+    ]
+   },
+   {
+    "symbol": "BLUESTARCO",
+    "yahoo": "BLUESTARCO.NS",
+    "price": 1672.2,
+    "sl": 1686.41,
+    "t1": 1650.88,
+    "t2": 1636.67,
+    "qty": 59,
+    "sector": "Consumer Durables",
+    "at": "10:32",
+    "entry": 1680.1,
+    "pnl": 2031,
+    "steps": [
+     "10:40 sold short 1680.10",
+     "12:00 T1",
+     "12:35 T2"
+    ]
+   },
+   {
+    "symbol": "HAVELLS",
+    "yahoo": "HAVELLS.NS",
+    "price": 1025.4,
+    "sl": 1029.5,
+    "t1": 1019.25,
+    "t2": 1015.15,
+    "qty": 97,
+    "sector": "Consumer Durables",
+    "at": "11:32",
+    "entry": 1024.3,
+    "pnl": -624,
+    "steps": [
+     "11:40 sold short 1024.30",
+     "12:35 SL"
     ]
    }
   ]
