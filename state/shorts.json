@@ -22,6 +22,17 @@
    "qty": 59,
    "sector": "Consumer Durables",
    "at": "10:32"
+  },
+  {
+   "symbol": "HAVELLS",
+   "yahoo": "HAVELLS.NS",
+   "price": 1025.4,
+   "sl": 1029.5,
+   "t1": 1019.25,
+   "t2": 1015.15,
+   "qty": 97,
+   "sector": "Consumer Durables",
+   "at": "11:32"
   }
  ],
  "days": {
