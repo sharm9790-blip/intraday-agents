@@ -10,6 +10,9 @@
   "INDUSINDBK": "11:38 +2.8% RSI 75 no-chase; flips on 5-min close >1028.5 on 1.5x volume",
   "ASTRAMICRO": "11:38 +3% no-chase, dip barred on weak day; flips on 5-min close >1865 on 1.5x volume",
   "RBLBANK": "12:35 dip barred on weak day, BUY NOW net R:R 0.7, PCR 0.56; flips on 5-min close >416.5 on 1.5x volume with banks above VWAP",
-  "SAILIFE": "12:35 vol 1.4x below 1.5x, BUY NOW net R:R 0.9, dip barred; flips on 5-min close >2259 on 1.5x volume"
+  "SAILIFE": "12:35 vol 1.4x below 1.5x, BUY NOW net R:R 0.9, dip barred; flips on 5-min close >2259 on 1.5x volume",
+  "HBLENGINE": "13:40 net R:R 0.69, T1 at day high, weak sector; flips on 5-min close >735 on 1.5x volume",
+  "CHEMPLASTS": "13:40 net R:R 0.62, T1 at day high, MACD negative; flips on 5-min close >356.6 on 1.5x volume",
+  "CMPDI": "13:40 net R:R 0.51, T1 at day high; flips on 5-min close >227 on 1.5x volume"
  }
 }
