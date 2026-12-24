@@ -1,13 +1,15 @@
-🌅 <b>PREMARKET WATCHLIST · 08:50</b>
+🌅 <b>PREMARKET WATCHLIST · 08:48</b>
 
-🌍 US Nasdaq -1.1% · Asia mixed
-🛢 Brent -3.2% · VIX 13.4
-📉 Nifty prev -1.0%, gap-down likely
+🌍 US Nasdaq +1.1% · Asia up
+🛢 Brent -2.9% · VIX 13.1
+📈 Nifty prev 25526 (+0.2%)
+Firm gap-up likely
 
 <b>No watchlist today</b>
-Momentum scan had no data
-(Yahoo blocked, file stale)
+Momentum file is stale (22 Dec)
+so no ranked candidates.
 
-💡 Weak cues, no candidates: wait for the 09:40 scan.
+💡 Good cues, but no levels:
+wait for the 09:40 scan.
 
 <i>Educational analysis from market data, not SEBI-registered investment advice. Intraday trading is high risk; you place and manage any order yourself.</i>

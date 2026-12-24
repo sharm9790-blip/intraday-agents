@@ -1,12 +1,12 @@
 {
- "date": "2026-12-23",
+ "date": "2026-12-24",
  "stage": "overnight",
- "id": "2026-12-23_0850",
+ "id": "2026-12-24_0848",
  "connectors": {
   "indmoney": null,
-  "investsights": null
+  "investsights": true
  },
- "cues": "US Nasdaq -1.1%, S&P -0.4%; Nikkei -1.8%, Kospi -1.5%, HSI +2.5%; Brent -3.2%; USD/INR 92.78; VIX 13.4; Nifty prev 25465 (-1.0%): weak/flat gap-down likely",
+ "cues": "US S&P +0.8%, Nasdaq +1.1%; Nikkei +0.5%, Kospi +0.8%, HSI +0.3%; Brent -2.9%; USD/INR 92.74; VIX 13.1; Nifty prev 25526 (+0.2%): firm gap-up likely",
  "events": [],
  "stocks": []
 }
