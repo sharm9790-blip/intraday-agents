@@ -1,14 +1,22 @@
-🧪 <b>PAPER</b> · Nifty day report
+🧪 <b>PAPER</b> · Nifty premarket
+🌍 GIFT Nifty: lower open
+Asia firmer · US Nasdaq −1.1%
+VIX 13.4 (22 Dec) · Brent −3%
+📅 No major event · 25 Dec shut
 
-<b>Today</b>
-<pre>No paper trades today
-(INDmoney offline at all
-debate runs)</pre>
+<pre>Level        Nifty
+Call wall    n/a
+Yday high    25,526
+Yday close   25,526
+Yday low     25,312
+Put floor    n/a</pre>
+⚠️ INDmoney offline: no option
+chain (walls, PCR, max pain)
 
-<b>Last 20 days</b> (after costs)
-Trades 1 · Win rate 100%
-Net ₹+1,435 · Profit factor n/a
-Not filled: 2
+💡 Bias: neutral, mild gap down
+Yday closed at its high; watch
+25,526 hold or 25,312 break.
+Pre-holiday: thin, choppy day.
+Wait for 09:30.
 
-💡 &lt;3 weeks: too early to judge
 <i>Paper trade for testing only, not SEBI-registered investment advice. Options trading is high risk.</i>
