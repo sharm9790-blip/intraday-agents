@@ -1,6 +1,29 @@
 {
- "date": "2026-12-23",
- "open": [],
+ "date": "2026-12-24",
+ "open": [
+  {
+   "symbol": "HINDUNILVR",
+   "yahoo": "HINDUNILVR.NS",
+   "price": 2131.5,
+   "sl": 2154.15,
+   "t1": 2097.52,
+   "t2": 2074.88,
+   "qty": 44,
+   "sector": "Fast Moving Consumer Goods",
+   "at": "10:32"
+  },
+  {
+   "symbol": "BHARTIARTL",
+   "yahoo": "BHARTIARTL.NS",
+   "price": 1940.2,
+   "sl": 1956.21,
+   "t1": 1916.18,
+   "t2": 1900.18,
+   "qty": 51,
+   "sector": "Telecommunication",
+   "at": "10:32"
+  }
+ ],
  "days": {
   "2026-11-16": [
    {
