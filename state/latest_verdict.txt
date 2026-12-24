@@ -1,23 +1,24 @@
 🔴 <b>NO TRADE</b>
-🕐 10:38 IST  ·  Confidence 8/10
+🕐 11:39 IST  ·  Confidence 5/10
 
 Weak day: Nifty -0.5%
-Only 28% stocks above VWAP
+Only 40% stocks above VWAP
+No dip plans on weak days
 
 <b>Rejected</b>
 <pre>Stock      LTP   Flips&gt;
-HOMEFIRST  928   938.5
-LICHSGFIN  554   557.5
-APTUS      165   167.2
-GLAND     3388   3396
-KSHINTL   1161   1175</pre>
+MUTHOOTFIN 2511  2533
+INDUSINDBK 1021  1028.5
+ASTRAMICRO 1856  1865
+GLAND      3418  3419
+RBLBANK     414  415.5</pre>
 
-• HOMEFIRST — dip plan, R:R 1.3
-• LICHSGFIN — call wall, R:R 0.8
-• APTUS — up 3%, no chase
-• GLAND — volume 0.9×
-• KSHINTL — T1 on 52w high
+• MUTHOOTFIN — best, but no breakout
+• INDUSINDBK — up 2.8%, RSI 75
+• ASTRAMICRO — up 3%, dip barred
+• GLAND — volume 1.2×
+• RBLBANK — R:R 1.0
 
-💡 Strength is thin; wait for Nifty above VWAP.
+Flips need 5-min close + 1.5× volume.
 
 <i>Educational analysis from market data, not SEBI-registered investment advice. Intraday trading is high risk; you place and manage any order yourself.</i>
