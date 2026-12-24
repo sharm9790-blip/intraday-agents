@@ -1,22 +1,15 @@
-🧪 <b>PAPER</b> · Nifty premarket
-🌍 GIFT Nifty: lower open
-Asia firmer · US Nasdaq −1.1%
-VIX 13.4 (22 Dec) · Brent −3%
-📅 No major event · 25 Dec shut
+🧪 <b>PAPER</b> · Nifty options
+⚪ <b>NO TRADE — 09:31 IST</b>
 
-<pre>Level        Nifty
-Call wall    n/a
-Yday high    25,526
-Yday close   25,526
-Yday low     25,312
-Put floor    n/a</pre>
-⚠️ INDmoney offline: no option
-chain (walls, PCR, max pain)
+⚠️ <b>INDmoney connector offline
+— reconnect</b>
 
-💡 Bias: neutral, mild gap down
-Yday closed at its high; watch
-25,526 hold or 25,312 break.
-Pre-holiday: thin, choppy day.
-Wait for 09:30.
+<b>Why not</b>
+• No live Nifty candles
+• No option chain (walls, PCR,
+  premiums) to price a trade
+• No open paper trades to settle
 
+📊 Paper record: 1 trade · +₹1,435
+🔎 Next check: next scheduled run
 <i>Paper trade for testing only, not SEBI-registered investment advice. Options trading is high risk.</i>
