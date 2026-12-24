@@ -22,6 +22,17 @@
    "qty": 51,
    "sector": "Telecommunication",
    "at": "10:32"
+  },
+  {
+   "symbol": "JUBLFOOD",
+   "yahoo": "JUBLFOOD.NS",
+   "price": 411.1,
+   "sl": 414.07,
+   "t1": 406.65,
+   "t2": 403.68,
+   "qty": 243,
+   "sector": "Consumer Services",
+   "at": "11:32"
   }
  ],
  "days": {

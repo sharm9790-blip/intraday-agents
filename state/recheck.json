@@ -1,19 +1,26 @@
 {
- "date": "2026-12-23",
+ "date": "2026-12-24",
  "symbols": {
-  "GRWRHITECH": {
-   "at": "12:05",
-   "rejected_at": "11:35",
-   "level": 7166.0,
+  "HOMEFIRST": {
+   "at": "11:10",
+   "rejected_at": "10:38",
+   "level": 938.5,
    "kind": "flip level",
-   "close": 7181.0
+   "close": 941.3
   },
-  "PWL": {
-   "at": "12:45",
-   "rejected_at": "12:41",
-   "level": 146.4,
+  "LICHSGFIN": {
+   "at": "10:40",
+   "rejected_at": "10:38",
+   "level": 557.5,
    "kind": "flip level",
-   "close": 147.42
+   "close": 560.75
+  },
+  "GLAND": {
+   "at": "11:25",
+   "rejected_at": "10:38",
+   "level": 3396.0,
+   "kind": "flip level",
+   "close": 3412.9
   }
  }
 }
