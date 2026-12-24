@@ -1,18 +1,10 @@
 {
- "date": "2026-12-23",
+ "date": "2026-12-24",
  "symbols": {
-  "COHANCE": "10:40 +4.9% chase, net R:R ~1.4, T1 = 52w/day high; flips on 5-min close >613 on 1.5x volume with T2>=628",
-  "SJVN": "10:40 +5.9% chase, net R:R ~1.4, MACD flat, faded from opening high; flips on 5-min close >68.75 on 1.5x volume with MACD positive",
-  "ESCORTS": "10:40 +4.6% chase, EMA9=VWAP, weak sector, conf 5; flips on 5-min close >2499 on 1.5x volume",
-  "LLOYDSME": "11:35 +4.9% chase, R:R ~0.7, MACD neg; flips on 5-min close >1601 with MACD positive on 3x volume",
-  "CGCL": "11:35 +4.1% chase, net R:R ~1.4, PDH caps; flips on 5-min close >223.5 with MACD positive",
-  "GRWRHITECH": "11:35 +4.0% R:R ~1:1; flips on 5-min close >7166 on 2.5x volume",
-  "ABDL": "11:35 +3.3% net R:R <1.5; flips on 5-min close >840 on 2x volume with T1>=860",
-  "BALAMINES": "11:35 net R:R ~1.1, vol 1.37x; flips on 5-min close >1735 on 2x volume",
-  "VAML": "11:35 RSI 76 pinned at highs; flips on 5-min close >353 held two candles",
-  "BLUESTONE": "12:41 NSE ASM listing unresolved, +3.7% no VWAP pullback; flips on 5-min close >765 on 1.5x volume with ASM cleared",
-  "PWL": "12:41 +3.9% 1.25% above VWAP, consumer services weak; flips on VWAP touch ~145.8 holding then green close >146.4, or 5-min close >148.8 on 1.5x volume",
-  "AMBUJACEM": "13:34 net R:R ~1.1, bounce off 52w low, last30 flat; flips on 5-min close >333.2 on 2x volume, above VWAP, before 14:15, T1>=339.5",
-  "LALITHAA": "13:34 net R:R ~1.17, surveillance unverified; flips on 5-min close >291.3 on 2x volume with T1>=296.5"
+  "HOMEFIRST": "10:38 dip plan on weak day, net R:R 1.3; flips on 5-min close >938.5 on 2x volume with Nifty above VWAP, T1>=955",
+  "LICHSGFIN": "10:38 net R:R 0.77, call wall 580, PCR 0.64; flips on 5-min close >557.5 held 2 candles with PCR>0.9",
+  "APTUS": "10:38 +3.1% no-chase, net R:R 1.3; flips on 5-min close >167.2 on 2x volume with Nifty above VWAP",
+  "GLAND": "10:38 volume 0.94x, net R:R 1.0; flips on 5-min close >3396 on 1.5x volume",
+  "KSHINTL": "10:38 net R:R 0.95, T1 on 52w high; flips on 5-min close >1175 on 2x volume with Nifty above VWAP"
  }
 }
