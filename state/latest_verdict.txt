@@ -1,23 +1,21 @@
 🔴 <b>NO TRADE</b>
-🕐 11:39 IST  ·  Confidence 5/10
+🕐 12:35 IST  ·  Confidence 0/10
 
-Weak day: Nifty -0.5%
-Only 40% stocks above VWAP
+Weak day: Nifty -0.6%
+Only 35% stocks above VWAP
 No dip plans on weak days
 
 <b>Rejected</b>
 <pre>Stock      LTP   Flips&gt;
-MUTHOOTFIN 2511  2533
-INDUSINDBK 1021  1028.5
-ASTRAMICRO 1856  1865
-GLAND      3418  3419
-RBLBANK     414  415.5</pre>
+RBLBANK     415  416.5
+SAILIFE    2244  2259
+HOMEFIRST   966  968
+APTUS       167  167.8</pre>
 
-• MUTHOOTFIN — best, but no breakout
-• INDUSINDBK — up 2.8%, RSI 75
-• ASTRAMICRO — up 3%, dip barred
-• GLAND — volume 1.2×
-• RBLBANK — R:R 1.0
+• RBLBANK — R:R 0.7, dip barred
+• SAILIFE — volume 1.4×, R:R 0.9
+• HOMEFIRST — up 6.6%, no news
+• APTUS — up 4.2%, MACD negative
 
 Flips need 5-min close + 1.5× volume.
 
