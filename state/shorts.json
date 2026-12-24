@@ -1,40 +1,6 @@
 {
  "date": "2026-12-24",
- "open": [
-  {
-   "symbol": "HINDUNILVR",
-   "yahoo": "HINDUNILVR.NS",
-   "price": 2131.5,
-   "sl": 2154.15,
-   "t1": 2097.52,
-   "t2": 2074.88,
-   "qty": 44,
-   "sector": "Fast Moving Consumer Goods",
-   "at": "10:32"
-  },
-  {
-   "symbol": "BHARTIARTL",
-   "yahoo": "BHARTIARTL.NS",
-   "price": 1940.2,
-   "sl": 1956.21,
-   "t1": 1916.18,
-   "t2": 1900.18,
-   "qty": 51,
-   "sector": "Telecommunication",
-   "at": "10:32"
-  },
-  {
-   "symbol": "JUBLFOOD",
-   "yahoo": "JUBLFOOD.NS",
-   "price": 411.1,
-   "sl": 414.07,
-   "t1": 406.65,
-   "t2": 403.68,
-   "qty": 243,
-   "sector": "Consumer Services",
-   "at": "11:32"
-  }
- ],
+ "open": [],
  "days": {
   "2026-11-16": [
    {
@@ -966,6 +932,59 @@
     "steps": [
      "11:40 sold short 1024.30",
      "12:35 SL"
+    ]
+   }
+  ],
+  "2026-12-24": [
+   {
+    "symbol": "HINDUNILVR",
+    "yahoo": "HINDUNILVR.NS",
+    "price": 2131.5,
+    "sl": 2154.15,
+    "t1": 2097.52,
+    "t2": 2074.88,
+    "qty": 44,
+    "sector": "Fast Moving Consumer Goods",
+    "at": "10:32",
+    "entry": 2140.9,
+    "pnl": 763,
+    "steps": [
+     "10:40 sold short 2140.90",
+     "15:00 time stop 2121.00"
+    ]
+   },
+   {
+    "symbol": "BHARTIARTL",
+    "yahoo": "BHARTIARTL.NS",
+    "price": 1940.2,
+    "sl": 1956.21,
+    "t1": 1916.18,
+    "t2": 1900.18,
+    "qty": 51,
+    "sector": "Telecommunication",
+    "at": "10:32",
+    "entry": 1939.5,
+    "pnl": 111,
+    "steps": [
+     "10:40 sold short 1939.50",
+     "15:00 time stop 1935.00"
+    ]
+   },
+   {
+    "symbol": "JUBLFOOD",
+    "yahoo": "JUBLFOOD.NS",
+    "price": 411.1,
+    "sl": 414.07,
+    "t1": 406.65,
+    "t2": 403.68,
+    "qty": 243,
+    "sector": "Consumer Services",
+    "at": "11:32",
+    "entry": 411.7,
+    "pnl": -696,
+    "steps": [
+     "11:40 sold short 411.70",
+     "13:20 SL"
     ]
    }
   ]
