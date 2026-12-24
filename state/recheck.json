@@ -1,6 +1,13 @@
 {
  "date": "2026-12-24",
  "symbols": {
+  "HOMEFIRST": {
+   "at": "13:05",
+   "rejected_at": "12:35",
+   "level": 968.0,
+   "kind": "flip level",
+   "close": 970.2
+  },
   "LICHSGFIN": {
    "at": "10:40",
    "rejected_at": "10:38",
