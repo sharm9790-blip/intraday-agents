@@ -14,13 +14,6 @@
    "level": 480.0,
    "kind": "flip level",
    "close": 481.45
-  },
-  "ENDURANCE": {
-   "at": "12:50",
-   "rejected_at": "12:45",
-   "level": 2965.9,
-   "kind": "day high",
-   "close": 2973.4
   }
  }
 }
