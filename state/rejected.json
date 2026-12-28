@@ -10,6 +10,9 @@
   "FILATEX": "11:35 +5% no-chase; flips on 5-min close >110.3",
   "GALAPREC": "11:35 +3.9% extended at 52w high; flips on 5-min close >1475",
   "SONACOMS": "11:35 +3.1% pinned between put floor and call wall, net R:R ~1.1; flips on 5-min close >1005",
-  "TENNIND": "11:35 +3.3% no-chase, weak last30; flips on 5-min close >480"
+  "TENNIND": "11:35 +3.3% no-chase, weak last30; flips on 5-min close >480",
+  "CMSINFO": "12:45 net R:R ~1.3, flat on VWAP, long downtrend; flips on 5-min close >210.05 on 2x volume with T1>=212",
+  "RENTOMOJO": "12:45 net R:R 0.3, RSI 72 at 52w high; flips on 5-min close >658 on 1.5x volume",
+  "ENDURANCE": "12:45 +3.5% no-chase, RSI 76; flips on VWAP pullback and bounce"
  }
 }
