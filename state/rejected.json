@@ -13,6 +13,9 @@
   "TENNIND": "11:35 +3.3% no-chase, weak last30; flips on 5-min close >480",
   "CMSINFO": "12:45 net R:R ~1.3, flat on VWAP, long downtrend; flips on 5-min close >210.05 on 2x volume with T1>=212",
   "RENTOMOJO": "12:45 net R:R 0.3, RSI 72 at 52w high; flips on 5-min close >658 on 1.5x volume",
-  "ENDURANCE": "12:45 +3.5% no-chase, RSI 76; flips on VWAP pullback and bounce"
+  "ENDURANCE": "13:40 +3.4% no-chase, MACD neg, net R:R ~1.0; flips on VWAP pullback bounce near 2940 with net R:R>=1.5",
+  "SHRIPISTON": "13:40 net R:R 1.4, ASM unchecked, thin; flips on fill <=4608 with T1 4650 net R:R>=1.5",
+  "DALBHARAT": "13:40 +3.4% no-chase, vol_x 1.4, net R:R 1.2; flips on VWAP ~1333 retest hold with 2x volume",
+  "GLAXO": "13:40 RSI 80, net R:R 1.3; flips on pullback to VWAP ~2767 with RSI<70"
  }
 }
