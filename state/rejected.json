@@ -1,10 +1,15 @@
 {
  "date": "2026-12-28",
  "symbols": {
-  "LUMAXTECH": "10:47 net R:R 1.2 to 52w high 2685, +3% no-chase, thin; flips on 5-min close >2690 held on retest, vol_x>=2",
+  "LUMAXTECH": "11:35 extended at 52w high, no live data; flips on 5-min close >2760 on 2x volume",
   "PAGEIND": "10:47 fresh 52w low bounce, net R:R 0.9, PCR 0.57; flips on 5-min close >29925 on 1.5x volume",
   "LTF": "10:47 RSI 80, net R:R 0.83, call writing; flips on 5-min close >269.9 after VWAP pullback with RSI<70",
-  "SHILPAMED": "10:47 +3.2% no-chase, healthcare weak, fading; flips on 5-min close >981 after VWAP 974 test, vol_x>=2",
-  "CARBORUNIV": "10:47 net R:R 0.89, flat, thin; flips on 5-min close >1034 on 2x volume"
+  "SHILPAMED": "11:35 +3.2% no-chase, net R:R ~1.0 to day high, thin non-F&O, MACD neg; flips on 5-min close >994 on 2x volume",
+  "CARBORUNIV": "10:47 net R:R 0.89, flat, thin; flips on 5-min close >1034 on 2x volume",
+  "DRREDDY": "11:35 net R:R 1.25, chase at day high, call wall 1400, expiry tomorrow; flips on 5-min close >1372 with vol_x>=2",
+  "FILATEX": "11:35 +5% no-chase; flips on 5-min close >110.3",
+  "GALAPREC": "11:35 +3.9% extended at 52w high; flips on 5-min close >1475",
+  "SONACOMS": "11:35 +3.1% pinned between put floor and call wall, net R:R ~1.1; flips on 5-min close >1005",
+  "TENNIND": "11:35 +3.3% no-chase, weak last30; flips on 5-min close >480"
  }
 }

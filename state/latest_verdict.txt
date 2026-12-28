@@ -1,25 +1,24 @@
-⚪ <b>NO TRADE — 10:47 IST</b>
+⚪ <b>NO TRADE — 11:35 IST</b>
 Confidence 8/10
 
-Choppy day: Nifty +0.1%
-Only 32% of stocks are up
-No sector leading
+Trend day: Nifty +0.4%
+But only 34% of stocks are up
 
 <b>Rejected</b>
 <pre>Stock       Flips&gt;
-LUMAXTECH    2690
-PAGEIND     29925
-LTF         269.9
-SHILPAMED     981
-CARBORUNIV   1034</pre>
+DRREDDY      1372
+SHILPAMED     994
+SONACOMS     1005
+FILATEX     110.3
+GALAPREC     1475
+TENNIND       480</pre>
 
-• LUMAXTECH — R:R 1.2, +3%
-• PAGEIND — R:R 0.9, 52w low
-• LTF — RSI 80, R:R 0.8
-• SHILPAMED — +3.2%, sector weak
-• CARBORUNIV — R:R 0.9, flat
+• DRREDDY — R:R 1.25, call wall
+• SHILPAMED — +3.2%, R:R ~1.0
+• LUMAXTECH — extended, no data
+• Others — up 3%+, no-chase
 
-💡 Strong names already ran; no clean dip
+💡 Best two ideas net R:R 1.0–1.25; wait for a dip or clean break
 
-🔎 Next scan: 11:30 IST
+🔎 Next scan: 12:30 IST
 <i>Analysis only, not advice. You place orders yourself.</i>
