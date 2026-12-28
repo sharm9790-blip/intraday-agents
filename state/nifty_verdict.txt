@@ -1,22 +1,12 @@
-🧪 <b>PAPER</b> · Nifty premarket
-🌍 Cues stale (24 Dec) · VIX 13.1
-📅 Event: India IIP (Nov) 10:30
-⏳ Weekly expiry tomorrow 29 Dec
+🧪 <b>PAPER</b> · Nifty options
+⚪ <b>NO TRADE — 09:32 IST</b>
 
-<pre>Level        Nifty
-24 Dec open  25,444
-24 Dec close 25,264
-23 Dec close 25,526</pre>
-⚠️ Chain walls, PCR, max pain,
-day high/low: n/a today
-(INDmoney needs reconnect)
+⚠️ INDmoney connector offline — reconnect
 
-<b>Bull</b>: Asia/US were up Thu;
-oversold bounce try at open
-<b>Bear</b>: −1% Thu, shut near
-lows; 1 day to expiry = decay
+<b>Why not</b>
+• No Nifty candles or option chain
+• Debate skipped: no live data
+• No open paper trades to settle
 
-💡 Bias: weak/neutral. Wait
-for 09:30 range, no early chase
-
+🔎 Next check: next scheduled run
 <i>Paper trade for testing only, not SEBI-registered investment advice. Options trading is high risk.</i>
