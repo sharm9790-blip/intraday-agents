@@ -1,26 +1,19 @@
 {
- "date": "2026-12-24",
+ "date": "2026-12-28",
  "symbols": {
-  "HOMEFIRST": {
-   "at": "13:05",
-   "rejected_at": "12:35",
-   "level": 968.0,
+  "LUMAXTECH": {
+   "at": "10:50",
+   "rejected_at": "10:47",
+   "level": 2690.0,
    "kind": "flip level",
-   "close": 970.2
+   "close": 2741.0
   },
-  "LICHSGFIN": {
-   "at": "10:40",
-   "rejected_at": "10:38",
-   "level": 557.5,
+  "SHILPAMED": {
+   "at": "11:00",
+   "rejected_at": "10:47",
+   "level": 981.0,
    "kind": "flip level",
-   "close": 560.75
-  },
-  "ASTRAMICRO": {
-   "at": "12:10",
-   "rejected_at": "11:38",
-   "level": 1865.0,
-   "kind": "flip level",
-   "close": 1875.2
+   "close": 983.65
   }
  }
 }
