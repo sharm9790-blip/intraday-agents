@@ -1,4 +1,19 @@
 {
  "date": "2026-12-28",
- "symbols": {}
+ "symbols": {
+  "GALAPREC": {
+   "at": "11:45",
+   "rejected_at": "11:35",
+   "level": 1475.0,
+   "kind": "flip level",
+   "close": 1493.0
+  },
+  "TENNIND": {
+   "at": "11:45",
+   "rejected_at": "11:35",
+   "level": 480.0,
+   "kind": "flip level",
+   "close": 481.45
+  }
+ }
 }
