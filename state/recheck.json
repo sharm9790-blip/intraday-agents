@@ -1,19 +1,4 @@
 {
  "date": "2026-12-28",
- "symbols": {
-  "LUMAXTECH": {
-   "at": "10:50",
-   "rejected_at": "10:47",
-   "level": 2690.0,
-   "kind": "flip level",
-   "close": 2741.0
-  },
-  "SHILPAMED": {
-   "at": "11:00",
-   "rejected_at": "10:47",
-   "level": 981.0,
-   "kind": "flip level",
-   "close": 983.65
-  }
- }
+ "symbols": {}
 }
