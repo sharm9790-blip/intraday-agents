@@ -3,7 +3,7 @@
  "sent": [
   "11:25"
  ],
- "settled": false,
+ "settled": true,
  "ratio": 1.0,
  "src": "fut",
  "days": {
@@ -250,6 +250,45 @@
     ],
     "closed": true,
     "risk_pts": 62
+   }
+  ],
+  "2026-12-28": [
+   {
+    "at": "11:25",
+    "side": 1,
+    "pct": 0.53,
+    "vol_x": 1.27,
+    "entry": 25410,
+    "sl": 25321.079,
+    "t1": 25543.381,
+    "t2": 25676.762,
+    "risk": 88.921,
+    "risk_pct": 0.35,
+    "r": -1.11,
+    "steps": [
+     "12:10 SL"
+    ],
+    "closed": true,
+    "risk_pts": 89
+   },
+   {
+    "at": "13:55",
+    "side": 1,
+    "pct": 0.28,
+    "vol_x": 1.25,
+    "entry": 25347.1,
+    "sl": 25321.753,
+    "t1": 25385.121,
+    "t2": 25423.141,
+    "risk": 25.347,
+    "risk_pct": 0.1,
+    "r": 0.9,
+    "steps": [
+     "14:50 T1",
+     "15:10 time exit"
+    ],
+    "closed": true,
+    "risk_pts": 25
    }
   ]
  }

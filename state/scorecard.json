@@ -2911,5 +2911,76 @@
    "trail": 0,
    "targets": 0
   }
+ },
+ {
+  "date": "2026-12-28",
+  "plans": [
+   {
+    "symbol": "INDHOTEL",
+    "start": "13:40",
+    "rules_v": "2026-11-16",
+    "sector": "Consumer Services",
+    "entry": 897.0,
+    "qty": 111,
+    "sl": 892.8,
+    "t1": 905.5,
+    "t2": 915.0,
+    "close": 900.25,
+    "rules": {
+     "pnl": 0,
+     "steps": [
+      "not triggered by 14:30"
+     ]
+    },
+    "trail": {
+     "pnl": 0,
+     "steps": [
+      "not triggered by 14:30"
+     ]
+    },
+    "limit": {
+     "pnl": 0,
+     "steps": [
+      "never filled"
+     ]
+    },
+    "price_at_plan": 898.7,
+    "targets": {
+     "cash": 100000,
+     "qty": 111,
+     "half": 55,
+     "rest": 56,
+     "pf1": 468,
+     "pf2": 1008,
+     "total": 1476,
+     "t1_hit": false,
+     "t2_hit": false,
+     "entry_hit": false,
+     "high": 901.0
+    },
+    "market": {
+     "pnl": -53,
+     "steps": [
+      "bought 898.70",
+      "15:00 time stop 899.30"
+     ]
+    },
+    "lock": {
+     "pnl": -53,
+     "steps": [
+      "bought 898.70",
+      "15:00 time stop 899.30"
+     ]
+    }
+   }
+  ],
+  "totals": {
+   "rules": 0,
+   "limit": 0,
+   "market": -53,
+   "lock": -53,
+   "trail": 0,
+   "targets": 0
+  }
  }
 ]
