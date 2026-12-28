@@ -1,18 +1,10 @@
 {
- "date": "2026-12-24",
+ "date": "2026-12-28",
  "symbols": {
-  "HOMEFIRST": "12:35 +6.6% no-chase, no catalyst, dip barred; flips on 5-min close >968 on 3x volume after VWAP bounce",
-  "LICHSGFIN": "10:38 net R:R 0.77, call wall 580, PCR 0.64; flips on 5-min close >557.5 held 2 candles with PCR>0.9",
-  "APTUS": "12:35 +4.2% no-chase, MACD negative; flips on 5-min close >167.8 on 1.5x volume",
-  "GLAND": "11:38 volume 1.17x, net R:R 1.4; flips on 5-min close >3419 on 1.5x volume",
-  "KSHINTL": "10:38 net R:R 0.95, T1 on 52w high; flips on 5-min close >1175 on 2x volume with Nifty above VWAP",
-  "MUTHOOTFIN": "11:38 weak day, no dip plans, conf 5/10; flips on 5-min close >2533 on 1.5x volume",
-  "INDUSINDBK": "11:38 +2.8% RSI 75 no-chase; flips on 5-min close >1028.5 on 1.5x volume",
-  "ASTRAMICRO": "11:38 +3% no-chase, dip barred on weak day; flips on 5-min close >1865 on 1.5x volume",
-  "RBLBANK": "12:35 dip barred on weak day, BUY NOW net R:R 0.7, PCR 0.56; flips on 5-min close >416.5 on 1.5x volume with banks above VWAP",
-  "SAILIFE": "12:35 vol 1.4x below 1.5x, BUY NOW net R:R 0.9, dip barred; flips on 5-min close >2259 on 1.5x volume",
-  "HBLENGINE": "13:40 net R:R 0.69, T1 at day high, weak sector; flips on 5-min close >735 on 1.5x volume",
-  "CHEMPLASTS": "13:40 net R:R 0.62, T1 at day high, MACD negative; flips on 5-min close >356.6 on 1.5x volume",
-  "CMPDI": "13:40 net R:R 0.51, T1 at day high; flips on 5-min close >227 on 1.5x volume"
+  "LUMAXTECH": "10:47 net R:R 1.2 to 52w high 2685, +3% no-chase, thin; flips on 5-min close >2690 held on retest, vol_x>=2",
+  "PAGEIND": "10:47 fresh 52w low bounce, net R:R 0.9, PCR 0.57; flips on 5-min close >29925 on 1.5x volume",
+  "LTF": "10:47 RSI 80, net R:R 0.83, call writing; flips on 5-min close >269.9 after VWAP pullback with RSI<70",
+  "SHILPAMED": "10:47 +3.2% no-chase, healthcare weak, fading; flips on 5-min close >981 after VWAP 974 test, vol_x>=2",
+  "CARBORUNIV": "10:47 net R:R 0.89, flat, thin; flips on 5-min close >1034 on 2x volume"
  }
 }
