@@ -1,6 +1,13 @@
 {
  "date": "2026-12-29",
  "symbols": {
+  "FRACTAL": {
+   "at": "13:00",
+   "rejected_at": "10:35",
+   "level": 846.0,
+   "kind": "flip level",
+   "close": 851.6
+  },
   "BAJAJHCARE": {
    "at": "11:40",
    "rejected_at": "11:40",
