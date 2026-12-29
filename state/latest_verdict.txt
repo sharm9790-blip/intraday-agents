@@ -1,17 +1,21 @@
 🔴 <b>NO TRADE</b>
-🕐 11:40 IST
+🕐 12:36 IST
 
-Choppy day, Nifty -0.25%,
-32% stocks above VWAP.
+Weak day, Nifty -0.59%,
+26% stocks above VWAP.
 
-<pre>Stock       Why not
-INDGN       net R:R 0.8
-BAJAJHCARE  +4%, R:R 0.5</pre>
+<pre>Stock      Why not
+JAINREC    R:R 1.4, dip
+SEDEMAC    +6.5%, R:R 1.45
+ENDURANCE  R:R 1.0, RSI 72
+NUVAMA     R:R 1.1</pre>
 
 <b>Flips on 5-min close above</b>
-• INDGN ₹732 (2x volume, needs net R:R 1.5)
-• BAJAJHCARE: pullback to VWAP ~₹501
+• JAINREC ₹312.2 (volume)
+• SEDEMAC ₹3870 (volume)
+• ENDURANCE ₹3087 (volume)
+• NUVAMA ₹1794 (2.5x volume)
 
-💡 0 wins in last 2 trades — sitting out until a clean breakout.
+💡 0 wins in last 2 trades — sitting out.
 
 <i>Educational analysis from market data, not SEBI-registered investment advice. Intraday trading is high risk; you place and manage any order yourself.</i>
