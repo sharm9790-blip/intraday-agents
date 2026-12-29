@@ -1,13 +1,22 @@
-🧪 <b>PAPER</b> · Nifty day report
+🧪 <b>PAPER</b> · Nifty premarket
+🌍 Asia/US cues stale (28 Dec)
+VIX 12.7 (24 Dec) · Brent $88
+📅 <b>Weekly expiry today</b>
+⚠️ INDmoney offline: no OI data
 
-<b>Today</b>
-No paper trades today
-(all runs: NO TRADE)
+<pre>Level        Nifty
+Call wall    n/a
+Yday high    25,391
+Yday close   25,352
+Yday low     25,164
+Put floor    n/a</pre>
+ATM 25300 straddle ₹154 (close)
+PCR / max pain: n/a
 
-<b>Last 20 days</b> (after costs)
-Trades 1 · Win rate 100%
-Net ₹+1,435 · Profit factor –
-Not filled: 2
+💡 Bias: neutral to mild up
+(closed near high, above 20-EMA)
 
-💡 &lt;3 weeks: too early to judge
+⛔ Expiry day: no paper trade
+Thin holiday-week volumes
+
 <i>Paper trade for testing only, not SEBI-registered investment advice. Options trading is high risk.</i>
