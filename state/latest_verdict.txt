@@ -1,49 +1,19 @@
-🟢 <b>GO — INDHOTEL</b>
-🕐 13:40 IST  ·  Confidence 5/10
+🔴 <b>NO TRADE</b>
+🕐 10:35 IST
 
-📥 Buy  <b>₹897</b>  (max ₹897.5)
-⏳ <b>Wait for dip</b>
-🛑 Stop loss  <b>₹892.8</b>
-🎯 Target 1  <b>₹905.5</b>  (sell half)
-🎯 Target 2  <b>₹915</b>
-📦 Qty  <b>111</b> shares
+Choppy day, Nifty flat,
+42% stocks above VWAP.
 
-📝 <b>Draft order</b> (you place it)
-⏳ <b>Don't place the buy yet</b>
-Wait for 🔔 BUY TRIGGER (green
-5-min close back above 896)
-Then: Qty <code>111</code> · Limit <code>897.5</code>
-SL-M trigger  <code>892.8</code>
-Sell half  <code>55</code> @ <code>905.5</code>
-📲 INDmoney: search <code>INDHOTEL</code>
+<pre>Stock    Why not
+AMAGI    ORB high faded
+PGIL     R:R 1.49, MACD neg
+FRACTAL  R:R 0.9</pre>
 
-<b>✅ Buy only if</b>
-• Dips to ₹896–897.5
-• Holds VWAP ~₹895
-• Green 5-min close above ₹896
+<b>Flips on 5-min close above</b>
+• AMAGI ₹602.5 (2x volume)
+• PGIL ₹1,818
+• FRACTAL ₹846
 
-<b>❌ Cancel if</b>
-• Not triggered by 14:30
-• Hits ₹905.5 before the dip
-• 5-min close below ₹892.8
+💡 0 wins in last 2 trades — sitting out until a breakout confirms.
 
-<b>💰 Risk vs reward</b>
-Max loss ≈ ₹550
-Profit ≈ ₹900 (T1) · ₹1,950 (T2)
-Reward 1.6× the risk
-
-<b>Why this stock</b>
-• +2.4%, above VWAP, EMAs stacked
-• Beats flat sector
-• Expiry tomorrow, PCR low: be careful
-
-<b>Skipped</b>
-• ENDURANCE — +3.4%, R:R 1.0
-• SHRIPISTON — R:R 1.4
-• DALBHARAT — +3.4%, R:R 1.2
-• GLAXO — RSI 80
-
-💡 Choppy day, thin edge: small size.
-
-📡 Watcher checks every 5 min
 <i>Educational analysis from market data, not SEBI-registered investment advice. Intraday trading is high risk; you place and manage any order yourself.</i>

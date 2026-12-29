@@ -1,21 +1,8 @@
 {
- "date": "2026-12-28",
+ "date": "2026-12-29",
  "symbols": {
-  "LUMAXTECH": "11:35 extended at 52w high, no live data; flips on 5-min close >2760 on 2x volume",
-  "PAGEIND": "10:47 fresh 52w low bounce, net R:R 0.9, PCR 0.57; flips on 5-min close >29925 on 1.5x volume",
-  "LTF": "10:47 RSI 80, net R:R 0.83, call writing; flips on 5-min close >269.9 after VWAP pullback with RSI<70",
-  "SHILPAMED": "11:35 +3.2% no-chase, net R:R ~1.0 to day high, thin non-F&O, MACD neg; flips on 5-min close >994 on 2x volume",
-  "CARBORUNIV": "10:47 net R:R 0.89, flat, thin; flips on 5-min close >1034 on 2x volume",
-  "DRREDDY": "11:35 net R:R 1.25, chase at day high, call wall 1400, expiry tomorrow; flips on 5-min close >1372 with vol_x>=2",
-  "FILATEX": "11:35 +5% no-chase; flips on 5-min close >110.3",
-  "GALAPREC": "11:35 +3.9% extended at 52w high; flips on 5-min close >1475",
-  "SONACOMS": "11:35 +3.1% pinned between put floor and call wall, net R:R ~1.1; flips on 5-min close >1005",
-  "TENNIND": "11:35 +3.3% no-chase, weak last30; flips on 5-min close >480",
-  "CMSINFO": "12:45 net R:R ~1.3, flat on VWAP, long downtrend; flips on 5-min close >210.05 on 2x volume with T1>=212",
-  "RENTOMOJO": "12:45 net R:R 0.3, RSI 72 at 52w high; flips on 5-min close >658 on 1.5x volume",
-  "ENDURANCE": "13:40 +3.4% no-chase, MACD neg, net R:R ~1.0; flips on VWAP pullback bounce near 2940 with net R:R>=1.5",
-  "SHRIPISTON": "13:40 net R:R 1.4, ASM unchecked, thin; flips on fill <=4608 with T1 4650 net R:R>=1.5",
-  "DALBHARAT": "13:40 +3.4% no-chase, vol_x 1.4, net R:R 1.2; flips on VWAP ~1333 retest hold with 2x volume",
-  "GLAXO": "13:40 RSI 80, net R:R 1.3; flips on pullback to VWAP ~2767 with RSI<70"
+  "AMAGI": "10:35 ORB high faded, thin SL, no catalyst; flips on 5-min close >602.5 on 1.5x volume",
+  "PGIL": "10:35 +5% no-chase, net R:R 1.49, MACD neg, no catalyst; flips on 5-min close >1818",
+  "FRACTAL": "10:35 net R:R 0.88, SL 2.7x ATR; flips on 5-min close >846"
  }
 }
