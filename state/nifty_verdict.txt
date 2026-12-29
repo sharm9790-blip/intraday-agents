@@ -1,5 +1,5 @@
 🧪 <b>PAPER</b> · Nifty options
-⚪ <b>NO TRADE — 12:31 IST</b>
+⚪ <b>NO TRADE — 13:31 IST</b>
 
 ⚠️ <b>INDmoney connector offline — reconnect</b>
 No spot candles or option chain this run
@@ -9,5 +9,5 @@ No spot candles or option chain this run
 • No pending/open paper trades to settle
 
 📊 Paper record: 1 closed trade · +₹1,435
-🔎 Next check: 13:31 IST
+🔎 Next check: day report ~15:05 IST
 <i>Paper trade for testing only, not SEBI-registered investment advice. Options trading is high risk.</i>
