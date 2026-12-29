@@ -3,6 +3,8 @@
  "symbols": {
   "AMAGI": "10:35 ORB high faded, thin SL, no catalyst; flips on 5-min close >602.5 on 1.5x volume",
   "PGIL": "10:35 +5% no-chase, net R:R 1.49, MACD neg, no catalyst; flips on 5-min close >1818",
-  "FRACTAL": "10:35 net R:R 0.88, SL 2.7x ATR; flips on 5-min close >846"
+  "FRACTAL": "10:35 net R:R 0.88, SL 2.7x ATR; flips on 5-min close >846",
+  "INDGN": "11:40 net R:R 0.8 to T1, 52w-high breakout in choppy tape, no catalyst; flips on 5-min close >732 on 2x volume with a wider T1 (net R:R>=1.5)",
+  "BAJAJHCARE": "11:40 +4% no-chase, net R:R 0.5, MACD neg; flips on pullback to VWAP ~501 and green close"
  }
 }

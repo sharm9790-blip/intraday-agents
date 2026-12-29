@@ -1,19 +1,17 @@
 🔴 <b>NO TRADE</b>
-🕐 10:35 IST
+🕐 11:40 IST
 
-Choppy day, Nifty flat,
-42% stocks above VWAP.
+Choppy day, Nifty -0.25%,
+32% stocks above VWAP.
 
-<pre>Stock    Why not
-AMAGI    ORB high faded
-PGIL     R:R 1.49, MACD neg
-FRACTAL  R:R 0.9</pre>
+<pre>Stock       Why not
+INDGN       net R:R 0.8
+BAJAJHCARE  +4%, R:R 0.5</pre>
 
 <b>Flips on 5-min close above</b>
-• AMAGI ₹602.5 (2x volume)
-• PGIL ₹1,818
-• FRACTAL ₹846
+• INDGN ₹732 (2x volume, needs net R:R 1.5)
+• BAJAJHCARE: pullback to VWAP ~₹501
 
-💡 0 wins in last 2 trades — sitting out until a breakout confirms.
+💡 0 wins in last 2 trades — sitting out until a clean breakout.
 
 <i>Educational analysis from market data, not SEBI-registered investment advice. Intraday trading is high risk; you place and manage any order yourself.</i>
