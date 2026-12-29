@@ -1,19 +1,12 @@
 {
- "date": "2026-12-28",
+ "date": "2026-12-29",
  "symbols": {
-  "GALAPREC": {
-   "at": "11:45",
-   "rejected_at": "11:35",
-   "level": 1475.0,
-   "kind": "flip level",
-   "close": 1493.0
-  },
-  "TENNIND": {
-   "at": "11:45",
-   "rejected_at": "11:35",
-   "level": 480.0,
-   "kind": "flip level",
-   "close": 481.45
+  "BAJAJHCARE": {
+   "at": "11:40",
+   "rejected_at": "11:40",
+   "level": 509.9,
+   "kind": "day high",
+   "close": 512.9
   }
  }
 }

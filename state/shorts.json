@@ -22,6 +22,17 @@
    "qty": 679,
    "sector": "Financial Services",
    "at": "11:32"
+  },
+  {
+   "symbol": "HAL",
+   "yahoo": "HAL.NS",
+   "price": 5434.5,
+   "sl": 5456.94,
+   "t1": 5400.84,
+   "t2": 5378.4,
+   "qty": 18,
+   "sector": "Capital Goods",
+   "at": "12:32"
   }
  ],
  "days": {
