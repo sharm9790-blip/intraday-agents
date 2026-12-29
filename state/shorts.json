@@ -1,6 +1,29 @@
 {
- "date": "2026-12-24",
- "open": [],
+ "date": "2026-12-29",
+ "open": [
+  {
+   "symbol": "BEL",
+   "yahoo": "BEL.NS",
+   "price": 401.15,
+   "sl": 404.86,
+   "t1": 395.58,
+   "t2": 391.87,
+   "qty": 249,
+   "sector": "Capital Goods",
+   "at": "11:32"
+  },
+  {
+   "symbol": "BANDHANBNK",
+   "yahoo": "BANDHANBNK.NS",
+   "price": 147.15,
+   "sl": 148.28,
+   "t1": 145.46,
+   "t2": 144.33,
+   "qty": 679,
+   "sector": "Financial Services",
+   "at": "11:32"
+  }
+ ],
  "days": {
   "2026-11-16": [
    {
