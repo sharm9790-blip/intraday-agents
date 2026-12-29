@@ -1,15 +1,13 @@
 🌅 <b>PREMARKET WATCHLIST · 08:50</b>
 
-🌍 US Nasdaq +0.6% · Asia down
-🛢 Brent -3.0% · VIX 13.1
-📉 Nifty prev 25280 (-0.96%)
-Soft / flat open likely
+🌍 US slightly down · Asia up 1-1.5%
+🛢 Brent -1.4% · VIX 12.9
 
-<b>No watchlist today</b>
-Momentum file is stale (22 Dec),
-so no ranked candidates.
-Data: IST 10:30 IIP data today.
+⚠️ <b>No watchlist today.</b>
+The overnight momentum scan had no
+data (Yahoo blocked in the cloud), so
+no stock was checked. Nothing to
+buy at 09:20 from the premarket list.
 
-💡 Wait for the 09:40 scan.
-
-<i>Educational analysis from market data, not SEBI-registered investment advice. Intraday trading is high risk; you place and manage any order yourself.</i>
+The normal scan runs from 09:40.
+<i>Analysis only, not advice. You place orders yourself.</i>
