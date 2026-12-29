@@ -1,40 +1,6 @@
 {
  "date": "2026-12-29",
- "open": [
-  {
-   "symbol": "BEL",
-   "yahoo": "BEL.NS",
-   "price": 401.15,
-   "sl": 404.86,
-   "t1": 395.58,
-   "t2": 391.87,
-   "qty": 249,
-   "sector": "Capital Goods",
-   "at": "11:32"
-  },
-  {
-   "symbol": "BANDHANBNK",
-   "yahoo": "BANDHANBNK.NS",
-   "price": 147.15,
-   "sl": 148.28,
-   "t1": 145.46,
-   "t2": 144.33,
-   "qty": 679,
-   "sector": "Financial Services",
-   "at": "11:32"
-  },
-  {
-   "symbol": "HAL",
-   "yahoo": "HAL.NS",
-   "price": 5434.5,
-   "sl": 5456.94,
-   "t1": 5400.84,
-   "t2": 5378.4,
-   "qty": 18,
-   "sector": "Capital Goods",
-   "at": "12:32"
-  }
- ],
+ "open": [],
  "days": {
   "2026-11-16": [
    {
@@ -1019,6 +985,60 @@
     "steps": [
      "11:40 sold short 411.70",
      "13:20 SL"
+    ]
+   }
+  ],
+  "2026-12-29": [
+   {
+    "symbol": "BEL",
+    "yahoo": "BEL.NS",
+    "price": 401.15,
+    "sl": 404.86,
+    "t1": 395.58,
+    "t2": 391.87,
+    "qty": 249,
+    "sector": "Capital Goods",
+    "at": "11:32",
+    "entry": 401.55,
+    "pnl": 639,
+    "steps": [
+     "11:40 sold short 401.55",
+     "15:00 time stop 398.50"
+    ]
+   },
+   {
+    "symbol": "BANDHANBNK",
+    "yahoo": "BANDHANBNK.NS",
+    "price": 147.15,
+    "sl": 148.28,
+    "t1": 145.46,
+    "t2": 144.33,
+    "qty": 679,
+    "sector": "Financial Services",
+    "at": "11:32",
+    "entry": 147.25,
+    "pnl": 1480,
+    "steps": [
+     "11:40 sold short 147.25",
+     "12:40 T1",
+     "14:30 T2"
+    ]
+   },
+   {
+    "symbol": "HAL",
+    "yahoo": "HAL.NS",
+    "price": 5434.5,
+    "sl": 5456.94,
+    "t1": 5400.84,
+    "t2": 5378.4,
+    "qty": 18,
+    "sector": "Capital Goods",
+    "at": "12:32",
+    "entry": 5446.0,
+    "pnl": -315,
+    "steps": [
+     "12:40 sold short 5446.00",
+     "12:55 SL"
     ]
    }
   ]
