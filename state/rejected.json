@@ -5,10 +5,12 @@
   "PGIL": "10:35 +5% no-chase, net R:R 1.49, MACD neg, no catalyst; flips on 5-min close >1818",
   "FRACTAL": "10:35 net R:R 0.88, SL 2.7x ATR; flips on 5-min close >846",
   "INDGN": "11:40 net R:R 0.8 to T1, 52w-high breakout in choppy tape, no catalyst; flips on 5-min close >732 on 2x volume with a wider T1 (net R:R>=1.5)",
-  "BAJAJHCARE": "11:40 +4% no-chase, net R:R 0.5, MACD neg; flips on pullback to VWAP ~501 and green close",
+  "BAJAJHCARE": "13:45 +8.8% no-chase, dip barred on weak day, MACD neg; flips on 5-min close >533.8 on 1.5x volume",
   "JAINREC": "12:36 net R:R 1.4, dip plan barred on weak day; flips on 5-min close >312.2 on 1.5x volume",
   "SEDEMAC": "12:36 +6.5% no-chase, MACD neg, net R:R 1.45; flips on 5-min close >3870 on volume",
   "ENDURANCE": "12:36 net R:R 1.0, RSI 72; flips on 5-min close >3087 on volume",
-  "NUVAMA": "12:36 net R:R 1.1, tight SL; flips on 5-min close >1794 on 2.5x volume"
+  "NUVAMA": "12:36 net R:R 1.1, tight SL; flips on 5-min close >1794 on 2.5x volume",
+  "HUDCO": "13:45 +6.1% no-chase, net R:R 1.2, MACD flat, no catalyst; flips on 5-min close >156.05 on 2x volume",
+  "TATACAP": "13:45 true R:R 0.68 at 345.9 trigger; flips on 5-min close >346.1 on volume with T1 349.1"
  }
 }

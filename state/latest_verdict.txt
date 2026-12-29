@@ -1,20 +1,18 @@
 🔴 <b>NO TRADE</b>
-🕐 12:36 IST
+🕐 13:45 IST
 
-Weak day, Nifty -0.59%,
-26% stocks above VWAP.
+Weak day, Nifty -0.61%,
+27% stocks above VWAP.
 
 <pre>Stock      Why not
-JAINREC    R:R 1.4, dip
-SEDEMAC    +6.5%, R:R 1.45
-ENDURANCE  R:R 1.0, RSI 72
-NUVAMA     R:R 1.1</pre>
+HUDCO      +6.1%, R:R 1.2
+TATACAP    R:R 0.7
+BAJAJHCARE +8.8%, dip barred</pre>
 
 <b>Flips on 5-min close above</b>
-• JAINREC ₹312.2 (volume)
-• SEDEMAC ₹3870 (volume)
-• ENDURANCE ₹3087 (volume)
-• NUVAMA ₹1794 (2.5x volume)
+• HUDCO ₹156.05 (2x volume)
+• TATACAP ₹346.1 (volume)
+• BAJAJHCARE ₹533.8 (1.5x volume)
 
 💡 0 wins in last 2 trades — sitting out.
 
