@@ -1,9 +1,7 @@
 {
- "date": "2026-12-28",
- "sent": [
-  "11:25"
- ],
- "settled": true,
+ "date": "2026-12-29",
+ "sent": [],
+ "settled": false,
  "ratio": 1.0,
  "src": "fut",
  "days": {
