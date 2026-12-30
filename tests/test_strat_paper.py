@@ -10,6 +10,7 @@ sys.path.insert(0, os.path.join(os.path.dirname(__file__), "..", "watcher"))
 import nse_ids  # noqa: E402
 import strat_paper as sp  # noqa: E402
 import watch  # noqa: E402
+import mytrade  # noqa: E402
 
 sys.path.insert(0, os.path.join(os.path.dirname(__file__), "..", "scripts"))
 import tradetron_push as tp  # noqa: E402
@@ -303,6 +304,49 @@ class TestDay(unittest.TestCase):
             clock.now.return_value = dt.datetime(2026, 12, 22, 10, 40, tzinfo=IST)
             watch.main(d)
             self.assertIn("Paper trade messages may be late", tg.call_args[0][0])
+
+
+class TestMenu(unittest.TestCase):
+    NOW = dt.datetime(2026, 12, 22, 11, 0, tzinfo=IST)
+
+    def ask(self, doc, text, now=None):
+        with tempfile.TemporaryDirectory() as d:
+            watch.save(os.path.join(d, "strat_paper.json"), doc)
+            return mytrade.options_reply(d, text, now or self.NOW)
+
+    def test_every_command_answers(self):
+        day = TestDay()
+        res, live = day.run_day(), day.run_day(upto=660)
+        tt = {"straddle": res["straddle"], "options": res["options"]}
+        now = {"start": DAY, "pending": [DAY], "days": {}, "live": {"date": DAY, "at": "11:00", "seen": [],
+               "errors": {}, "res": {k: live[k] for k in sp.OURS}}}
+        done = {"start": DAY, "pending": [], "days": {DAY: {**res, "tradetron": tt}}, "live": now["live"]}
+        empty = {"date": DAY, "at": "11:00", "seen": [], "res": {}, "errors": {"straddle": "x"}}
+        for doc in ({}, now, done, {"start": DAY, "pending": [DAY], "days": {}, "live": empty}):
+            for c, _ in mytrade.OPT_COMMANDS:
+                r = self.ask(doc, "/" + c)
+                self.assertTrue(20 < len(r) < 4000, (c, r))
+                self.assertNotIn("didn't get", r)
+        self.assertIn("Now", self.ask(now, "/today@sharmi_intraday_bot"))
+        self.assertIn("11:00", self.ask(now, "/today"))
+        self.assertIn("Close", self.ask(done, "/today"))
+        self.assertIn("22/12", self.ask(done, "days"))
+        self.assertIn("1 day", self.ask(done, "/total"))
+        self.assertIn("could not be read", self.ask({"live": empty}, "/today"))
+        self.assertIn("switched off", self.ask(done, "BOUGHT SBIN 100"))
+        # next morning, before the first live result: yesterday's card
+        self.assertIn(DAY, self.ask(done, "/today", dt.datetime(2026, 12, 23, 9, 0, tzinfo=IST)))
+
+    def test_menu_is_sent_once_and_strangers_get_nothing(self):
+        up = [{"update_id": 5, "message": {"chat": {"id": 1}, "text": "/help"}},
+              {"update_id": 6, "message": {"chat": {"id": 99}, "text": "/today"}}]
+        with tempfile.TemporaryDirectory() as d, mock.patch.dict(os.environ, {"TELEGRAM_CHAT_ID": "1", "DRY_RUN": ""}), \
+                mock.patch.object(watch, "telegram") as send, mock.patch.object(mytrade, "tg", return_value=True) as tg, \
+                mock.patch.object(mytrade, "get_updates", side_effect=[up, []]):
+            mytrade.main(d), mytrade.main(d)
+            self.assertEqual([c.kwargs["to"] for c in send.call_args_list], ["1"])
+            self.assertEqual(tg.call_count, 1)
+            self.assertEqual(watch.load(os.path.join(d, "mytrades.json"), {})["offset"], 7)
 
 
 class TestTradetron(unittest.TestCase):
