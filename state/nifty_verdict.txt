@@ -1,13 +1,18 @@
-🧪 <b>PAPER</b> · Nifty day report
+🧪 <b>PAPER</b> · Nifty premarket
+🌍 Cues stale (28 Dec) · VIX ~12.9
+📅 No big event · M3 data 11:30
+⚠️ INDmoney offline: no OI walls
 
-<b>Today</b>
-No paper trades today
-(all runs: NO TRADE)
+<pre>Level        Nifty
+Yday high    25,429
+Week ATM     25,400
+5-Jan fwd    25,288
+Yday close   25,223
+Yday low     25,142</pre>
+📉 Yday −0.66% · FII +1,298cr
+🎲 25,400 straddle ₹330 (±1.3%)
 
-<b>Last 20 days</b> (after costs)
-Trades 1 · Win rate 100%
-Net ₹+1,435 · Profit factor –
-Not filled: 2
+💡 Bias: mild down, below hourly
+20-EMA 25,291. Wait for 09:30
 
-💡 &lt;3 weeks: too early to judge
 <i>Paper trade for testing only, not SEBI-registered investment advice. Options trading is high risk.</i>
