@@ -1,9 +1,169 @@
 {
  "start": "2026-12-30",
- "pending": [
-  "2026-12-30"
- ],
- "days": {},
+ "pending": [],
+ "days": {
+  "2026-12-30": {
+   "expiry": "2027-01-05",
+   "straddle": {
+    "fills": [
+     {
+      "m": 560,
+      "name": "NO20270105C25400",
+      "qty": -65,
+      "price": 188.15,
+      "why": "in",
+      "kind": "straddle"
+     },
+     {
+      "m": 560,
+      "name": "NO20270105P25400",
+      "qty": -65,
+      "price": 117.6,
+      "why": "in",
+      "kind": "straddle"
+     },
+     {
+      "m": 805,
+      "name": "NO20270105C25400",
+      "qty": 65,
+      "price": 62.95,
+      "why": "SL",
+      "kind": "straddle"
+     },
+     {
+      "m": 805,
+      "name": "NO20270105P25400",
+      "qty": 65,
+      "price": 332.05,
+      "why": "SL",
+      "kind": "straddle"
+     }
+    ],
+    "close": -5801,
+    "open": false,
+    "net": -5935,
+    "max": 536,
+    "min": -5801,
+    "max_at": "10:55",
+    "min_at": "13:25"
+   },
+   "straddle_new": {
+    "fills": [
+     {
+      "m": 585,
+      "name": "NO20270105C25450",
+      "qty": -65,
+      "price": 205.8,
+      "why": "in",
+      "kind": "straddle"
+     },
+     {
+      "m": 585,
+      "name": "NO20270105P25450",
+      "qty": -65,
+      "price": 107.95,
+      "why": "in",
+      "kind": "straddle"
+     },
+     {
+      "m": 790,
+      "name": "NO20270105C25450",
+      "qty": 65,
+      "price": 57.05,
+      "why": "SL",
+      "kind": "straddle"
+     },
+     {
+      "m": 790,
+      "name": "NO20270105P25450",
+      "qty": 65,
+      "price": 336.45,
+      "why": "SL",
+      "kind": "straddle"
+     }
+    ],
+    "close": -5184,
+    "open": false,
+    "net": -5318,
+    "max": 1245,
+    "min": -5184,
+    "max_at": "10:55",
+    "min_at": "13:10"
+   },
+   "options": {
+    "fills": [],
+    "close": 0,
+    "open": false,
+    "net": 0,
+    "max": 0,
+    "min": 0,
+    "live": true
+   },
+   "options_new": {
+    "fills": [],
+    "close": 0,
+    "open": false,
+    "net": 0,
+    "max": 0,
+    "min": 0,
+    "live": true
+   },
+   "errors": {},
+   "tradetron": {
+    "straddle": {
+     "fills": [
+      {
+       "m": 560,
+       "name": "NO20270105P25400",
+       "qty": -65,
+       "price": 117.95,
+       "why": "",
+       "kind": ""
+      },
+      {
+       "m": 560,
+       "name": "NO20270105C25400",
+       "qty": -65,
+       "price": 188.0,
+       "why": "",
+       "kind": ""
+      },
+      {
+       "m": 794,
+       "name": "NO20270105P25400",
+       "qty": 65,
+       "price": 317.4,
+       "why": "",
+       "kind": ""
+      },
+      {
+       "m": 794,
+       "name": "NO20270105C25400",
+       "qty": 65,
+       "price": 65.3,
+       "why": "",
+       "kind": ""
+      }
+     ],
+     "close": -4989,
+     "open": false,
+     "net": -5122,
+     "max": 549,
+     "min": -4989,
+     "max_at": "10:55",
+     "min_at": "13:14"
+    },
+    "options": {
+     "fills": [],
+     "close": 0,
+     "open": false,
+     "net": 0,
+     "max": 0,
+     "min": 0
+    }
+   }
+  }
+ },
  "errors": {},
  "live": {
   "date": "2026-12-30",
@@ -127,5 +287,8 @@
    }
   }
  },
- "cards": {}
+ "cards": {
+  "2026-12-30": "full"
+ },
+ "tried": "2026-12-30 15:20"
 }
