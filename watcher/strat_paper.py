@@ -503,8 +503,9 @@ def full(day):
     return all(_res(day, k, x) for k in GROUPS for _, x in ROWS)
 
 
-def lines(doc, today):
-    """The day's card: 6 P&Ls with close, highest and lowest, then the totals so far."""
+def lines(doc, today, live=False):
+    """The day's card: 6 P&Ls with close, highest and lowest, then the totals so far.
+    live: asked for during the day (/today), so the first column is the P&L now."""
     import tables as T
     day = doc.get("days", {}).get(today, {})
     out = ["Paper test, not a signal. No real orders.", ""]
@@ -517,19 +518,79 @@ def lines(doc, today):
                 notes += [f"• {name}: {d}" for d in deals(r["fills"])] or [f"• {name}: no trade"]
                 if r.get("limit_at"):
                     notes.append(f"• {name}: ₹{DAY_LIMIT:,} day limit hit at {r['limit_at']}")
-        out += [f"<b>{title}</b>", T.table(["", "Close", "Max", "Min"], rows), *notes, ""]
+        out += [f"<b>{title}</b>", T.table(["", "Now" if live else "Close", "Max", "Min"], rows), *notes, ""]
     days = [d for d in sorted(doc.get("days", {})) if d <= today and full(doc["days"][d])]
     if days:
-        tot = lambda k, x: T.num(sum(_res(doc["days"][d], k, x)["net"] for d in days))
-        out += [f"<b>Total after costs</b> · {len(days)} day{'s' if len(days) > 1 else ''}",
-                T.table(["", "Straddle", "Options"], [[n, tot("straddle", x), tot("options", x)] for n, x in ROWS])]
-    if not full(day):
+        out += total_lines(doc, days)
+    if live:
+        if not all(_res(day, k, "tt") for k in GROUPS):
+            out.append("⏳ Tradetron's results are read at about 15:25.")
+        bad = (doc.get("live") or {}).get("errors")
+        if bad and not all(day.get(k) for k in OURS):
+            out.append("⚠️ Some option prices could not be read, so our results are missing or late.")
+    elif not full(day):
         miss = [w for w, bad in (("Tradetron's results", not all(_res(day, k, "tt") for k in GROUPS)),
                                  ("our option prices", not all(day.get(k) for k in OURS))) if bad]
         out.append(f"⏳ Waiting for {' and '.join(miss)}. This card is sent again when they arrive.")
     out.append("<i>Close, max and min are before costs, as on Tradetron's screen. Max and min are read "
                "every 5 minutes. Totals count only days with all six results.</i>")
     return out
+
+
+def total_lines(doc, days):
+    import tables as T
+    tot = lambda k, x: T.num(sum(_res(doc["days"][d], k, x)["net"] for d in days))
+    return [f"<b>Total after costs</b> · {len(days)} day{'s' if len(days) > 1 else ''}",
+            T.table(["", "Straddle", "Options"], [[n, tot("straddle", x), tot("options", x)] for n, x in ROWS])]
+
+
+# ---------- the bot's menu (mytrade.py answers messages with these) ----------
+def snapshot(doc, today):
+    """(doc with today's live results filled in, day to show, live?). Before the first live
+    result of a day the last finished day is shown."""
+    days = {d: dict(r) for d, r in doc.get("days", {}).items()}
+    live = doc.get("live") or {}
+    if live.get("date") == today and "straddle" not in days.get(today, {}):
+        days[today] = {**live.get("res", {}), **days.get(today, {})}
+        return {**doc, "days": days}, today, True
+    return {**doc, "days": days}, max(days, default=None), False
+
+
+def trade_lines(doc, day):
+    out = []
+    for key, title in GROUPS.items():
+        out.append(f"<b>{title}</b>")
+        for name, x in ROWS:
+            r = _res(doc["days"].get(day, {}), key, x)
+            d = deals(r["fills"]) if r else ["waiting for data"]
+            out += [f"• {name}: {s}" for s in d or ["no trade"]]
+        out.append("")
+    return out[:-1]
+
+
+def day_lines(doc, n=10):
+    """Close of the last n days, day by day, per strategy (before costs)."""
+    import tables as T
+    days = [d for d in sorted(doc.get("days", {})) if any(_res(doc["days"][d], k, x) for k in GROUPS for _, x in ROWS)][-n:]
+    out = []
+    for key, title in GROUPS.items():
+        cell = lambda d, x: T.num(_res(doc["days"][d], key, x)["close"]) if _res(doc["days"][d], key, x) else "wait"
+        out += [f"<b>{title}</b>", T.table(["Day", "Tradet.", "Copy", "New"],
+                                           [[f"{d[8:]}/{d[5:7]}"] + [cell(d, x) for _, x in ROWS] for d in days]), ""]
+    return out + ["<i>P&amp;L at the close, before costs.</i>"] if days else ["No finished day yet."]
+
+
+def rule_lines():
+    return ["<b>Short straddle</b> · 1 lot, weekly Nifty",
+            "• Tradetron / our copy: sell the CE and PE nearest the price at 09:20. Out when the two "
+            "together cost 25% more, or at 15:10.",
+            f"• New rules: start at {hm(START_NEW)}; once the premium has fallen {round((1 - TO_COST) * 100)}%, the stop moves to cost.",
+            "", f"<b>Options merged</b> · {LOTS_OPTIONS} lots, buys only",
+            "• Tradetron / our copy: buy a CE or PE on the trend-pullback or quiet-day breakout signal. "
+            "At most 2 trades a day, out by 15:10.",
+            f"• New rules: same signals, strike {ITM} points in the money, no EMA exit, everything sold "
+            f"when the day is down ₹{DAY_LIMIT:,}.",
+            "", "The new rules are a test on paper, not a proven improvement."]
 
 
 def live_lines(res, seen):

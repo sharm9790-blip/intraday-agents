@@ -730,18 +730,93 @@ def needed(state_dir):
         return False
 
 
+OPT_COMMANDS = [  # the "/" menu while only the option strategies run
+    ("today", "Today's 6 results: now or close, max, min"),
+    ("trades", "Today's paper entries and exits"),
+    ("days", "Day by day: Tradetron, our copy, new rules"),
+    ("total", "Totals so far, after costs"),
+    ("rules", "What each strategy does"),
+    ("status", "Is everything running?"),
+    ("help", "All commands"),
+]
+OPT_HELP = "\n".join(["🤖 <b>Options paper trades</b>  (tap / or Menu)", "",
+                      *[f"/{c} — {w.esc(d)}" for c, d in OPT_COMMANDS], "",
+                      "Stock scans and My Trade are switched off.",
+                      "Paper only: I never place orders."])
+
+
+def options_reply(state_dir, text, now):
+    """Answer to one message in options-only mode."""
+    import strat_paper as sp
+    cmd = re.sub(r"@\w+$", "", (text.split() or [""])[0].lstrip("/").lower())
+    cmd = {"score": "today", "plan": "today", "mytrades": "trades", "totals": "total"}.get(cmd, cmd)
+    today = f"{now:%Y-%m-%d}"
+    raw = w.load(os.path.join(state_dir, "strat_paper.json"), {})
+    doc, day, live = sp.snapshot(raw, today)
+    at = f"{day} · {doc['live'].get('at', '')}" if live else day
+    if cmd in ("today", "trades") and not day:
+        return "No results yet. The first come on the next market day after 09:25."
+    if cmd == "today":
+        return w.card("🧪", f"OPTIONS PAPER RESULT · {at}", ["", *sp.lines(doc, day, live)], footer=False)
+    if cmd == "trades":
+        return w.card("📄", f"PAPER TRADES · {at}", ["No real orders.", "", *sp.trade_lines(doc, day)], footer=False)
+    if cmd == "days":
+        return w.card("📅", "DAY BY DAY", ["", *sp.day_lines(raw)], footer=False)
+    if cmd == "total":
+        done = [d for d in sorted(raw.get("days", {})) if sp.full(raw["days"][d])]
+        return w.card("📊", "TOTALS SO FAR", ["", *(sp.total_lines(raw, done) if done else [
+            "No day with all 6 results yet."])], footer=False)
+    if cmd == "rules":
+        return w.card("📘", "THE STRATEGIES", ["", *sp.rule_lines()], footer=False)
+    if cmd == "status":
+        wd = w.load(os.path.join(state_dir, "watch.json"), {})
+        tt = w.load(os.path.join(state_dir, "tradetron.json"), {}).get("days", {})
+        seen = wd.get("last_run") if wd.get("date") == today else None
+        lv = doc.get("live") or {}
+        ok = lv.get("date") == today
+        return w.card("🩺", f"STATUS · {now:%H:%M}", ["",
+            "🏖 Market holiday today" if wd.get("date") == today and wd.get("holiday") else
+            f"{'✅' if seen else '⚪️'} Last check: {seen or 'none today'}",
+            "⚪️ Option prices: not read yet today" if not ok else
+            "⚠️ Option prices: some missing" if lv.get("errors") else "✅ Option prices: OK",
+            f"{'✅' if tt else '⚪️'} Tradetron read up to: {max(tt, default='not yet')}",
+            *([f"⏳ Waiting to finish: {', '.join(raw['pending'])}"] if raw.get("pending") else [])], footer=False)
+    if cmd in ("help", "start", "commands", "menu"):
+        return OPT_HELP
+    if cmd in ("bought", "buy", "sold", "sell", "risk", "pause", "resume"):
+        return "That was for the stock system, which is switched off.\n\n" + OPT_HELP
+    return "🤔 I didn't get that.\n\n" + OPT_HELP
+
+
+def set_menu(st, commands):
+    menu = json.dumps([{"command": c, "description": d} for c, d in commands])
+    sig = str(sum(map(ord, menu)) % 1000003) + f":{len(commands)}"   # changes with any edit
+    if st.get("menu") != sig and not os.environ.get("DRY_RUN"):
+        if tg("setMyCommands", {"commands": menu}):
+            st["menu"] = sig
+            print("menu updated")
+
+
 def options_only(state_dir, st, ok):
-    """Stock tracking is off (watch.OPTIONS_ONLY): answer any message once with that."""
-    chats = set()
-    for u in get_updates(st["offset"]):
+    """Stock tracking is off (watch.OPTIONS_ONLY): answer messages from the options menu."""
+    now = datetime.now(w.IST)
+    try:
+        updates = get_updates(st["offset"])
+    except Exception as e:
+        print("getUpdates failed", e)
+        updates = []
+    for u in updates:
         st["offset"] = u["update_id"] + 1
         msg = u.get("message") or {}
-        if str(msg.get("chat", {}).get("id", "")) in ok and msg.get("text"):
-            chats.add(str(msg["chat"]["id"]))
-    for c in chats:
-        w.telegram("Only the option strategies run now, as paper trades.\n"
-                   "Stock scans and My Trade tracking are switched off.\n"
-                   "You get each paper entry and exit here, and the 6 results after the close.", to=c)
+        chat = str(msg.get("chat", {}).get("id", ""))
+        if chat not in ok or not msg.get("text"):
+            continue  # only the configured chats can give commands
+        try:
+            w.telegram(options_reply(state_dir, msg["text"], now), to=chat)
+        except Exception as e:
+            print("command failed", msg["text"][:40], repr(e))
+            w.telegram("⚠️ Couldn't process that. Try again or send /help.", to=chat)
+    set_menu(st, OPT_COMMANDS)
     w.save(os.path.join(state_dir, "mytrades.json"), st)
 
 
@@ -776,11 +851,7 @@ def main(state_dir):
             print("command failed", text[:40], e)
             w.telegram("⚠️ Couldn't process that. Try again or send HELP.", to=chat)
     apply_ind(st, state_dir, today, now)
-    menu = json.dumps([{"command": c, "description": d} for c, d in BOT_COMMANDS])
-    sig = str(sum(map(ord, menu)) % 1000003) + f":{len(BOT_COMMANDS)}"   # changes with any edit
-    if st.get("menu") != sig and not os.environ.get("DRY_RUN"):
-        if tg("setMyCommands", {"commands": menu}):
-            st["menu"] = sig
+    set_menu(st, BOT_COMMANDS)
     if w.hhmm("09:15") <= now.hour * 60 + now.minute <= w.hhmm("15:30"):
         track(st, now)
     if now.hour * 60 + now.minute >= w.hhmm("15:45") and not st["summary_sent"] \

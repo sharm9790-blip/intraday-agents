@@ -1402,6 +1402,7 @@ def strat_live(state_dir, today, now, doc):
                 esc(next(iter(errors.values()))[:120]), "The day's result is still worked out after the close."],
                 footer=False))
     live["at"] = f"{now:%H:%M}"
+    live["res"] = {k: res[k] for k in strat_paper.OURS if k in res}      # for the bot's /today
     live["errors"] = {k: str(v)[:120] for k, v in errors.items()}     # to see why, without the job's log
     return out
 
