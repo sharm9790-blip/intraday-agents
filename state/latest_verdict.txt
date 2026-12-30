@@ -1,20 +1,21 @@
 🔴 <b>NO TRADE</b>
-🕐 11:40 IST
+🕐 12:35 IST
 
-Choppy tape, Nifty +0.12%,
-only 10% stocks above VWAP.
+Choppy tape, Nifty -0.11%,
+only 13% stocks above VWAP.
 
 <pre>Stock       Why not
-PRESTIGE    dip barred, wall 1700
-CPPLUS      LTASM flag, R:R 1.4
-ITCHOTELS   R:R 1.2, 52wk cap
-MFSL        R:R 1.25, flat</pre>
+IPCALAB     no breakout, R:R 1.1
+GLAND       R:R 0.9, dip barred
+CPPLUS      LTASM flag, R:R 1.3
+LENSKART    R:R 1.0, RSI 72
+ACMESOLAR   R:R 1.1, weak sector</pre>
 
 <b>Flips on 5-min close above</b>
-• PRESTIGE ₹1700 (1.5x volume)
-• CPPLUS ₹4520 (2x volume)
-• ITCHOTELS ₹203.5 (2x volume)
-• MFSL ₹1453 (1.5x volume)
+• IPCALAB ₹1859 (1.5x volume)
+• GLAND ₹3400 (1.5x volume)
+• CPPLUS ₹4555 (flag cleared)
+• AETHER ₹2200 (MACD positive)
 
 💡 Weak breadth: dip plans barred.
 
