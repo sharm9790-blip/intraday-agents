@@ -2,15 +2,15 @@ name: intraday-watcher
 
 on:
   schedule:
-    # Backup only: GitHub delays scheduled runs a lot. The 5-min cadence comes from an
-    # external pinger (cron-job.org) calling workflow_dispatch, Mon–Fri 08:40–15:30 IST
-    # (from 08:40 so the premarket runs fire at ~08:45 and ~09:08).
+    # Backup only: GitHub starts scheduled runs hours late. The day normally starts with the
+    # morning starter routine (a push of state/start.json at ~09:08 IST); the job then keeps
+    # itself going until 15:55 (scripts/live_loop.sh).
     - cron: "*/30 3-10 * * 1-5"
   workflow_dispatch:
-  # A new verdict from the cloud debate goes out at once, not at the next 5-min run.
+  # The morning start, and Tradetron's results after the close.
   push:
     branches: [claude/intraday-state]
-    paths: [state/plan.json, state/premarket.json, state/nifty_plan.json]
+    paths: [state/start.json, state/tradetron.json]
 
 permissions:
   contents: write
@@ -23,7 +23,7 @@ concurrency:
 jobs:
   watch:
     runs-on: ubuntu-latest
-    timeout-minutes: 5
+    timeout-minutes: 120
     steps:
       - uses: actions/checkout@v4
       - name: Check out state branch
@@ -41,48 +41,15 @@ jobs:
         continue-on-error: true
         timeout-minutes: 2
         run: python3 watcher/nse_ids.py statebr/state
-      - name: Refresh liquid-stock universe (weekly, for the code scanner)
-        if: steps.state.outputs.ok == 'true' && github.event_name != 'push'
-        continue-on-error: true
-        timeout-minutes: 2
-        run: python3 watcher/scan.py --refresh statebr/state
-      - name: Run watcher
+      - name: Run watcher (every 5 min in market hours)
         if: steps.state.outputs.ok == 'true'
         env:
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
           TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
-          CLAUDE_FIRE_URL: ${{ secrets.CLAUDE_FIRE_URL }}
-          CLAUDE_FIRE_TOKEN: ${{ secrets.CLAUDE_FIRE_TOKEN }}
-          WORKER_URL: ${{ secrets.WORKER_URL }}    # optional: INDmoney 5-min candles via the worker
-          WORKER_KEY: ${{ secrets.WORKER_KEY }}    # (without them the watcher uses Yahoo, as before)
-        run: python3 watcher/watch.py statebr/state
-      - name: Save watcher state
-        if: steps.state.outputs.ok == 'true'
-        run: |
-          cd statebr
-          git config user.name "intraday-watcher"
-          git config user.email "watcher@users.noreply.github.com"
-          if [ -n "$(git status --porcelain state/)" ]; then
-            # every file the watcher writes (watch, scorecard, paper, weekly, recheck…):
-            # leaving one out makes the rebase below refuse and the save is lost
-            git add state/
-            git commit -m "watch $(TZ=Asia/Kolkata date +%H:%M)"
-            ok=""
-            for i in 1 2 3; do
-              git pull --rebase origin claude/intraday-state && git push origin HEAD:claude/intraday-state && ok=1 && break
-              sleep 3
-            done
-            [ -n "$ok" ] || { echo "::error::could not save watcher state"; exit 1; }
-          fi
-      - name: Start My Trade tracker if needed
-        if: steps.state.outputs.ok == 'true'
-        env:
-          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
-          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+          WORKER_URL: ${{ secrets.WORKER_URL }}    # INDmoney 5-min candles via the worker
+          WORKER_KEY: ${{ secrets.WORKER_KEY }}
           GH_TOKEN: ${{ github.token }}
         run: |
-          if (cd watcher && python3 mytrade.py --needed ../statebr/state); then
-            gh workflow run mytrade.yml --ref main && echo "started my-trade"
-          else
-            echo "no open trade or new message"
-          fi
+          git -C statebr config user.name "intraday-watcher"
+          git -C statebr config user.email "watcher@users.noreply.github.com"
+          bash scripts/live_loop.sh "$PWD/statebr"

@@ -44,7 +44,7 @@ def connectors(doc, today, flags, send):
             send(f"✅ <b>{name} back</b> — the cloud run can use it again.")
 
 
-def check(now, watch, plan_doc, holidays, send):
+def check(now, watch, plan_doc, holidays, send, options_only=False):
     """Mutates watch (flags), calls send(text) for each alert."""
     mins = now.hour * 60 + now.minute
     today = now.strftime("%Y-%m-%d")
@@ -58,11 +58,13 @@ def check(now, watch, plan_doc, holidays, send):
         key = "gap_" + last
         if key not in flags:
             flags[key] = True
-            send(f"⚠️ <b>WATCHER GAP</b>\nNo check between {last} and {now:%H:%M} IST.\n"
-                 "Price alerts may have been late.\n👉 Check the cron-job.org job is enabled.")
+            send(f"⚠️ <b>WATCHER GAP</b>\nNo check between {last} and {now:%H:%M} IST.\n" +
+                 ("Paper trade messages may be late; the day's result is not affected.\n"
+                  "👉 Check GitHub Actions (watch.yml)." if options_only else
+                  "Price alerts may have been late.\n👉 Check the cron-job.org job is enabled."))
     watch["last_run"] = now.strftime("%H:%M")
 
-    if market and event == "schedule" and "pinger" not in flags:
+    if market and event == "schedule" and not options_only and "pinger" not in flags:
         flags["pinger"] = True
         send("⚠️ <b>PINGER?</b>\nThis check was started by GitHub's 30-min backup,\n"
              "not by your cron-job.org pinger.\n👉 Check the job's History on cron-job.org.")
@@ -75,6 +77,9 @@ def check(now, watch, plan_doc, holidays, send):
                  ("✅" if fire_ok else "❌") + " Cloud scan trigger",
                  "🌅 Premarket list 08:45 · pre-open 09:08",
                  "🔎 Scans 09:45, then every 15 min"]
+        if options_only:
+            lines = lines[:2] + ["✅ Options paper trades running", "📄 Entries and exits as they happen",
+                                 "🧪 6 results after 15:20", "Stock scans are switched off."]
         if now.month == 12 and not any(h.startswith(str(now.year + 1)) for h in holidays):
             lines.append(f"⚠️ Add {now.year + 1} NSE holidays (watch.py)")
         send("\n".join(lines))

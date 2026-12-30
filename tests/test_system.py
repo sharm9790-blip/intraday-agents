@@ -64,6 +64,7 @@ class Base(unittest.TestCase):
         self.sent = []
         self._tg = w.telegram
         w.telegram = lambda text, to=None: self.sent.append((to, text))
+        w.OPTIONS_ONLY = False          # these tests cover the stock system, now switched off
         news.check = lambda *a, **k: {"level": "none", "flagged": [], "count": 0}
         w.stock_name = lambda s: "Tata Steel"
         self.rows = []
@@ -92,6 +93,7 @@ class Base(unittest.TestCase):
         w.candles = fake_candles
 
     def tearDown(self):
+        w.OPTIONS_ONLY = True
         w.telegram = self._tg
         scan.load_universe = self._uni
         import ind
