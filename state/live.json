@@ -10,11 +10,11 @@
   "straddle_new": "started after the entry time"
  },
  "last": {
-  "NIFTYFUT": 25217.8
+  "NIFTYFUT": 25217.2
  },
  "ok_at": {},
  "slot": 905,
  "seen": [],
- "done": false,
- "look": 905
+ "done": true,
+ "look": 910
 }
