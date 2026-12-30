@@ -22,6 +22,17 @@
    "qty": 434,
    "sector": "Metals & Mining",
    "at": "10:32"
+  },
+  {
+   "symbol": "DIVISLAB",
+   "yahoo": "DIVISLAB.NS",
+   "price": 13106.0,
+   "sl": 13169.48,
+   "t1": 13010.78,
+   "t2": 12947.3,
+   "qty": 7,
+   "sector": "Healthcare",
+   "at": "11:32"
   }
  ],
  "days": {
