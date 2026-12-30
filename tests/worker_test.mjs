@@ -1,7 +1,7 @@
 // Offline test of the worker's pure logic. Run on macOS without Node:
 //   /System/Library/Frameworks/JavaScriptCore.framework/Versions/Current/Helpers/jsc -m tests/worker_test.mjs
 import { decide, watchList, istNow, base32, indCodes, indParse, posSnapshot, openBuys,
-  openSells, deadMan, candleParse, quoteParse, chainTrim, expiryGuess } from "../cloudflare/worker.js";
+  openSells, deadMan, candleParse, quoteParse, chainTrim, expiryGuess, idsFresh } from "../cloudflare/worker.js";
 
 let fails = 0;
 const ok = (c, msg) => { if (!c) { fails++; print("FAIL " + msg); } };
@@ -109,6 +109,10 @@ ok(deadMan({ date: "2026-11-06", last_run: "15:25" }, t11).key.endsWith(":none")
 ok(deadMan({}, istNow(Date.UTC(2026, 10, 9, 3, 50))) === null, "dead-man before 09:25");
 
 // candles: seconds and ms timestamps, sorted, unknown codes skipped
+const T0 = 1e12, map = { ids: { SBIN: 3045 }, at: T0 - 600000, exp: T0 + 1 };
+ok(idsFresh(map, ["SBIN"], T0) && !idsFresh(map, ["NO20270105C25400"], T0), "id map read again for a new contract");
+ok(idsFresh({ ...map, at: T0 - 60000 }, ["NEWCO"], T0), "but not more than every 5 min");
+ok(!idsFresh({ ...map, exp: T0 }, ["SBIN"], T0) && !idsFresh({}, [], T0), "id map expires");
 const cp = candleParse({ success: true, data: { NSE_1: { candles: [
   { ts: 1762660800000, o: 2, h: 3, l: 1, c: 2.5, v: 9 }, { ts: 1762660500, o: 1, h: 2, l: 1, c: 2, v: 5 }] },
   NSE_9: { candles: [{ ts: 1, o: 1, h: 1, l: 1, c: 1, v: 1 }] } } }, { NSE_1: "SBIN" });
