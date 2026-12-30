@@ -5,6 +5,10 @@
   "ANANDRATHI": "10:38 +3% no-chase, net R:R 1.07; flips on 5-min close >2590 on volume",
   "FLUOROCHEM": "10:38 +4.7% no-chase, SL < 0.7 ATR5, unexplained; flips on 5-min close >5534 after VWAP bounce",
   "AETHER": "10:38 +3.9% no-chase, net R:R 0.95; flips on 5-min close >2180 on volume",
-  "CRAFTSMAN": "10:38 +3.6% no-chase, net R:R 0.76, thin volume; flips on 5-min close >14150 on volume"
+  "CRAFTSMAN": "10:38 +3.6% no-chase, net R:R 0.76, thin volume; flips on 5-min close >14150 on volume",
+  "PRESTIGE": "11:40 dip barred on weak day, call wall 1700, MACD neg; flips on 5-min close >1700 on 1.5x volume",
+  "CPPLUS": "11:40 LTASM flag, thin, net R:R 1.38; flips on 5-min close >4520 on 2x volume, flag cleared",
+  "ITCHOTELS": "11:40 net R:R 1.2, 52wk high cap; flips on 5-min close >203.5 on 2x volume",
+  "MFSL": "11:40 net R:R 1.25, flat at VWAP; flips on 5-min close >1453 on 1.5x volume"
  }
 }
