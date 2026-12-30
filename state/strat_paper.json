@@ -9,10 +9,28 @@
   "date": "2026-12-30",
   "seen": [],
   "warned": true,
-  "at": "14:25",
+  "at": "14:28",
   "errors": {
    "straddle": "no candles for 2027-01-05 25400 CE",
    "straddle_new": "no candles for 2027-01-05 25450 CE"
+  },
+  "res": {
+   "options": {
+    "fills": [],
+    "close": 0,
+    "open": false,
+    "net": 0,
+    "max": 0,
+    "min": 0
+   },
+   "options_new": {
+    "fills": [],
+    "close": 0,
+    "open": false,
+    "net": 0,
+    "max": 0,
+    "min": 0
+   }
   }
  },
  "cards": {}
