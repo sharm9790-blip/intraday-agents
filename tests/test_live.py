@@ -209,7 +209,7 @@ class TestJoin(unittest.TestCase):
                 mock.patch.object(live.w, "ind_window", return_value={}), mock.patch.object(live.w, "telegram", sent.append):
             p = os.path.join(d, "live.json")
             live.write(p, s.e.st)
-            watch.save(os.path.join(d, "ids.json"), {})
+            watch.save(os.path.join(d, "ids.json"), {"opt_expiries": ["2026-12-29"]})
             live.main(p, os.path.join(d, "ids.json"), os.path.join(d, "flag"))
             self.assertTrue(os.path.exists(os.path.join(d, "flag")))
             self.assertTrue(watch.load(p, {})["done"])

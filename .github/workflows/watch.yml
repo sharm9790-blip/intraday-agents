@@ -4,9 +4,14 @@ on:
   schedule:
     # Backup only: GitHub starts scheduled runs hours late. The day normally starts with the
     # morning starter routine (a push of state/start.json at ~09:08 IST); the job then keeps
-    # itself going until 15:55 (scripts/live_loop.sh).
+    # itself going until 15:55, with one handover to a second job (scripts/live_loop.sh).
     - cron: "*/30 3-10 * * 1-5"
   workflow_dispatch:
+    inputs:
+      takeover:
+        description: "Set by the running job only: its id, for the handover"
+        required: false
+        default: ""
   # The morning start, and Tradetron's results after the close.
   push:
     branches: [claude/intraday-state]
@@ -17,13 +22,13 @@ permissions:
   actions: write
 
 concurrency:
-  group: intraday-watcher
+  group: intraday-watcher${{ inputs.takeover && '-next' || '' }}     # the second job starts beside the first
   cancel-in-progress: false
 
 jobs:
   watch:
     runs-on: ubuntu-latest
-    timeout-minutes: 355
+    timeout-minutes: 360
     steps:
       - uses: actions/checkout@v4
       - name: Check out state branch
@@ -49,6 +54,7 @@ jobs:
           WORKER_URL: ${{ secrets.WORKER_URL }}    # INDmoney 5-min candles via the worker
           WORKER_KEY: ${{ secrets.WORKER_KEY }}
           GH_TOKEN: ${{ github.token }}
+          TAKEOVER: ${{ inputs.takeover }}
         run: |
           git -C statebr config user.name "intraday-watcher"
           git -C statebr config user.email "watcher@users.noreply.github.com"
