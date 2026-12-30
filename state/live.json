@@ -1,0 +1,20 @@
+{
+ "date": "2026-12-30",
+ "expiry": "2027-01-05",
+ "lot": 65,
+ "pos": {},
+ "fills": {},
+ "stats": {},
+ "bad": {
+  "straddle": "started after the entry time",
+  "straddle_new": "started after the entry time"
+ },
+ "last": {
+  "NIFTYFUT": 25255
+ },
+ "ok_at": {},
+ "slot": 885,
+ "seen": [],
+ "done": false,
+ "look": 885
+}

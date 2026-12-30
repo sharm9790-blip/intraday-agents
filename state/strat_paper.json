@@ -18,7 +18,7 @@
    "straddle_new:straddle:NO20270105P25450:True:1"
   ],
   "warned": true,
-  "at": "14:43",
+  "at": "14:45",
   "errors": {},
   "res": {
    "straddle": {
@@ -113,7 +113,8 @@
     "open": false,
     "net": 0,
     "max": 0,
-    "min": 0
+    "min": 0,
+    "live": true
    },
    "options_new": {
     "fills": [],
@@ -121,7 +122,8 @@
     "open": false,
     "net": 0,
     "max": 0,
-    "min": 0
+    "min": 0,
+    "live": true
    }
   }
  },
