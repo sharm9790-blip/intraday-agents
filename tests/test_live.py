@@ -216,6 +216,32 @@ class TestJoin(unittest.TestCase):
         self.assertEqual(len(sent), 1)
         self.assertIn("15:10:0", sent[0])
 
+    def test_handover_message(self):
+        s = Sim()
+        s.go("09:15", "14:28")
+        before, sent, clock = s.e.st["look_s"], [], [at("14:28:02")]
+
+        class Clock(dt.datetime):
+            @classmethod
+            def now(cls, tz=None):
+                return clock[0]
+        text = live.handover_card(s.e.st, before, clock[0])
+        self.assertIn("2 seconds", text)
+        self.assertIn("24950 CE + 24950 PE", text)
+        self.assertIn("longer than planned", live.handover_card(s.e.st, before - 60, clock[0]))
+        self.assertIn("No open paper trades", live.handover_card(Sim().e.st, None, clock[0]))
+        with tempfile.TemporaryDirectory() as d, mock.patch.object(live, "datetime", Clock), \
+                mock.patch.object(live.time, "sleep", lambda x: clock.__setitem__(0, clock[0] + dt.timedelta(seconds=3))), \
+                mock.patch.object(live.ind, "quotes", lambda names: {n: {"ltp": 25000 if n == FUT else 100} for n in names}), \
+                mock.patch.object(live.w, "ind_window", return_value={}), mock.patch.object(live.w, "telegram", sent.append):
+            p, go = os.path.join(d, "live.json"), os.path.join(d, "go")
+            live.write(p, s.e.st)
+            watch.save(os.path.join(d, "ids.json"), {"opt_expiries": ["2026-12-29"]})
+            open(go, "w").close()
+            live.main(p, os.path.join(d, "ids.json"), os.path.join(d, "flag"), go)
+        self.assertEqual(sum("HANDOVER DONE" in x for x in sent), 1)
+        self.assertIn("HANDOVER DONE · 14:28:02", sent[0])
+
 
 if __name__ == "__main__":
     unittest.main()

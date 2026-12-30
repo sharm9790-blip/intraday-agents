@@ -98,7 +98,7 @@ class Engine:
         if st["done"] or m < 555:
             return
         st["last"].update({n: p for n, p in px.items() if p})
-        st["look"] = m
+        st["look"], st["look_s"] = m, secs(t)
         ready = {}
         for key in sp.OURS:
             held = self.held(key)
@@ -264,6 +264,21 @@ def refresh(st, now):
     return st
 
 
+def handover_card(st, before, now):
+    """Told once by the new job after its first look at the prices. before: the old job's last look."""
+    gap = secs(now) - before if before else None
+    lines = ["Live price checks continue in the new job."]
+    if gap is not None:
+        lines.append(f"Gap between the two: <b>{gap} seconds</b>" + (" ⚠️ longer than planned" if gap > 30 else ""))
+    e, names = Engine(st, None, None), {"straddle": "Straddle · Tradetron copy", "straddle_new": "Straddle · new rules",
+                                        "options": "Options · Tradetron copy", "options_new": "Options · new rules"}
+    held = [k for k in sp.OURS if k not in st["bad"] and e.held(k)]
+    lines += ["", "<b>Open paper trades carried over</b>"] + [
+        f"• {names[k]}: " + " + ".join(sp.label(n) for n in e.held(k)) + f", P&amp;L now {round(e.pnl(k)):+,}" for k in held
+    ] if held else ["", "No open paper trades."]
+    return w.card("🔄", f"HANDOVER DONE · {now:%H:%M:%S}", lines, footer=False)
+
+
 # ---------- live job ----------
 class Market:
     def __init__(self, day, expiry):
@@ -315,6 +330,7 @@ def main(path, ids_path, flag, go=None):
     if st.get("date") != day:
         st = Engine.new(day, expiry, ids.get("opt_lot") or 65)
     eng, errors = Engine(st, mk.chain, mk.candles), 0
+    before = st.get("look_s")
     while not st["done"]:
         now = datetime.now(w.IST)
         if secs(now) >= (sp.EXIT + 10) * 60:
@@ -324,6 +340,12 @@ def main(path, ids_path, flag, go=None):
             try:
                 px = {k: q.get("ltp") for k, q in ind.quotes(eng.names()).items()}
                 eng.tick(datetime.now(w.IST), px)
+                if go:
+                    go = None
+                    try:
+                        w.telegram(handover_card(st, before, datetime.now(w.IST)))
+                    except Exception as e:
+                        print("telegram", repr(e))
             except Exception as e:
                 errors += 1
                 print(f"{now:%H:%M:%S}", repr(e))
