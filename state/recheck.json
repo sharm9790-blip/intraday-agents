@@ -7,6 +7,13 @@
    "level": 5534.0,
    "kind": "flip level",
    "close": 5561.6
+  },
+  "CPPLUS": {
+   "at": "12:55",
+   "rejected_at": "12:35",
+   "level": 4555.0,
+   "kind": "flip level",
+   "close": 4566.2
   }
  }
 }
