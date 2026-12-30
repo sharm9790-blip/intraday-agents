@@ -157,7 +157,7 @@ class TestOptions(unittest.TestCase):
         s = self.quiet()
         s.go("14:45", "14:46")                           # started after all signal times
         self.assertEqual(set(s.e.st["bad"]), set(sp.OURS))
-        s = self.quiet()
+        s = Sim()        # a day without a signal
         s.go("09:15", "14:01")
         s.go("14:20", "14:21")                           # nothing left to miss
         self.assertNotIn("options_new", s.e.st["bad"])
