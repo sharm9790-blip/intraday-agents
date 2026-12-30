@@ -157,8 +157,8 @@ class Engine:
         if not keys or slot < FIRST or slot >= sp.EXIT or st["slot"] == slot or secs(t) - slot * 60 < 4:
             return
         late = secs(t) - slot * 60 > MAX_GAP
-        missed = slot > (st["slot"] or FIRST - 5) + 5
-        if (late or missed) and slot - 5 * missed <= LAST:
+        due = (st["slot"] or FIRST - 5) + 5          # the signal time that should come next
+        if due <= LAST and (slot > due or late):
             for k in keys:
                 self.fail(k, "a signal time was missed")
             return
