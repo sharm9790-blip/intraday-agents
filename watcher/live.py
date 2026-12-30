@@ -10,7 +10,9 @@ A version is only trusted while it was watched without a gap. If the job starts 
 stop for over MAX_GAP seconds with a position open, it is marked in "bad" and the candle replay
 (strat_paper.run_day) gives that version's result for the day.
 
-Usage: python3 live.py <live.json> <nse_ids.json> <flag file touched at each trade>
+Usage: python3 live.py <live.json> <nse_ids.json> <flag file touched at each trade> [go file]
+With a go file (handover between two jobs) everything is loaded first, <go file>.up is written,
+and <live.json> is read and followed only once the go file exists.
 """
 import json
 import os
@@ -293,20 +295,25 @@ def write(path, doc):
     os.replace(path + ".tmp", path)
 
 
-def main(path, ids_path, flag):
+def main(path, ids_path, flag, go=None):
     now = datetime.now(w.IST)
     day = f"{now:%Y-%m-%d}"
     ids = w.load(ids_path, {})
-    st = w.load(path, {})
-    if st.get("date") != day:
-        st = Engine.new(day, sp.expiry_for(ids.get("opt_expiries") or [], day), ids.get("opt_lot") or 65)
-    if not st["expiry"] or day in w.NSE_HOLIDAYS or now.weekday() > 4:
+    expiry = sp.expiry_for(ids.get("opt_expiries") or [], day)
+    if not expiry or day in w.NSE_HOLIDAYS or now.weekday() > 4:
         return print("nothing to do")
-    mk = Market(day, st["expiry"])
+    mk = Market(day, expiry)
     try:
         mk.candles(0)            # load the earlier days now, not at the first signal
     except Exception as e:
         print("history", repr(e))
+    if go:
+        open(go + ".up", "w").close()
+        while not os.path.exists(go):
+            time.sleep(0.2)
+    st = w.load(path, {})
+    if st.get("date") != day:
+        st = Engine.new(day, expiry, ids.get("opt_lot") or 65)
     eng, errors = Engine(st, mk.chain, mk.candles), 0
     while not st["done"]:
         now = datetime.now(w.IST)
@@ -337,4 +344,4 @@ def main(path, ids_path, flag):
 
 
 if __name__ == "__main__":
-    main(*sys.argv[1:4])
+    main(*sys.argv[1:5])
