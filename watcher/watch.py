@@ -1444,7 +1444,7 @@ def strat_cards(state_dir, today, t, doc):
     for d in sorted(set(doc["days"]) | set(doc["pending"])):
         if d < limit or d < doc["start"] or cards.get(d) == "full" or (d == today and t < strat_paper.SETTLE_FROM):
             continue
-        if d in tt and "tradetron" not in doc["days"].get(d, {}):
+        if d in tt and set(tt[d]) - set(doc["days"].get(d, {}).get("tradetron") or {}):   # they can come one by one
             doc["days"].setdefault(d, {})["tradetron"] = strat_paper.tradetron_day(
                 tt[d], lambda names: {n: strat_paper.by_day(b).get(d) for n, b in ind_window(names, d, d).items()})
         done = strat_paper.full(doc["days"].get(d, {}))
