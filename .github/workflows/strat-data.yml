@@ -1,0 +1,30 @@
+# By hand: 5-min futures / option candles (INDmoney, read-only, via the worker) to check the
+# paper strategies against Tradetron. Groups: NAMES:FROM:TO, separated by spaces.
+name: strat-data
+on:
+  workflow_dispatch:
+    inputs:
+      groups:
+        description: "NAME[,NAME…]:YYYY-MM-DD:YYYY-MM-DD …"
+        required: true
+permissions:
+  contents: read
+jobs:
+  fetch:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - name: Fetch candles
+        env:
+          WORKER_URL: ${{ secrets.WORKER_URL }}
+          WORKER_KEY: ${{ secrets.WORKER_KEY }}
+          GROUPS_IN: ${{ inputs.groups }}
+        run: |
+          set -f
+          python3 watcher/strat_data.py strat.json $GROUPS_IN
+      - uses: actions/upload-artifact@v4
+        with:
+          name: strat
+          path: strat.json
+          retention-days: 14
