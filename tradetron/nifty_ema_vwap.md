@@ -7,6 +7,10 @@
 | Price execution | Market Price |
 | Exit shorts first | Yes |
 | Reactivation minutes | 2 |
+> **30 Nov fix:** L_t1 / S_t1 are set to 0 on entry. Before this they were empty until T1,
+> so the exit condition's `L_t1 < 1` check raised a TypeError and the stop loss was not
+> checked between entry and T1 (seen in the engine log on 27 and 30 Nov).
+
 ## UNIVERSAL EXIT
 - `Time(NSE)` `>=` `Number(1510)`
 ## SETS
@@ -38,6 +42,7 @@
 #### Set Runtime Vars written on entry
 | Name | Type | Value expression |
 |---|---|---|
+| L_t1 | number | `Number(0)` |
 | L_sl | number | `Min(Math Operation(Min(Position(LOW(Symbol(Instrument Name("NFO,NIFTY 50,Current Month,,,,"),'5m','All')),-1), Position(VWAP Series(Instrument Name("NFO,NIFTY 50,Current Month,,,,"),'5m'),-1)), Number(0.9997), '*'), Math Operation(Position(CLOSE(Symbol(Instrument Name("NFO,NIFTY 50,Current Month,,,,"),'5m','All')),-1), Number(0.999), '*'))` |
 #### Exit condition (OR-joined)
 - (group, AND-joined)
@@ -96,6 +101,7 @@
 #### Set Runtime Vars written on entry
 | Name | Type | Value expression |
 |---|---|---|
+| S_t1 | number | `Number(0)` |
 | S_sl | number | `Max(Math Operation(Max(Position(HIGH(Symbol(Instrument Name("NFO,NIFTY 50,Current Month,,,,"),'5m','All')),-1), Position(VWAP Series(Instrument Name("NFO,NIFTY 50,Current Month,,,,"),'5m'),-1)), Number(1.0003), '*'), Math Operation(Position(CLOSE(Symbol(Instrument Name("NFO,NIFTY 50,Current Month,,,,"),'5m','All')),-1), Number(1.001), '*'))` |
 #### Exit condition (OR-joined)
 - (group, AND-joined)

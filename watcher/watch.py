@@ -31,6 +31,7 @@ import recheck
 import risk
 import scan
 import shorts
+import strat_paper
 import tables as T
 
 PAUSED = set()  # chats that sent PAUSE today (broadcasts skip them)
@@ -820,6 +821,7 @@ def main(state_dir):
         save(watch_path, watch)
     if ema_step(state_dir, today, now, watch):
         save(watch_path, watch)
+    strat_step(state_dir, today, now)
     cues_step(state_dir, today, minutes, watch)   # before the 08:40 premarket fire
     prescan_step(state_dir, today, minutes, watch)
     if fire_premarket(now, watch):
@@ -1306,6 +1308,59 @@ def ema_step(state_dir, today, now, watch):
             "<i>Results in the 15:45 scorecard.</i>"], footer=False))
     save(path, doc)
     return True
+
+
+def ind_window(symbols, a, b):
+    """5-min INDmoney candles from day a to day b (at most 7 days) through the worker."""
+    url = (os.environ["WORKER_URL"].rstrip("/") + "/?candles=" + urllib.parse.quote(",".join(symbols))
+           + f"&from={a}&to={b}")
+    req = urllib.request.Request(url, headers={"x-worker-key": os.environ["WORKER_KEY"],
+                                               "User-Agent": "intraday-watcher"})
+    with urllib.request.urlopen(req, timeout=40) as r:
+        doc = json.load(r)
+    if not doc.get("ok"):
+        raise RuntimeError(doc.get("error") or "no candles")
+    return {s: [(datetime.fromtimestamp(ts, IST), o, h, l, c, v) for ts, o, h, l, c, v in rows]
+            for s, rows in (doc.get("candles") or {}).items()}
+
+
+def strat_fetch(state_dir, day):
+    """One day of the two Tradetron option strategies, from real candles (strat_paper.run_day)."""
+    ids = load(os.path.join(state_dir, "nse_ids.json"), {})
+    d = datetime.strptime(day, "%Y-%m-%d").date()
+    fut = []
+    for back in (20, 13, 6):     # three weeks: 7 earlier sessions for NR7, and EMA warm-up
+        a = d - timedelta(days=back)
+        fut += ind_window([nse_ids.FUT], a, a + timedelta(days=6)).get(nse_ids.FUT) or []
+    spot, _ = yahoo_candles("^NSEI", "5d")
+    return strat_paper.run_day(day, fut, spot, ids.get("opt_expiries") or [], ids.get("opt_lot") or 65,
+                               lambda names: ind_window(names, day, day))
+
+
+def strat_step(state_dir, today, now):
+    """Tradetron's short straddle and options-merged strategies in our own paper account.
+    Each market day is replayed once after 15:40 and sent as its own card. Days without
+    candles are retried twice an hour. Isolated: an error here never touches the stock plans."""
+    try:
+        if not (os.environ.get("WORKER_URL") and os.environ.get("WORKER_KEY")) or now.weekday() > 4:
+            return
+        path = os.path.join(state_dir, "strat_paper.json")
+        doc = load(path, {"start": today, "pending": [], "days": {}, "errors": {}})
+        before = json.dumps(doc, sort_keys=True)
+        if f"{now:%H:%M}" >= "09:15" and today not in doc["days"] and today not in doc["pending"]:
+            doc["pending"].append(today)
+        due = [d for d in doc["pending"] if d < today or f"{now:%H:%M}" >= strat_paper.SETTLE_FROM]
+        slot = f"{today} {now.hour:02d}:{now.minute // 30 * 30:02d}"
+        done = []
+        if due and doc.get("tried") != slot:
+            doc["tried"] = slot
+            done = strat_paper.settle(doc, now, lambda d: strat_fetch(state_dir, d))
+        if json.dumps(doc, sort_keys=True) != before:
+            save(path, doc)
+        for d in done:
+            telegram(card("🧪", f"TRADETRON STRATEGIES · {d}", ["", *strat_paper.lines(doc, d)]))
+    except Exception as e:
+        print("strat_step failed", repr(e))
 
 
 def cues_step(state_dir, today, minutes, watch):
