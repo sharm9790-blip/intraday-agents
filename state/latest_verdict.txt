@@ -1,19 +1,23 @@
 🔴 <b>NO TRADE</b>
-🕐 13:45 IST
+🕐 10:38 IST
 
-Weak day, Nifty -0.61%,
-27% stocks above VWAP.
+Choppy tape, Nifty +0.74%,
+only 16% stocks above VWAP.
 
-<pre>Stock      Why not
-HUDCO      +6.1%, R:R 1.2
-TATACAP    R:R 0.7
-BAJAJHCARE +8.8%, dip barred</pre>
+<pre>Stock       Why not
+JYOTICNC    R:R 1.4, dbl top
+ANANDRATHI  +3%, R:R 1.1
+FLUOROCHEM  +4.7%, SL tight
+AETHER      +3.9%, R:R 0.9
+CRAFTSMAN   +3.6%, R:R 0.8</pre>
 
 <b>Flips on 5-min close above</b>
-• HUDCO ₹156.05 (2x volume)
-• TATACAP ₹346.1 (volume)
-• BAJAJHCARE ₹533.8 (1.5x volume)
+• JYOTICNC ₹1223 (1.5x volume)
+• ANANDRATHI ₹2590
+• FLUOROCHEM ₹5534
+• AETHER ₹2180
+• CRAFTSMAN ₹14150
 
-💡 0 wins in last 2 trades — sitting out.
+💡 Weak breadth: dip plans barred.
 
 <i>Educational analysis from market data, not SEBI-registered investment advice. Intraday trading is high risk; you place and manage any order yourself.</i>
