@@ -19,9 +19,9 @@ test, not a proven fix):
   options_new   buys 200 points in the money, no EMA 21 exit on the Hybrid's second half, and
                 everything is sold for the day once the day's loss reaches ₹15,000.
 
-LIVE: every watcher run (~5 min in market hours) replays the day's closed 5-min candles (futures
-and the option contracts, INDmoney through the worker) and reports entries and exits that are
-new. After 15:20 the full day is settled the same way, so missed runs don't change the result.
+LIVE: live.py follows real-time prices every few seconds and gives the day's result. This file
+replays the day's closed 5-min candles (futures and the option contracts, INDmoney through the
+worker); its result is used for a version that live.py could not watch without a gap.
 Tradetron's own fills come from state/tradetron.json (scripts/tradetron_push.py). Limits:
   * the straddle's combined stop is checked on candle opens and closes (the highs of the two
     legs don't happen at the same moment), so it can trigger a few minutes off Tradetron;
@@ -532,8 +532,10 @@ def lines(doc, today, live=False):
         miss = [w for w, bad in (("Tradetron's results", not all(_res(day, k, "tt") for k in GROUPS)),
                                  ("our option prices", not all(day.get(k) for k in OURS))) if bad]
         out.append(f"⏳ Waiting for {' and '.join(miss)}. This card is sent again when they arrive.")
-    out.append("<i>Close, max and min are before costs, as on Tradetron's screen. Max and min are read "
-               "every 5 minutes. Totals count only days with all six results.</i>")
+    out.append("<i>Close, max and min are before costs, as on Tradetron's screen. "
+               + ("Our prices are live, checked every few seconds. " if all((day.get(k) or {}).get("live") for k in OURS)
+                  else "Some of our results come from 5-minute prices. ")
+               + "Totals count only days with all six results.</i>")
     return out
 
 
@@ -613,7 +615,7 @@ def live_lines(res, seen):
         for f in fresh:
             act = "🟢 BUY" if f["qty"] > 0 else "🔴 SELL"
             what = "entry" if f["why"] == "in" else f"exit, {f['why']}"
-            out.append(f"{act} {abs(f['qty'])} × {label(f['name'])} at {f['price']:g} · {hm(f['m'])} ({what})\n   {who}")
+            out.append(f"{act} {abs(f['qty'])} × {label(f['name'])} at {f['price']:g} · {f.get('t') or hm(f['m'])} ({what})\n   {who}")
     if out:
         out += ["", T.table(["P&L now", "Now", "Max", "Min"],
                             [[titles[k.split("_")[0]][:8] + (" new" if k.endswith("_new") else ""),

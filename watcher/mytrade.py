@@ -752,6 +752,16 @@ def options_reply(state_dir, text, now):
     cmd = {"score": "today", "plan": "today", "mytrades": "trades", "totals": "total"}.get(cmd, cmd)
     today = f"{now:%Y-%m-%d}"
     raw = w.load(os.path.join(state_dir, "strat_paper.json"), {})
+    if cmd in ("today", "trades"):         # live.py's trades, at the price of this moment
+        import live as lv
+        st = w.load(os.path.join(state_dir, "live.json"), {})
+        if st.get("date") == today and not st.get("done") and (raw.get("live") or {}).get("date") == today:
+            try:
+                lv.refresh(st, now)
+                raw["live"]["at"] = f"{now:%H:%M:%S}"
+            except Exception as e:
+                print("no live prices", repr(e))
+            raw["live"]["res"] = {**raw["live"].get("res", {}), **lv.results(st)}
     doc, day, live = sp.snapshot(raw, today)
     at = f"{day} · {doc['live'].get('at', '')}" if live else day
     if cmd in ("today", "trades") and not day:

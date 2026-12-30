@@ -1370,7 +1370,7 @@ def strat_step(state_dir, today, now):
         slot = f"{today} {now.hour:02d}:{now.minute // 10 * 10:02d}"
         if due and doc.get("tried") != slot:
             doc["tried"] = slot
-            strat_paper.settle(doc, now, lambda d: strat_fetch(state_dir, d))
+            strat_paper.settle(doc, now, lambda d: strat_day(state_dir, d))
         msgs += strat_cards(state_dir, today, t, doc)
         if json.dumps(doc, sort_keys=True) != before:
             save(path, doc)
@@ -1380,19 +1380,46 @@ def strat_step(state_dir, today, now):
         print("strat_step failed", repr(e))
 
 
+def live_results(state_dir, day, now=None):
+    """Results of live.py for `day` (versions it watched without a gap). now: during the day,
+    ignored once its last look is over 10 minutes old; without it only a finished day counts."""
+    import live
+    st = load(os.path.join(state_dir, "live.json"), {})
+    if st.get("date") != day:
+        return {}, False
+    if now and not st.get("done"):
+        age = now.hour * 60 + now.minute - int(st.get("look", 0))
+        if age > 10:
+            return {}, False
+    return live.results(st, final=now is None), bool(set(strat_paper.OURS) - set(st["bad"]))
+
+
+def strat_day(state_dir, day):
+    """The day's final result: live prices where they were complete, else the candle replay."""
+    res, _ = live_results(state_dir, day)
+    if all(k in res for k in strat_paper.OURS):
+        return {**res, "errors": {}}
+    return {**strat_fetch(state_dir, day), **res}
+
+
 def strat_live(state_dir, today, now, doc):
-    """Paper entries and exits since the last run; says once a day if prices are missing."""
+    """Versions that live.py doesn't follow today: paper entries and exits since the last run
+    from 5-min candles; says once a day if prices are missing."""
     live = doc.get("live") or {}
     if live.get("date") != today:
         live = doc["live"] = {"date": today, "seen": []}
+    fast, running = live_results(state_dir, today, now)
+    bad = load(os.path.join(state_dir, "live.json"), {}).get("bad", {}) if running else dict.fromkeys(strat_paper.OURS)
     try:
-        res = strat_fetch(state_dir, today, now.hour * 60 + now.minute)
-        errors = res["errors"]
+        res = strat_fetch(state_dir, today, now.hour * 60 + now.minute) if bad else {"errors": {}}
+        res = {k: v for k, v in res.items() if k in bad or k == "errors"}
+        errors = {k: v for k, v in res["errors"].items() if k in bad}
     except Exception as e:
         print("strat_live failed", repr(e))
         res, errors = {}, {"all": str(e)}
     out = []
     lines = strat_paper.live_lines(res, live["seen"])
+    res = {**res, **fast}
     if lines:
         out.append(card("📄", f"PAPER TRADES · {now:%H:%M}", ["No real orders.", "", *lines], footer=False))
     if errors:
