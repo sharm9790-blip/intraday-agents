@@ -1,6 +1,29 @@
 {
- "date": "2026-12-29",
- "open": [],
+ "date": "2026-12-30",
+ "open": [
+  {
+   "symbol": "NATIONALUM",
+   "yahoo": "NATIONALUM.NS",
+   "price": 283.3,
+   "sl": 286.79,
+   "t1": 278.06,
+   "t2": 274.57,
+   "qty": 286,
+   "sector": "Metals & Mining",
+   "at": "10:32"
+  },
+  {
+   "symbol": "SAIL",
+   "yahoo": "SAIL.NS",
+   "price": 146.76,
+   "sl": 149.06,
+   "t1": 143.31,
+   "t2": 141.01,
+   "qty": 434,
+   "sector": "Metals & Mining",
+   "at": "10:32"
+  }
+ ],
  "days": {
   "2026-11-16": [
    {
