@@ -7,20 +7,6 @@
    "level": 5534.0,
    "kind": "flip level",
    "close": 5561.6
-  },
-  "AETHER": {
-   "at": "11:55",
-   "rejected_at": "10:38",
-   "level": 2180.0,
-   "kind": "flip level",
-   "close": 2188.8
-  },
-  "CPPLUS": {
-   "at": "12:25",
-   "rejected_at": "11:40",
-   "level": 4520.0,
-   "kind": "flip level",
-   "close": 4547.4
   }
  }
 }
