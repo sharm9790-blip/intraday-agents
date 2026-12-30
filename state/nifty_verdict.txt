@@ -1,18 +1,11 @@
-🧪 <b>PAPER</b> · Nifty premarket
-🌍 Cues stale (28 Dec) · VIX ~12.9
-📅 No big event · M3 data 11:30
-⚠️ INDmoney offline: no OI walls
+🧪 <b>PAPER</b> · Nifty options
+⚪ <b>NO TRADE — 09:31 IST</b>
 
-<pre>Level        Nifty
-Yday high    25,429
-Week ATM     25,400
-5-Jan fwd    25,288
-Yday close   25,223
-Yday low     25,142</pre>
-📉 Yday −0.66% · FII +1,298cr
-🎲 25,400 straddle ₹330 (±1.3%)
+⚠️ <b>INDmoney connector offline — reconnect</b>
+No spot candles or option
+chain, so no debate was run.
 
-💡 Bias: mild down, below hourly
-20-EMA 25,291. Wait for 09:30
+📭 No pending/open paper trades
 
+🔎 Next check: next scheduled run
 <i>Paper trade for testing only, not SEBI-registered investment advice. Options trading is high risk.</i>
