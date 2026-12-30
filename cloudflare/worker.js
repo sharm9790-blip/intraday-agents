@@ -57,7 +57,7 @@ const STATE_BRANCH = "claude/intraday-state";
 const RETRY_AFTER_S = 600;
 const MAX_TRIES = 3;
 const IND = "https://api.indstocks.com";
-const VERSION = "2026-11-27a";  // shown by ?live=test so you can tell the new code is deployed
+const VERSION = "2026-12-30a";  // shown by ?live=test so you can tell the new code is deployed
 const OPEN = ["waiting", "in_zone", "t1_hit"];
 const IST_MS = 5.5 * 3600 * 1000;
 
@@ -334,12 +334,19 @@ async function indToken(env, fresh = false, isTest = false) {
   return tok;
 }
 
-async function nseIds(env) {
+// Is the cached id map good enough? Not when it is over 12 h old, or when it lacks a wanted
+// contract (new option expiries are added during the day) and was read over 5 min ago. Pure.
+export function idsFresh(c, need, now) {
+  if (!c || !c.ids || !(c.exp > now)) return false;
+  return need.every((s) => c.ids[s]) || now - (c.at || 0) < 5 * 60000;
+}
+
+async function nseIds(env, need = []) {
   const c = JSON.parse((await env.STATE.get("nse_ids")) || "{}");
-  if (c.ids && c.exp > Date.now()) return c.ids;
+  if (idsFresh(c, need, Date.now())) return c.ids;
   const doc = await readState(env, "nse_ids.json");
   if (!doc.ids) throw new Error("state/nse_ids.json missing (the watcher builds it on its next run)");
-  await env.STATE.put("nse_ids", JSON.stringify({ ids: doc.ids, exp: Date.now() + 12 * 3600000 }));
+  await env.STATE.put("nse_ids", JSON.stringify({ ids: doc.ids, at: Date.now(), exp: Date.now() + 12 * 3600000 }));
   return doc.ids;
 }
 
@@ -364,7 +371,7 @@ export function indParse(j, code) {
 }
 
 async function indLtp(env, token, symbols) {
-  const { code, missing } = indCodes(symbols, await nseIds(env));
+  const { code, missing } = indCodes(symbols, await nseIds(env, symbols));
   const keys = Object.keys(code);
   if (!keys.length) return { auth: true, prices: {}, missing };
   const r = await fetch(`${IND}/market/quotes/ltp?scrip-codes=${encodeURIComponent(keys.join(","))}`, {
@@ -516,7 +523,7 @@ export function candleParse(j, code) {
 
 async function indCandles(env, symbols, days, win = null) {
   if (!indConfigured(env)) return { ok: false, error: "no INDmoney secrets" };
-  const { code, missing } = indCodes(symbols, await nseIds(env));
+  const { code, missing } = indCodes(symbols, await nseIds(env, symbols));
   const keys = Object.keys(code);
   const end = win ? win[1] : Date.now() + 60000;
   const start = win ? win[0] : days <= 1 ? Date.parse(istNow().date + "T09:00:00+05:30") : end - (days + 2) * 86400000;
@@ -577,7 +584,7 @@ async function indGet(env, url) {
 
 async function indQuotes(env, symbols) {
   if (!indConfigured(env)) return { ok: false, error: "no INDmoney secrets" };
-  const { code, missing } = indCodes(symbols, await nseIds(env));
+  const { code, missing } = indCodes(symbols, await nseIds(env, symbols));
   const keys = Object.keys(code);
   if (!keys.length) return { ok: true, quotes: {}, missing };
   const { r, j, ok } = await indGet(env, `${IND}/market/quotes/full?scrip-codes=${encodeURIComponent(keys.join(","))}`);

@@ -34,6 +34,12 @@ def main(path, groups):
     with open(path, "w") as f:
         json.dump({n: [[t, *r] for t, r in sorted(v.items())] for n, v in out.items()}, f)
     print("empty:", bad)
+    try:       # does INDmoney serve these options at all? One live option chain, read-only.
+        import ind
+        c = ind._worker("chain=NIFTY&expiry=&strikes=3")
+        print("NIFTY chain:", c.get("error") or c["chain"]["expiry"], json.dumps((c.get("chain") or {}).get("strikes"))[:1500])
+    except Exception as e:
+        print("chain failed", repr(e))
 
 
 if __name__ == "__main__":

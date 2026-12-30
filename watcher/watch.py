@@ -1332,6 +1332,8 @@ def ind_window(symbols, a, b):
         doc = json.load(r)
     if not doc.get("ok"):
         raise RuntimeError(doc.get("error") or "no candles")
+    if doc.get("missing"):       # the worker's copy of state/nse_ids.json is older than ours
+        print("worker doesn't know yet:", doc["missing"])
     return {s: [(datetime.fromtimestamp(ts, IST), o, h, l, c, v) for ts, o, h, l, c, v in rows]
             for s, rows in (doc.get("candles") or {}).items()}
 
