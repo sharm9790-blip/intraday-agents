@@ -4,7 +4,7 @@ claude/intraday-state), where the watcher turns them into the daily 6-result car
 towards Tradetron: it only stores what was read. No account ids are saved (the repo is public).
 
 Usage: python3 scripts/tradetron_push.py fills.json [--dry]
-fills.json: {"straddle": [fill, …], "options": [fill, …]}, each fill copied as it is from the
+fills.json: {"straddle": [fill, …], "options": [fill, …]} (or one of them), each fill copied as it is from the
 "fills" list of tt_get_my_deployed_strategy_detail:
   {"at": "2026-12-30T07:44:14Z", "instrument": "OPTIDX_NIFTY_05JAN2027_PE_25400", "quantity": 65, "price": 317.4}
 The tool shows the last 7 days. A day is stored only when its positions add up to zero; a weekday

@@ -282,6 +282,9 @@ class TestDay(unittest.TestCase):
             f = lambda m, c, q, p: {"m": m, "name": c, "qty": q, "price": p}
             tt = {"straddle": [f(560, C, -65, 188), f(560, P, -65, 117.95), f(794, P, 65, 317.4), f(794, C, 65, 65.3)],
                   "options": []}
+            watch.save(os.path.join(d, "tradetron.json"), {"days": {DAY: {"straddle": tt["straddle"]}}})
+            step(15, 55)                                    # one account read, the other not yet
+            self.assertEqual(len(sent), n + 1)
             watch.save(os.path.join(d, "tradetron.json"), {"days": {DAY: tt}})
             step(15, 56), step(16, 0), step(9, 26, 23)
             cards = [x for x in sent if "OPTIONS PAPER RESULT" in x]
