@@ -1,13 +1,15 @@
 🌅 <b>PREMARKET WATCHLIST · 08:50</b>
 
-🌍 US slightly down · Asia up 1-1.5%
-🛢 Brent -1.4% · VIX 12.9
+🌍 US down 0.3-0.6% · Asia mixed
+🛢 Brent -2.9% · VIX 13.1
 
 ⚠️ <b>No watchlist today.</b>
-The overnight momentum scan had no
-data (Yahoo blocked in the cloud), so
-no stock was checked. Nothing to
-buy at 09:20 from the premarket list.
+The momentum candidate file is
+empty (last built 22 Dec), so no
+stock was checked. Nothing to buy
+at 09:20 from the premarket list.
 
 The normal scan runs from 09:40.
+
+💡 Flat-to-weak cues, no setups.
 <i>Analysis only, not advice. You place orders yourself.</i>
