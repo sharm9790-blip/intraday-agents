@@ -9,7 +9,11 @@
   "date": "2026-12-30",
   "seen": [],
   "warned": true,
-  "at": "14:20"
+  "at": "14:21",
+  "errors": {
+   "straddle": "no candles for 2027-01-05 25400 CE",
+   "straddle_new": "no candles for 2027-01-05 25450 CE"
+  }
  },
  "cards": {}
 }
