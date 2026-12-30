@@ -121,6 +121,8 @@ while :; do
   while [ "$(date +%s)" -lt "$next" ] && [ ! -f "$FLAG" ]; do
     if [ $(( $(date +%s) - began )) -ge $((ROUND * 60)) ]; then
       if [ $(( $(date +%s) - asked )) -ge 600 ]; then
+        [ "$asked" -gt 0 ] && [ -z "${warned:-}" ] && warned=1 && (cd watcher && python3 -c 'import watch
+watch.telegram("⚠️ <b>HANDOVER DELAYED</b>\nThe second job has not started yet. Prices are still checked by the first one; asking again.")')
         gh workflow run watch.yml --ref "$REF" -f takeover="$ID" && echo "next job requested $(date +%H:%M:%S)"
         asked=$(date +%s)
       fi
