@@ -730,11 +730,28 @@ def needed(state_dir):
         return False
 
 
+def options_only(state_dir, st, ok):
+    """Stock tracking is off (watch.OPTIONS_ONLY): answer any message once with that."""
+    chats = set()
+    for u in get_updates(st["offset"]):
+        st["offset"] = u["update_id"] + 1
+        msg = u.get("message") or {}
+        if str(msg.get("chat", {}).get("id", "")) in ok and msg.get("text"):
+            chats.add(str(msg["chat"]["id"]))
+    for c in chats:
+        w.telegram("Only the option strategies run now, as paper trades.\n"
+                   "Stock scans and My Trade tracking are switched off.\n"
+                   "You get each paper entry and exit here, and the 6 results after the close.", to=c)
+    w.save(os.path.join(state_dir, "mytrades.json"), st)
+
+
 def main(state_dir):
     now = datetime.now(w.IST)
     today = now.strftime("%Y-%m-%d")
     st = load_state(state_dir, today)
     ok = allowed_chats()
+    if w.OPTIONS_ONLY:
+        return options_only(state_dir, st, ok)
     try:
         updates = get_updates(st["offset"])
     except Exception as e:

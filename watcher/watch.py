@@ -54,7 +54,13 @@ WEAK_RS = 1.0       # stock must be ≥ this % better than Nifty on a weak day
 MISS_GRACE = 15     # min after a buy trigger to see your buy before the plan's slot is freed
 DAY_LOSS_STOP = 2000  # no new plans once today's paper loss reaches this (₹)
 # NSE equity trading holidays on weekdays (add next year's list each December).
-NSE_HOLIDAYS = {"2026-11-10", "2026-11-24", "2026-12-25"}
+NSE_HOLIDAYS = {"2026-11-10", "2026-11-24", "2026-12-25",
+                # 2027: NSE circulars of 22 Dec 2026, dates from Tradetron's NFO calendar
+                "2027-01-26", "2027-03-10", "2027-03-22", "2027-03-26", "2027-04-14", "2027-04-15",
+                "2027-04-19", "2027-05-17", "2027-06-16", "2027-10-29"}
+# Since 30 Dec 2026 only the option strategies run (strat_paper.py). False brings back the stock
+# scans, plans and alerts, the EMA + VWAP test, the Nifty options debate and My Trade.
+OPTIONS_ONLY = True
 STATUS_LABEL = {
     "waiting": "⏳ Waiting for dip",
     "in_zone": "🟢 In trade zone",
@@ -681,6 +687,12 @@ def main(state_dir):
     PAUSED.clear()
     if mt.get("date") == today:
         PAUSED.update(mt.get("paused", []))
+    if OPTIONS_ONLY:
+        health.check(now, watch, {}, NSE_HOLIDAYS, telegram, options_only=True)
+        watch["live"] = []            # nothing for the worker's stock price alerts
+        save(watch_path, watch)
+        strat_step(state_dir, today, now)
+        return
     health.check(now, watch, plan_doc, NSE_HOLIDAYS, telegram)
     save(watch_path, watch)
 
@@ -1324,8 +1336,8 @@ def ind_window(symbols, a, b):
             for s, rows in (doc.get("candles") or {}).items()}
 
 
-def strat_fetch(state_dir, day):
-    """One day of the two Tradetron option strategies, from real candles (strat_paper.run_day)."""
+def strat_fetch(state_dir, day, upto=None):
+    """One day of the option strategies from real candles (strat_paper.run_day)."""
     ids = load(os.path.join(state_dir, "nse_ids.json"), {})
     d = datetime.strptime(day, "%Y-%m-%d").date()
     fut = []
@@ -1334,33 +1346,81 @@ def strat_fetch(state_dir, day):
         fut += ind_window([nse_ids.FUT], a, a + timedelta(days=6)).get(nse_ids.FUT) or []
     spot, _ = yahoo_candles("^NSEI", "5d")
     return strat_paper.run_day(day, fut, spot, ids.get("opt_expiries") or [], ids.get("opt_lot") or 65,
-                               lambda names: ind_window(names, day, day))
+                               lambda names: ind_window(names, day, day), upto)
 
 
 def strat_step(state_dir, today, now):
-    """Tradetron's short straddle and options-merged strategies in our own paper account.
-    Each market day is replayed once after 15:40 and sent as its own card. Days without
-    candles are retried twice an hour. Isolated: an error here never touches the stock plans."""
+    """The option strategies in our own paper account: new paper trades during the day, then one
+    card with Tradetron's, our copy's and the new rules' P&L. No orders are ever placed."""
     try:
         if not (os.environ.get("WORKER_URL") and os.environ.get("WORKER_KEY")) or now.weekday() > 4:
             return
         path = os.path.join(state_dir, "strat_paper.json")
         doc = load(path, {"start": today, "pending": [], "days": {}, "errors": {}})
         before = json.dumps(doc, sort_keys=True)
-        if f"{now:%H:%M}" >= "09:15" and today not in doc["days"] and today not in doc["pending"]:
+        t = f"{now:%H:%M}"
+        if t >= "09:15" and today not in doc["pending"] and "straddle" not in doc["days"].get(today, {}):
             doc["pending"].append(today)
-        due = [d for d in doc["pending"] if d < today or f"{now:%H:%M}" >= strat_paper.SETTLE_FROM]
-        slot = f"{today} {now.hour:02d}:{now.minute // 30 * 30:02d}"
-        done = []
+        msgs = []
+        if "09:25" <= t < strat_paper.SETTLE_FROM:
+            msgs += strat_live(state_dir, today, now, doc)
+        due = [d for d in doc["pending"] if d < today or t >= strat_paper.SETTLE_FROM]
+        slot = f"{today} {now.hour:02d}:{now.minute // 10 * 10:02d}"
         if due and doc.get("tried") != slot:
             doc["tried"] = slot
-            done = strat_paper.settle(doc, now, lambda d: strat_fetch(state_dir, d))
+            strat_paper.settle(doc, now, lambda d: strat_fetch(state_dir, d))
+        msgs += strat_cards(state_dir, today, t, doc)
         if json.dumps(doc, sort_keys=True) != before:
             save(path, doc)
-        for d in done:
-            telegram(card("🧪", f"TRADETRON STRATEGIES · {d}", ["", *strat_paper.lines(doc, d)]))
+        for m in msgs:
+            telegram(m)
     except Exception as e:
         print("strat_step failed", repr(e))
+
+
+def strat_live(state_dir, today, now, doc):
+    """Paper entries and exits since the last run; says once a day if prices are missing."""
+    live = doc.get("live") or {}
+    if live.get("date") != today:
+        live = doc["live"] = {"date": today, "seen": []}
+    try:
+        res = strat_fetch(state_dir, today, now.hour * 60 + now.minute)
+        errors = res["errors"]
+    except Exception as e:
+        print("strat_live failed", repr(e))
+        res, errors = {}, {"all": str(e)}
+    out = []
+    lines = strat_paper.live_lines(res, live["seen"])
+    if lines:
+        out.append(card("📄", f"PAPER TRADES · {now:%H:%M}", ["No real orders.", "", *lines], footer=False))
+    if errors:
+        print("strat_live", errors)
+        if f"{now:%H:%M}" >= "09:55" and not live.get("warned"):
+            live["warned"] = True
+            out.append(card("⚠️", "PAPER TRADES: PRICES MISSING", [
+                "Some option prices could not be read, so live paper trades may be late today.",
+                esc(next(iter(errors.values()))[:120]), "The day's result is still worked out after the close."],
+                footer=False))
+    live["at"] = f"{now:%H:%M}"
+    return out
+
+
+def strat_cards(state_dir, today, t, doc):
+    """The day's 6-P&L card: once complete; after 15:50 also once with what is there so far."""
+    tt = load(os.path.join(state_dir, "tradetron.json"), {}).get("days", {})
+    cards, out = doc.setdefault("cards", {}), []
+    limit = (datetime.strptime(today, "%Y-%m-%d") - timedelta(days=7)).strftime("%Y-%m-%d")
+    for d in sorted(set(doc["days"]) | set(doc["pending"])):
+        if d < limit or d < doc["start"] or cards.get(d) == "full" or (d == today and t < strat_paper.SETTLE_FROM):
+            continue
+        if d in tt and "tradetron" not in doc["days"].get(d, {}):
+            doc["days"].setdefault(d, {})["tradetron"] = strat_paper.tradetron_day(
+                tt[d], lambda names: {n: strat_paper.by_day(b).get(d) for n, b in ind_window(names, d, d).items()})
+        done = strat_paper.full(doc["days"].get(d, {}))
+        if done or (not cards.get(d) and (d < today or t >= strat_paper.CARD_AT)):
+            cards[d] = "full" if done else "part"
+            out.append(card("🧪", f"OPTIONS PAPER RESULT · {d}", ["", *strat_paper.lines(doc, d)]))
+    return out
 
 
 def cues_step(state_dir, today, minutes, watch):

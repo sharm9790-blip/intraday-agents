@@ -13,12 +13,21 @@
             One Hybrid and one Quiet trade a day; everything out at 15:10.
 Specs: tradetron/nifty_short_straddle_0920_combsl25.md, nifty_hybrid_quiet_v1_options.md.
 
-The day is replayed after the close from real 5-min candles (futures and the option contracts,
-INDmoney through the worker), so missed watcher runs don't matter. Limits of 5-min data:
+Each one also runs with our own changes (chosen on 2 years of modelled prices, so a paper
+test, not a proven fix):
+  straddle_new  starts at 09:45; the stop moves to cost once the premium has fallen 15%.
+  options_new   buys 200 points in the money, no EMA 21 exit on the Hybrid's second half, and
+                everything is sold for the day once the day's loss reaches ₹15,000.
+
+LIVE: every watcher run (~5 min in market hours) replays the day's closed 5-min candles (futures
+and the option contracts, INDmoney through the worker) and reports entries and exits that are
+new. After 15:20 the full day is settled the same way, so missed runs don't change the result.
+Tradetron's own fills come from state/tradetron.json (scripts/tradetron_push.py). Limits:
   * the straddle's combined stop is checked on candle opens and closes (the highs of the two
     legs don't happen at the same moment), so it can trigger a few minutes off Tradetron;
   * when the future touches a stop or target inside a candle, the option's price at that moment
-    is estimated from both candles, never outside the option's own high / low.
+    is estimated from both candles, never outside the option's own high / low;
+  * a day's highest and lowest P&L are read at 5-min closes and at the fills.
 """
 import datetime as dt
 
@@ -28,9 +37,15 @@ LOTS_STRADDLE = 1
 LOTS_OPTIONS = 4          # Tradetron: 2 lots × multiplier 2
 SL_X = 1.25
 EXIT = 910                # 15:10
-SETTLE_FROM = "15:40"
+SETTLE_FROM = "15:20"     # the 15:10 candle has closed; everything exits at its open
+CARD_AT = "15:50"         # latest time the day's card goes out, even if a result is missing
 KEEP_TRYING = 5           # calendar days an unsettled day is retried
-NAMES = {"straddle": "Short straddle", "options": "Options merged"}
+ITM = 200                 # options_new: points in the money
+DAY_LIMIT = 15000         # options_new: ₹ loss of the day that ends it
+START_NEW = 585           # straddle_new: 09:45
+TO_COST = 0.85            # straddle_new: premium at 85% → stop at cost
+GROUPS = {"straddle": f"Short straddle · {LOTS_STRADDLE} lot", "options": f"Options merged · {LOTS_OPTIONS} lots"}
+OURS = ("straddle", "straddle_new", "options", "options_new")
 
 
 class NoData(Exception):
@@ -82,39 +97,44 @@ def _at(bars, minute):
     return b
 
 
-def _pnl(buys, sells, orders):
-    gross = sells - buys
-    cost = nifty_paper.costs(buys, sells, orders)
-    return {"gross": round(gross), "costs": round(cost), "pnl": round(gross - cost)}
+def fill(m, name, qty, price, why="", kind=""):
+    """One paper fill: minute of the day, contract, +bought / −sold quantity, price."""
+    return {"m": m, "name": name, "qty": qty, "price": round(price, 2), "why": why, "kind": kind}
+
+
+def hm(m):
+    return f"{m // 60:02d}:{m % 60:02d}"
 
 
 # ---------- straddle ----------
-def straddle(ce, pe, lot, strike):
-    """ce, pe: the day's 5-min candles of the two contracts."""
+def straddle(ce, pe, lot, strike, names, start=560, to_cost=None, live=False):
+    """ce, pe: the day's 5-min candles of the two contracts, names: their two names.
+    Returns fills; in live mode the exit may still be missing."""
     pm = {_m(b): b for b in pe}
-    both = [(b, pm[_m(b)]) for b in ce if _m(b) in pm and _m(b) >= 560]
-    if not both or _m(both[0][0]) > 565:
-        raise NoData("straddle: no 09:20 candle for both legs")
-    if _m(both[-1][0]) < EXIT and not any(
-            max(c[1] + p[1], c[4] + p[4]) >= SL_X * (both[0][0][1] + both[0][1][1]) for c, p in both):
-        raise NoData("straddle: candles stop before 15:10")
+    both = [(b, pm[_m(b)]) for b in ce if _m(b) in pm and _m(b) >= start]
+    if not both or _m(both[0][0]) > start + 5:
+        raise NoData(f"straddle: no {start // 60:02d}:{start % 60:02d} candle for both legs")
     c0, p0 = both[0]
     sold = c0[1] + p0[1]
     stop = sold * SL_X
-    out = None
-    for i, (c, p) in enumerate(both):
-        if _m(c) >= EXIT:
-            out = (c[1], p[1], _hm(c), "15:10")
-        elif i and c[1] + p[1] >= stop:
-            out = (c[1], p[1], _hm(c), "SL")
-        elif c[4] + p[4] >= stop:
-            out = (c[4], p[4], f"{c[0] + dt.timedelta(minutes=5):%H:%M}", "SL")
-        if out:
-            break
     q = lot * LOTS_STRADDLE
-    return {"strike": strike, "qty": q, "at": _hm(c0), "ce": c0[1], "pe": p0[1],
-            "ce_out": out[0], "pe_out": out[1], "out": out[2], "why": out[3],
-            **_pnl(q * (out[0] + out[1]), q * sold, 4)}
+    fills = [fill(_m(c0), names[0], -q, c0[1], "in", "straddle"), fill(_m(c0), names[1], -q, p0[1], "in", "straddle")]
+    for i, (c, p) in enumerate(both):
+        why = "SL" if stop > sold else "cost"
+        if _m(c) >= EXIT:
+            out = (c[1], p[1], _m(c), "15:10")
+        elif i and c[1] + p[1] >= stop:
+            out = (c[1], p[1], _m(c), why)
+        elif c[4] + p[4] >= stop:
+            out = (c[4], p[4], _m(c) + 5, why)
+        else:
+            if to_cost and c[4] + p[4] <= sold * to_cost:
+                stop = min(stop, sold)
+            continue
+        return fills + [fill(out[2], n, q, px, out[3], "straddle") for n, px in zip(names, out)]
+    if not live:
+        raise NoData("straddle: candles stop before 15:10")
+    return fills
 
 
 # ---------- options merged: signals on the future ----------
@@ -163,7 +183,7 @@ def quiet_day(days, day):
     return "NR7" if nr7 else "inside" if inside else None
 
 
-def fut_trades(fut, day):
+def fut_trades(fut, day, ema_exit=True, live=False):
     """Trades of the day on the future: list of
     {kind, side, i, entry, stop, exits: [(candle index, fraction, level or None, why)]}.
     level None = filled at that candle's open. Indexes are into the day's candles."""
@@ -171,7 +191,7 @@ def fut_trades(fut, day):
     tb = days.get(day)
     if not tb:
         raise NoData("no futures candles for the day")
-    if _m(tb[0]) != 555 or _m(tb[-1]) < EXIT:
+    if _m(tb[0]) != 555 or (_m(tb[-1]) < EXIT and not live):
         raise NoData("futures candles of the day are incomplete")
     quiet = quiet_day(days, day)
     prev = [d for d in sorted(days) if d < day]
@@ -192,7 +212,7 @@ def fut_trades(fut, day):
             s = _hybrid_signal(bars, n0 + k, vw, pdc, e9, e21, htf)
             if s:
                 done.add("hybrid")
-                out.append(_manage(tb, k + 1, "hybrid", *s, e21[n0:]))
+                out.append(_manage(tb, k + 1, "hybrid", *s, e21[n0:] if ema_exit else None))
         if quiet and "quiet" not in done and 575 <= t <= 720:
             s = ((1, lo) if b[4] > hi and b[4] / lo <= 1.008 else
                  (-1, hi) if b[4] < lo and hi / b[4] <= 1.008 else None)
@@ -218,7 +238,7 @@ def _manage(tb, i0, kind, side, stop, e21):
         if _m(b) >= EXIT:
             t["exits"].append((i, left, None, "15:10"))
             break
-        if half and i > i0 and (tb[i - 1][4] - e21[i - 1]) * side < 0:
+        if e21 and half and i > i0 and (tb[i - 1][4] - e21[i - 1]) * side < 0:
             t["exits"].append((i, left, None, "EMA21"))
             break
         if (against - stop) * side <= 0:
@@ -249,7 +269,8 @@ def option_price(fb, ob, level, cp):
     return round(min(max(px, ob[3]), ob[2]), 2)
 
 
-def price_trade(t, tb, opt, lot, strike):
+def price_trade(t, tb, opt, lot, name):
+    """Fills of one trade in the option contract `name`."""
     cp = "CE" if t["side"] > 0 else "PE"
     om = {_m(b): b for b in opt}
     q = lot * LOTS_OPTIONS
@@ -257,43 +278,169 @@ def price_trade(t, tb, opt, lot, strike):
     def candle(i):
         b = om.get(_m(tb[i]))
         if b is None:
-            raise NoData(f"no {strike} {cp} candle at {_hm(tb[i])}")
+            raise NoData(f"no {label(name)} candle at {_hm(tb[i])}")
         return b
-    buy = candle(t["i"])[1]
-    exits = [{"qty": round(q * f), "price": option_price(tb[i], candle(i), lvl, cp),
-              "at": _hm(tb[i]), "why": why} for i, f, lvl, why in t["exits"]]
-    sold = sum(x["qty"] * x["price"] for x in exits)
-    return {"kind": t["kind"], "setup": t.get("setup"), "side": t["side"], "strike": strike, "cp": cp,
-            "qty": q, "at": t["at"], "buy": buy, "fut": t["entry"], "fut_sl": t["stop"],
-            "exits": exits, **_pnl(q * buy, sold, 1 + len(exits))}
+    return [fill(_m(tb[t["i"]]), name, q, candle(t["i"])[1], "in", t["kind"])] + [
+        fill(_m(tb[i]), name, -round(q * f), option_price(tb[i], candle(i), lvl, cp), why, t["kind"])
+        for i, f, lvl, why in t["exits"]]
+
+
+# ---------- P&L of a list of fills ----------
+def _groups(fills):
+    out = {}
+    for f in sorted(fills, key=lambda f: f["m"]):
+        out.setdefault(f["m"], []).append(f)
+    return sorted(out.items())
+
+
+def curve(fills, bars):
+    """[(minute, P&L before costs, open positions, last prices)] at every 5-min close and
+    right after every fill. bars: {name: the day's candles}."""
+    closes = {}
+    for n in {f["name"] for f in fills}:
+        for b in bars.get(n) or []:
+            closes.setdefault(_m(b) + 5, {})[n] = b[4]
+    events = [(m, 1, g) for m, g in _groups(fills)] + [(m, 0, c) for m, c in closes.items()]
+    cash, pos, last, out = 0.0, {}, {}, []
+    for m, is_fill, x in sorted(events, key=lambda e: e[:2]):
+        if is_fill:
+            for f in x:
+                last[f["name"]] = f["price"]
+                cash -= f["qty"] * f["price"]
+                pos[f["name"]] = pos.get(f["name"], 0) + f["qty"]
+        else:
+            last.update(x)
+        if pos:
+            out.append((m, cash + sum(q * last[n] for n, q in pos.items() if q),
+                        {n: q for n, q in pos.items() if q}, dict(last)))
+    return out
+
+
+def cap_loss(fills, bars, limit):
+    """The day ends once its P&L is down `limit` at a 5-min close or a fill: open positions are
+    sold at that price and later trades don't happen. Returns (fills, minute or None)."""
+    for m, pnl, pos, last in curve(fills, bars):
+        if pnl <= -limit and m < EXIT:
+            kind = {f["name"]: f["kind"] for f in fills if f["m"] <= m}
+            keep, held = [], {}
+            for f in fills:            # what happened up to this point
+                if f["m"] < m or (f["m"] == m and f["why"] != "in"):
+                    keep.append(f)
+                    held[f["name"]] = held.get(f["name"], 0) + f["qty"]
+            return keep + [fill(m, n, -q, last[n], "day limit", kind[n]) for n, q in held.items() if q], m
+    return fills, None
+
+
+def result(fills, bars, limit_at=None):
+    """Close, highest and lowest P&L of the day (before costs, as Tradetron shows them) and the
+    P&L after costs. Without candles the close is still right, max and min are None."""
+    pts = curve(fills, bars)
+    buys = sum(f["qty"] * f["price"] for f in fills if f["qty"] > 0)
+    sells = -sum(f["qty"] * f["price"] for f in fills if f["qty"] < 0)
+    gross = pts[-1][1] if pts else 0
+    priced = all(bars.get(f["name"]) for f in fills)
+    hi, lo = max(pts, key=lambda p: p[1], default=None), min(pts, key=lambda p: p[1], default=None)
+    out = {"fills": fills, "close": round(gross), "open": bool(pts and pts[-1][2]),
+           "net": round(gross - (nifty_paper.costs(buys, sells, len(fills)) if fills else 0)),
+           "max": round(max(hi[1], 0)) if hi and priced else None if fills else 0,
+           "min": round(min(lo[1], 0)) if lo and priced else None if fills else 0}
+    if fills and priced:
+        out["max_at"], out["min_at"] = hm(hi[0]), hm(lo[0])
+    if limit_at:
+        out["limit_at"] = hm(limit_at)
+    return out
 
 
 # ---------- one day ----------
-def run_day(day, fut, spot, expiries, lot, get):
-    """fut: ≥ 8 days of futures candles; spot: Nifty index candles; get(names) → {name: bars}."""
+def label(name):
+    """NO20270105C25400 → 25400 CE."""
+    return f"{name[11:]} {name[10]}E"
+
+
+def run_day(day, fut, spot, expiries, lot, get, upto=None):
+    """All four of our versions: {expiry, straddle, straddle_new, options, options_new, errors}.
+    fut: ≥ 8 days of futures candles; spot: Nifty index candles; get(names) → {name: bars}.
+    upto None: the whole day, anything missing raises NoData. upto = minute of the day: live,
+    only candles closed by then; a version without data is left out and named in errors."""
+    live = upto is not None
     exp = expiry_for(expiries, day)
     if not exp:
         raise NoData("no weekly expiry in the id map")
-    sp = by_day(spot).get(day)
+
+    def closed(rows):
+        return [b for b in rows or [] if not live or _m(b) + 5 <= upto]
+    sp = closed(by_day(spot).get(day))
     if not sp:
         raise NoData("no Nifty index candles for the day")
+    fut = [b for b in fut if b[0].date().isoformat() != day or not live or _m(b) + 5 <= upto]
     tb = by_day(fut).get(day) or []
-    trades = fut_trades(fut, day)
-    k0 = atm(_at(sp, 560)[1])
-    ks = [atm(_at(sp, _m(tb[t["i"]]))[1]) for t in trades]
-    names = {opt_name(exp, k0, "CE"), opt_name(exp, k0, "PE")}
-    names |= {opt_name(exp, k, "CE" if t["side"] > 0 else "PE") for t, k in zip(trades, ks)}
-    got = get(sorted(names))
+    out, plan, errors = {}, {}, {}
 
-    def leg(k, cp):
-        rows = by_day(got.get(opt_name(exp, k, cp)) or []).get(day)
-        if not rows:
-            raise NoData(f"no candles for {exp} {k} {cp}")
-        return rows
-    return {"expiry": exp,
-            "straddle": [straddle(leg(k0, "CE"), leg(k0, "PE"), lot, k0)],
-            "options": [price_trade(t, tb, leg(k, "CE" if t["side"] > 0 else "PE"), lot, k)
-                        for t, k in zip(trades, ks)]}
+    def attempt(key, fn):
+        try:
+            return fn()
+        except NoData as e:
+            if not live:
+                raise
+            errors[key] = str(e)
+
+    for key, start in (("straddle", 560), ("straddle_new", START_NEW)):
+        if live and upto < start + 5:
+            continue
+        k = attempt(key, lambda: atm(_at(sp, start)[1]))
+        if k:
+            plan[key] = (k, [opt_name(exp, k, "CE"), opt_name(exp, k, "PE")])
+    for key, itm in (("options", 0), ("options_new", ITM)):
+        def legs():
+            res = []
+            for t in fut_trades(fut, day, ema_exit=not itm, live=live):
+                k = atm(_at(sp, _m(tb[t["i"]]))[1]) - t["side"] * itm
+                res.append((t, opt_name(exp, k, "CE" if t["side"] > 0 else "PE")))
+            return res
+        if live and upto < 575:
+            continue
+        r = attempt(key, legs)
+        if r is not None:
+            plan[key] = r
+    names = {n for k in ("straddle", "straddle_new") if k in plan for n in plan[k][1]}
+    names |= {n for k in ("options", "options_new") for _, n in plan.get(k, [])}
+    bars = {n: closed(by_day(b).get(day)) for n, b in (get(sorted(names)) if names else {}).items()}
+
+    def leg(n):
+        if not bars.get(n):
+            raise NoData(f"no candles for {exp} {label(n)}")
+        return bars[n]
+
+    def do(key):
+        if key.startswith("straddle"):
+            k, (c, p) = plan[key]
+            new = key.endswith("_new")
+            return result(straddle(leg(c), leg(p), lot, k, (c, p), START_NEW if new else 560,
+                                   TO_COST if new else None, live), bars)
+        fills = [f for t, n in plan[key] for f in price_trade(t, tb, leg(n), lot, n)]
+        at = None
+        if key == "options_new":
+            fills, at = cap_loss(fills, bars, DAY_LIMIT)
+        return result(fills, bars, at)
+    for key in OURS:
+        if key in plan:
+            r = attempt(key, lambda: do(key))
+            if r is not None:
+                out[key] = r
+    return {"expiry": exp, **out, "errors": errors}
+
+
+def tradetron_day(raw, get):
+    """Tradetron's own fills of one day ({"straddle": [...], "options": [...]} from
+    state/tradetron.json) as results. Its max and min need our candles of its contracts."""
+    fills = {k: [fill(f["m"], f["name"], f["qty"], f["price"]) for f in raw[k]] for k in GROUPS if k in raw}
+    names = sorted({f["name"] for fs in fills.values() for f in fs})
+    try:
+        bars = {n: b for n, b in (get(names) if names else {}).items()}
+    except Exception as e:
+        print("no candles for Tradetron's contracts", repr(e))
+        bars = {}
+    return {k: result(fs, bars) for k, fs in fills.items()}
 
 
 def settle(doc, now, fetch):
@@ -305,7 +452,7 @@ def settle(doc, now, fetch):
         if day > today or (day == today and f"{now:%H:%M}" < SETTLE_FROM):
             continue
         try:
-            doc.setdefault("days", {})[day] = fetch(day)
+            doc.setdefault("days", {}).setdefault(day, {}).update(fetch(day))
             doc["pending"].remove(day)
             doc.get("errors", {}).pop(day, None)
             out.append(day)
@@ -317,36 +464,98 @@ def settle(doc, now, fetch):
     return out
 
 
-def total(doc, key, day=None):
-    return sum(t["pnl"] for d, r in doc.get("days", {}).items() if day in (None, d) for t in r[key])
+# ---------- messages ----------
+def deals(fills):
+    """Fills as short lines, one per position: '25400 CE + PE sold 305.95 at 09:20 → 382.70 at 13:14 (SL)'."""
+    out, groups = [], {}
+    short = [f for f in fills if f["qty"] < 0]
+    if fills and fills[0]["qty"] < 0 and len({f["name"] for f in fills}) == 2:      # a straddle
+        q = max(-f["qty"] for f in short)
+        sold = sum(-f["qty"] * f["price"] for f in short) / q
+        ks = " / ".join(dict.fromkeys(f["name"][11:] for f in short))
+        s = f"{ks} CE + PE sold {sold:.2f} at {hm(fills[0]['m'])}"
+        back = [f for f in fills if f["qty"] > 0]
+        if back:
+            why = f" ({back[-1]['why']})" if back[-1]["why"] else ""
+            s += f" → {sum(f['qty'] * f['price'] for f in back) / q:.2f} at {hm(back[-1]['m'])}{why}"
+        return [s]
+    for f in fills:
+        groups.setdefault((f["kind"], f["name"]), []).append(f)
+    for (_, n), fs in groups.items():
+        ins, outs = [f for f in fs if f["qty"] > 0], [f for f in fs if f["qty"] < 0]
+        s = f"{label(n)} " + ", ".join(f"{f['price']:g} at {hm(f['m'])}" for f in ins)
+        if outs:
+            s += " → " + ", ".join(f"{f['price']:g} at {hm(f['m'])}" + (f" ({f['why']})" if f["why"] else "")
+                                   for f in outs)
+        out.append(s)
+    return out
+
+
+ROWS = (("Tradetron", "tt"), ("Our copy", ""), ("New rules", "_new"))
+
+
+def _res(day, key, suffix):
+    return (day.get("tradetron") or {}).get(key) if suffix == "tt" else day.get(key + suffix)
+
+
+def full(day):
+    """All six results are there."""
+    return all(_res(day, k, x) for k in GROUPS for _, x in ROWS)
 
 
 def lines(doc, today):
-    """Telegram lines of one settled day, plus the running total."""
+    """The day's card: 6 P&Ls with close, highest and lowest, then the totals so far."""
     import tables as T
-    if not doc.get("days") and not doc.get("pending"):
-        return []
-    res = doc.get("days", {}).get(today)
-    out = ["Paper test, not a signal."]
-    out.append(T.table(["Strategy", "Today", "Total"],
-                       [[n, T.num(total(doc, k, today)) if res else "wait", T.num(total(doc, k))]
-                        for k, n in NAMES.items()],
-                       total=["Both", T.num(sum(total(doc, k, today) for k in NAMES)) if res else "wait",
-                              T.num(sum(total(doc, k) for k in NAMES))]))
-    if res:
-        for s in res["straddle"]:
-            out.append(f"• Straddle {s['strike']}: sold {s['ce'] + s['pe']:.2f}, out "
-                       f"{s['ce_out'] + s['pe_out']:.2f} at {s['out']} ({s['why']})")
-        for t in res["options"]:
-            ex = ", ".join(f"{x['price']:g} {x['why']}" for x in t["exits"])
-            out.append(f"• {t['kind'].title()} {t['strike']} {t['cp']}: {t['buy']:g} at {t['at']} → {ex}")
-        if not res["options"]:
-            out.append("• Options merged: no signal today")
-    waiting = [d for d in doc.get("pending", [])]
-    if waiting:
-        out.append(f"Waiting for option candles: {', '.join(waiting)} (tried again on the next run)")
-    lost = [d for d in doc.get("errors", {}) if d not in waiting]
-    if lost:
-        out.append(f"No data, not counted: {', '.join(lost)}")
-    out.append(f"<i>Straddle 1 lot, options {LOTS_OPTIONS} lots, after costs, since {doc.get('start', today)}.</i>")
+    day = doc.get("days", {}).get(today, {})
+    out = ["Paper test, not a signal. No real orders.", ""]
+    for key, title in GROUPS.items():
+        rows, notes = [], []
+        for name, x in ROWS:
+            r = _res(day, key, x)
+            rows.append([name] + ([T.num(r["close"]), T.num(r["max"]), T.num(r["min"])] if r else ["wait", "–", "–"]))
+            if r:
+                notes += [f"• {name}: {d}" for d in deals(r["fills"])] or [f"• {name}: no trade"]
+                if r.get("limit_at"):
+                    notes.append(f"• {name}: ₹{DAY_LIMIT:,} day limit hit at {r['limit_at']}")
+        out += [f"<b>{title}</b>", T.table(["", "Close", "Max", "Min"], rows), *notes, ""]
+    days = [d for d in sorted(doc.get("days", {})) if d <= today and full(doc["days"][d])]
+    if days:
+        tot = lambda k, x: T.num(sum(_res(doc["days"][d], k, x)["net"] for d in days))
+        out += [f"<b>Total after costs</b> · {len(days)} day{'s' if len(days) > 1 else ''}",
+                T.table(["", "Straddle", "Options"], [[n, tot("straddle", x), tot("options", x)] for n, x in ROWS])]
+    if not full(day):
+        miss = [w for w, bad in (("Tradetron's results", not all(_res(day, k, "tt") for k in GROUPS)),
+                                 ("our option prices", not all(day.get(k) for k in OURS))) if bad]
+        out.append(f"⏳ Waiting for {' and '.join(miss)}. This card is sent again when they arrive.")
+    out.append("<i>Close, max and min are before costs, as on Tradetron's screen. Max and min are read "
+               "every 5 minutes. Totals count only days with all six results.</i>")
+    return out
+
+
+def live_lines(res, seen):
+    """Messages for fills not reported yet. seen: list of ids, extended here."""
+    import tables as T
+    titles = {"straddle": "Straddle", "options": "Options"}
+    out = []
+    for key in OURS:
+        r = res.get(key)
+        if not r:
+            continue
+        count, fresh = {}, []
+        for f in r["fills"]:
+            base = f"{key}:{f['kind']}:{f['name']}:{f['qty'] > 0}"
+            count[base] = count.get(base, 0) + 1
+            if f"{base}:{count[base]}" not in seen:
+                seen.append(f"{base}:{count[base]}")
+                fresh.append(f)
+        who = titles[key.split("_")[0]] + (" · new rules" if key.endswith("_new") else " · Tradetron copy")
+        for f in fresh:
+            act = "🟢 BUY" if f["qty"] > 0 else "🔴 SELL"
+            what = "entry" if f["why"] == "in" else f"exit, {f['why']}"
+            out.append(f"{act} {abs(f['qty'])} × {label(f['name'])} at {f['price']:g} · {hm(f['m'])} ({what})\n   {who}")
+    if out:
+        out += ["", T.table(["P&L now", "Now", "Max", "Min"],
+                            [[titles[k.split("_")[0]][:8] + (" new" if k.endswith("_new") else ""),
+                              T.num(res[k]["close"]), T.num(res[k]["max"]), T.num(res[k]["min"])]
+                             for k in OURS if res.get(k)])]
     return out
