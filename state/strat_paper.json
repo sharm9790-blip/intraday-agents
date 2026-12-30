@@ -4,5 +4,12 @@
   "2026-12-30"
  ],
  "days": {},
- "errors": {}
+ "errors": {},
+ "live": {
+  "date": "2026-12-30",
+  "seen": [],
+  "warned": true,
+  "at": "14:20"
+ },
+ "cards": {}
 }
