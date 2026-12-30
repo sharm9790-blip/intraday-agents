@@ -340,7 +340,7 @@ class TestMenu(unittest.TestCase):
     def test_menu_is_sent_once_and_strangers_get_nothing(self):
         up = [{"update_id": 5, "message": {"chat": {"id": 1}, "text": "/help"}},
               {"update_id": 6, "message": {"chat": {"id": 99}, "text": "/today"}}]
-        with tempfile.TemporaryDirectory() as d, mock.patch.dict(os.environ, {"TELEGRAM_CHAT_ID": "1"}), \
+        with tempfile.TemporaryDirectory() as d, mock.patch.dict(os.environ, {"TELEGRAM_CHAT_ID": "1", "DRY_RUN": ""}), \
                 mock.patch.object(watch, "telegram") as send, mock.patch.object(mytrade, "tg", return_value=True) as tg, \
                 mock.patch.object(mytrade, "get_updates", side_effect=[up, []]):
             mytrade.main(d), mytrade.main(d)
