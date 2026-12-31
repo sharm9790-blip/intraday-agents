@@ -1,20 +1,18 @@
 {
- "date": "2026-12-30",
+ "date": "2026-12-31",
  "expiry": "2027-01-05",
  "lot": 65,
  "pos": {},
  "fills": {},
  "stats": {},
- "bad": {
-  "straddle": "started after the entry time",
-  "straddle_new": "started after the entry time"
- },
+ "bad": {},
  "last": {
-  "NIFTYFUT": 25217.2
+  "NIFTYFUT": 25180.9
  },
  "ok_at": {},
- "slot": 905,
+ "slot": null,
  "seen": [],
- "done": true,
- "look": 910
+ "done": false,
+ "look": 555,
+ "look_s": 33339
 }
