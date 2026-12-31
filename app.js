@@ -42,6 +42,12 @@ function firsts(all, ss) {
   for (const d of Object.keys(all).sort()) for (const s of ss) for (const v of VK) if (get(all[d], s.key, v)) f[s.key + v] ??= d;
   return f;
 }
+/* Run numbers, as {strategy: {day: n}}. One run = one day on which any version of it traded. */
+function runs(all, ss) {
+  const out = {};
+  for (const s of ss) { let n = 0; out[s.key] = {}; for (const d of Object.keys(all).sort()) if (VK.some(v => get(all[d], s.key, v)?.fills.length)) out[s.key][d] = ++n; }
+  return out;
+}
 function cutoff() {
   const r = $("f-range").value;
   if (r === "all") return "";
@@ -53,7 +59,7 @@ function scope() {
   return { all, ss: every.filter(s => !pick || s.key === pick), list: Object.keys(all).filter(d => d >= from).sort() };
 }
 function orders(all, ss, list, vs) {
-  const out = [];
+  const out = [], run = runs(all, ss);
   for (const d of list) for (const s of ss) for (const v of vs) {
     const r = get(all[d], s.key, v), held = {};
     for (const f of [...(r?.fills || [])].sort((a, b) => a.m - b.m)) {
@@ -61,7 +67,7 @@ function orders(all, ss, list, vs) {
       let p = null;
       if (closing) { const q = Math.min(Math.abs(f.qty), Math.abs(h.q)); p = (f.price - h.avg) * q * Math.sign(h.q); h.q += f.qty; }
       else { h.avg = (h.avg * Math.abs(h.q) + f.price * Math.abs(f.qty)) / (Math.abs(h.q) + Math.abs(f.qty)); h.q += f.qty; }
-      out.push({ d, s, v, f, p, closing, why: WHY[f.why] || f.why || (closing ? "Exit" : "Entry") });
+      out.push({ d, run: run[s.key][d], s, v, f, p, closing, why: WHY[f.why] || f.why || (closing ? "Exit" : "Entry") });
     }
   }
   return out;
@@ -70,7 +76,7 @@ function orders(all, ss, list, vs) {
 /* ---------- shared pieces ---------- */
 function orderTable(rows, full) {
   if (!rows.length) return `<p class="empty">No orders ${full ? "match these filters" : "on this day"}.</p>`;
-  return `<div class="scroll"><table><thead><tr>${full ? `<th class="l">Date</th>` : ""}<th class="l">Time</th><th class="l">Contract</th><th class="l">Order</th><th>Qty</th><th>Price</th><th>P&L</th><th class="l">Reason</th><th class="l">Version</th>${full ? `<th class="l">Strategy</th>` : ""}</tr></thead><tbody>${rows.map(o => `<tr>${full ? `<td class="l">${date(o.d)}</td>` : ""}<td class="l">${esc(o.f.t || hm(o.f.m))}</td><td class="l">${esc(contract(o.f.name))}</td><td class="l b">${o.f.qty > 0 ? "Buy" : "Sell"}</td><td>${Math.abs(o.f.qty)}</td><td>${num(o.f.price)}</td><td>${o.p == null ? "" : pnl(o.p)}</td><td class="l">${esc(o.why)}</td><td class="l">${key(o.v)}</td>${full ? `<td class="l">${esc(o.s.name)}</td>` : ""}</tr>`).join("")}</tbody></table></div>`;
+  return `<div class="scroll"><table><thead><tr>${full ? `<th class="l">Date</th><th>Run</th>` : ""}<th class="l">Time</th><th class="l">Contract</th><th class="l">Order</th><th>Qty</th><th>Price</th><th>P&L</th><th class="l">Reason</th><th class="l">Version</th>${full ? `<th class="l">Strategy</th>` : ""}</tr></thead><tbody>${rows.map(o => `<tr>${full ? `<td class="l">${date(o.d)}</td><td>${o.run}</td>` : ""}<td class="l">${esc(o.f.t || hm(o.f.m))}</td><td class="l">${esc(contract(o.f.name))}</td><td class="l b">${o.f.qty > 0 ? "Buy" : "Sell"}</td><td>${Math.abs(o.f.qty)}</td><td>${num(o.f.price)}</td><td>${o.p == null ? "" : pnl(o.p)}</td><td class="l">${esc(o.why)}</td><td class="l">${key(o.v)}</td>${full ? `<td class="l">${esc(o.s.name)}</td>` : ""}</tr>`).join("")}</tbody></table></div>`;
 }
 function idea(s, r, v) {
   if (!r) return "Waiting for data.";
@@ -94,6 +100,10 @@ function positions(s, day) {
   if (!rows.length) return `<p class="empty">No positions. ${esc(s.noTrade)}</p>`;
   return `<div class="scroll"><table><thead><tr><th class="l">Contract</th><th class="l">Version</th><th>Open qty</th><th>Entry</th><th>LTP / exit</th><th>P&L</th></tr></thead><tbody>${rows.map(r => `<tr><td class="l">${esc(contract(r.n))}</td><td class="l">${key(r.v)}</td><td>${r.p.q || "Closed"}</td><td>${num(r.p.in.price)}</td><td>${r.ltp == null ? "–" : num(r.ltp)}</td><td>${pnl(r.pl)}</td></tr>`).join("")}</tbody></table></div>`;
 }
+function daily(s, all, ran, run, shown) {
+  const vs = VK.filter(v => ran[s.key + v]), list = Object.keys(all).filter(d => vs.some(v => get(all[d], s.key, v))).sort().reverse(), net = (d, v) => get(all[d], s.key, v)?.net ?? null;
+  return `<div class="scroll tall"><table><thead><tr><th class="l">Run</th><th class="l">Date</th>${vs.map(v => `<th>${key(v)}</th>`).join("")}<th></th></tr></thead><tbody><tr class="day"><td class="l" colspan="2">Total, ${list.length} day${list.length === 1 ? "" : "s"}</td>${vs.map(v => `<td>${pnl(list.reduce((a, d) => a + (net(d, v) || 0), 0))}</td>`).join("")}<td></td></tr>${list.map(d => `<tr${d === shown ? ` class="sel"` : ""}><td class="l b">${run[s.key][d] ? "Run " + run[s.key][d] : `<span class="sub">No trade</span>`}</td><td class="l">${date(d)}${all[d].running ? " (running)" : ""}</td>${vs.map(v => `<td>${pnl(net(d, v))}</td>`).join("")}<td>${d === shown ? `<span class="sub">Showing</span>` : `<button data-show="${esc(d)}">Show</button>`}</td></tr>`).join("")}</tbody></table></div><p class="sub pad">P&L after costs. A run is one day on which this strategy traded, counted from the start of the paper log.</p>`;
+}
 function rules(s) {
   if (!s.rules) return `<p class="empty">Rules not written yet. Add them in strategies.js.</p>`;
   const li = a => `<ul>${a.map(x => `<li>${esc(x)}</li>`).join("")}</ul>`;
@@ -103,7 +113,7 @@ function rules(s) {
 /* ---------- views ---------- */
 const VIEW = {
   deployed() {
-    const all = days(), ss = strategies(all), d = Object.keys(all).sort().pop(), ran = firsts(all, ss);
+    const all = days(), pick = $("f-strat").value, ss = strategies(all).filter(s => !pick || s.key === pick), last = Object.keys(all).sort().pop(), d = all[$("f-day").value] ? $("f-day").value : last, ran = firsts(all, ss), run = runs(all, ss);
     if (!d) return `<p class="empty">No results yet. The first ones arrive on the next market day after 09:25.</p>`;
     const day = all[d], now = ist().day === d;
     const tot = v => { const r = ss.map(s => get(day, s.key, v)).filter(Boolean); return r.length ? r.reduce((a, x) => a + x.net, 0) : null; };
@@ -111,15 +121,15 @@ const VIEW = {
     const lo = Math.min(0, ...res.map(r => r.min ?? r.close)), hi = Math.max(0, ...res.map(r => r.max ?? r.close)), at = x => 4 + (x - lo) / (hi - lo || 1) * 92;
     const bar = (r, v) => { const a = r.min ?? Math.min(0, r.close), b = r.max ?? Math.max(0, r.close);
       return `<div class="range" style="--c:var(--${v})" tabindex="0" data-tip="${esc(`${VERS[v]}\nHigh ${money(b)}${r.max_at ? " at " + r.max_at : ""}\nLow ${money(a)}${r.min_at ? " at " + r.min_at : ""}\n${r.open ? "Now" : "Close"} ${money(r.close)}`)}"><i class="z" style="left:${at(0)}%"></i><i class="t" style="left:${at(a)}%;width:${at(b) - at(a)}%"></i><i class="p" style="left:${at(r.close)}%"></i></div>`; };
-    return `<h1>${day.running ? "Today so far" : now ? "Today's result" : "Last result"}, ${date(d)}</h1>
-      <p class="sub">All strategies together, after costs. The three versions run the same strategies side by side, so don't add them up.</p>
+    return `<h1>${day.running ? "Today so far" : now ? "Today's result" : d === last ? "Last result" : "Result"}, ${date(d)}</h1>
+      <p class="sub">${pick ? esc(ss[0].name) : "All strategies together"}, after costs. The three versions run the same strategies side by side, so don't add them up.</p>
       <div class="totals">${VK.map(v => `<div>${key(v)}<b>${tot(v) == null ? `<span class="sub">Waiting</span>` : pnl(tot(v))}</b></div>`).join("")}</div>` +
       ss.map(s => {
         const rs = VK.map(v => get(day, s.key, v)), some = rs.filter(Boolean), isOpen = some.some(r => r.open), traded = some.some(r => r.fills.length);
         const badge = !some.length ? "Waiting" : isOpen ? "Position open" : traded ? "Exited" : "No trade";
-        const tab = open[s.key], T = { idea: "Today's idea", positions: "Positions", orders: "Orders", rules: "Rules" };
-        const pane = tab === "idea" ? `<div class="pad two">${VK.filter(v => ran[s.key + v]).map(v => `<div><h3>${key(v)}</h3>${esc(idea(s, get(day, s.key, v), v))}</div>`).join("")}</div>` : tab === "positions" ? positions(s, day) : tab === "orders" ? orderTable(orders(all, [s], [d], VK)) : tab === "rules" ? rules(s) : "";
-        return `<section class="card"><div class="head"><div><h2>${esc(s.name)}</h2><p class="sub">${esc([s.size, day.expiry && "expiry " + date(day.expiry)].filter(Boolean).join(", "))}</p></div><span class="badge ${isOpen ? "open" : ""}">${badge}</span></div>
+        const tab = open[s.key], T = { daily: "Daily P&L", idea: now ? "Today's idea" : "Idea", positions: "Positions", orders: "Orders", rules: "Rules" };
+        const pane = tab === "daily" ? daily(s, all, ran, run, d) : tab === "idea" ? `<div class="pad two">${VK.filter(v => ran[s.key + v]).map(v => `<div><h3>${key(v)}</h3>${esc(idea(s, get(day, s.key, v), v))}</div>`).join("")}</div>` : tab === "positions" ? positions(s, day) : tab === "orders" ? orderTable(orders(all, [s], [d], VK)) : tab === "rules" ? rules(s) : "";
+        return `<section class="card"><div class="head"><div><h2>${esc(s.name)}</h2><p class="sub">${esc([run[s.key][d] && "Run " + run[s.key][d], date(d), s.size, day.expiry && "expiry " + date(day.expiry)].filter(Boolean).join(", "))}</p></div><span class="badge ${isOpen ? "open" : ""}">${badge}</span></div>
         <div class="scroll"><table><thead><tr><th class="l">Version</th><th>${isOpen ? "P&L now" : "P&L"}</th><th>After costs</th><th>Day high</th><th>Day low</th><th class="l rcol" style="width:32%">Low to high, dot = ${isOpen ? "now" : "close"}</th></tr></thead><tbody>${VK.map((v, i) => { const r = rs[i];
           if (!ran[s.key + v]) return "";
           return `<tr><td class="l">${key(v)}</td>${r ? `<td>${pnl(r.close)}</td><td class="b">${pnl(r.net)}</td><td>${pnl(r.max)}</td><td>${pnl(r.min)}</td><td class="rcol">${r.fills.length ? bar(r, v) : `<span class="sub">No trade</span>`}</td>` : `<td colspan="5" class="l sub">Waiting for data</td>`}</tr>`; }).join("")}</tbody></table></div>
@@ -133,10 +143,10 @@ const VIEW = {
   history() {
     const { all, ss, list } = scope();
     if (!list.length) return `<h1>History</h1><p class="empty">No days in this period.</p>`;
-    const cells = rs => VK.map((v, i) => `<td>${pnl(rs[i])}</td>`).join("");
+    const run = runs(all, ss), cells = rs => VK.map((v, i) => `<td>${pnl(rs[i])}</td>`).join("");
     return `<h1>History</h1><p class="sub" style="margin-bottom:16px">P&L of every day after costs. Open a day to see its orders.</p><section class="card"><div class="scroll"><table><thead><tr><th class="l">Day</th>${VK.map(v => `<th>${key(v)}</th>`).join("")}<th></th></tr></thead><tbody>${[...list].reverse().map(d => {
       const net = (s, v) => get(all[d], s.key, v)?.net ?? null, sum = v => { const a = ss.map(s => net(s, v)).filter(x => x != null); return a.length ? a.reduce((x, y) => x + y, 0) : null; };
-      return `<tr class="day"><td class="l">${date(d)}${all[d].running ? " (running)" : ""}</td>${cells(VK.map(sum))}<td><button data-day="${esc(d)}" aria-expanded="${open.day === d}">${open.day === d ? "Hide" : "Orders"}</button></td></tr>` + ss.map(s => `<tr><td class="l wrapc">${esc(s.name)}</td>${cells(VK.map(v => net(s, v)))}<td></td></tr>`).join("") + (open.day === d ? `<tr><td colspan="5" class="l" style="padding:0">${orderTable(orders(all, ss, [d], VK))}</td></tr>` : "");
+      return `<tr class="day"><td class="l">${date(d)}${all[d].running ? " (running)" : ""}</td>${cells(VK.map(sum))}<td><button data-day="${esc(d)}" aria-expanded="${open.day === d}">${open.day === d ? "Hide" : "Orders"}</button></td></tr>` + ss.map(s => `<tr><td class="l wrapc">${esc(s.name)} <span class="sub">${run[s.key][d] ? "Run " + run[s.key][d] : "No trade"}</span></td>${cells(VK.map(v => net(s, v)))}<td></td></tr>`).join("") + (open.day === d ? `<tr><td colspan="5" class="l" style="padding:0">${orderTable(orders(all, ss, [d], VK))}</td></tr>` : "");
     }).join("")}</tbody></table></div></section>`;
   },
   reports() {
@@ -189,13 +199,19 @@ const page = () => VIEW[location.hash.slice(1)] ? location.hash.slice(1) : "depl
 function render() {
   const p = page();
   document.querySelectorAll("#nav a").forEach(a => a.hash === "#" + p ? a.setAttribute("aria-current", "page") : a.removeAttribute("aria-current"));
-  $("filters").hidden = p === "deployed" || !doc; $("l-ver").hidden = p !== "orders";
+  $("filters").hidden = !doc; $("l-ver").hidden = p !== "orders"; $("l-range").hidden = $("csv").hidden = p === "deployed"; $("l-day").hidden = p !== "deployed";
   $("problem").hidden = !failed;
   $("problem").textContent = doc ? "Couldn't reach the paper log, so this is the last saved copy. It will try again by itself." : "Couldn't reach the paper log. Check the internet connection, then press Refresh.";
   if (!doc) { $("view").innerHTML = failed ? "" : `<p class="empty">Loading the paper log…</p>`; return; }
   const sel = $("f-strat"), want = sel.value || sel.dataset.want || "", ss = strategies(days());
   if (sel.options.length !== ss.length + 1) { sel.innerHTML = `<option value="">All strategies</option>` + ss.map(s => `<option value="${esc(s.key)}">${esc(s.name)}</option>`).join(""); sel.value = want; if (sel.selectedIndex < 0) sel.value = ""; }
-  $("view").innerHTML = VIEW[p](); tip(); drawCurve();
+  /* The first choice follows the newest day; the list is only rebuilt when a day is added. */
+  const ds = Object.keys(days()).sort().reverse(), dl = $("f-day"), sig = ds.join();
+  if (dl.dataset.sig !== sig) { const w = dl.value; dl.dataset.sig = sig; dl.innerHTML = ds.map((d, i) => `<option value="${i ? esc(d) : ""}">${date(d)}${i ? "" : " (latest)"}</option>`).join(""); dl.value = w; if (dl.selectedIndex < 0) dl.value = ""; }
+  const pos = [...$("view").querySelectorAll(".scroll")].map(x => [x.scrollLeft, x.scrollTop]), same = $("view").dataset.p === p;   // a refresh keeps the place in long lists
+  $("view").innerHTML = VIEW[p](); $("view").dataset.p = p;
+  if (same) { const now = $("view").querySelectorAll(".scroll"); if (now.length === pos.length) now.forEach((x, i) => { [x.scrollLeft, x.scrollTop] = pos[i]; }); }
+  tip(); drawCurve();
   $("sync").textContent = readAt ? `Read ${new Date(readAt).toLocaleString("en-IN", { timeZone: "Asia/Kolkata", day: "numeric", month: "short", hour: "2-digit", minute: "2-digit", hour12: false })} IST` : "";
 }
 let busy = false;
@@ -213,6 +229,7 @@ async function load() {
 function tick() { const t = ist(), mkt = !["Sat", "Sun"].includes(t.wd) && t.m >= 555 && t.m <= 960; setTimeout(() => { (document.hidden ? Promise.resolve() : load()).then(tick); }, mkt ? 60000 : 600000); }
 $("view").addEventListener("click", e => {
   const b = e.target.closest("button"); if (!b) return;
+  if (b.dataset.show) { const l = $("f-day"); l.value = b.dataset.show; if (l.selectedIndex < 0) l.value = ""; render(); $("f-day").focus({ preventScroll: true }); scrollTo(0, 0); return; }
   if (b.dataset.t) open[b.dataset.s] = open[b.dataset.s] === b.dataset.t ? null : b.dataset.t; else if (b.dataset.day) open.day = open.day === b.dataset.day ? null : b.dataset.day;
   const q = b.dataset.t ? `[data-s="${CSS.escape(b.dataset.s)}"][data-t="${b.dataset.t}"]` : `[data-day="${b.dataset.day}"]`;
   render(); document.querySelector(q)?.focus({ preventScroll: true });
@@ -222,9 +239,9 @@ for (const ev of ["pointerout", "focusout"]) $("view").addEventListener(ev, e =>
 $("filters").addEventListener("change", () => { try { localStorage.setItem(CACHE + "-f", JSON.stringify([$("f-range").value, $("f-strat").value, $("f-ver").value])); } catch {} render(); });
 $("refresh").onclick = load;
 $("csv").onclick = () => {
-  const { all, ss, list } = scope(), v = $("f-ver").value, vs = page() === "orders" && v ? [v] : VK;
-  const rows = page() === "orders" ? [["Date", "Time", "Strategy", "Version", "Contract", "Order", "Qty", "Price", "P&L before costs", "Reason"], ...orders(all, ss, list, vs).map(o => [o.d, o.f.t || hm(o.f.m), o.s.name, VERS[o.v], contract(o.f.name), o.f.qty > 0 ? "Buy" : "Sell", Math.abs(o.f.qty), o.f.price, o.p == null ? "" : o.p.toFixed(2), o.why])]
-    : [["Date", "Strategy", "Version", "P&L before costs", "P&L after costs", "Day high", "Day low", "Orders"], ...list.flatMap(d => ss.flatMap(s => VK.flatMap(k => { const r = get(all[d], s.key, k); return r ? [[d, s.name, VERS[k], r.close, r.net, r.max ?? "", r.min ?? "", r.fills.length]] : []; })))];
+  const { all, ss, list } = scope(), run = runs(all, ss), v = $("f-ver").value, vs = page() === "orders" && v ? [v] : VK;
+  const rows = page() === "orders" ? [["Date", "Run", "Time", "Strategy", "Version", "Contract", "Order", "Qty", "Price", "P&L before costs", "Reason"], ...orders(all, ss, list, vs).map(o => [o.d, o.run, o.f.t || hm(o.f.m), o.s.name, VERS[o.v], contract(o.f.name), o.f.qty > 0 ? "Buy" : "Sell", Math.abs(o.f.qty), o.f.price, o.p == null ? "" : o.p.toFixed(2), o.why])]
+    : [["Date", "Run", "Strategy", "Version", "P&L before costs", "P&L after costs", "Day high", "Day low", "Orders"], ...list.flatMap(d => ss.flatMap(s => VK.flatMap(k => { const r = get(all[d], s.key, k); return r ? [[d, run[s.key][d] ?? "", s.name, VERS[k], r.close, r.net, r.max ?? "", r.min ?? "", r.fills.length]] : []; })))];
   const a = document.createElement("a"); a.href = URL.createObjectURL(new Blob(["\ufeff" + rows.map(r => r.map(c => `"${String(c).replace(/"/g, '""')}"`).join(",")).join("\r\n")], { type: "text/csv" })); a.download = `nifty-paper-${page()}-${ist().day}.csv`; a.click(); setTimeout(() => URL.revokeObjectURL(a.href), 5000);
 };
 addEventListener("hashchange", () => { render(); scrollTo(0, 0); });

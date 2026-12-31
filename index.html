@@ -11,7 +11,8 @@
 <main class="wrap">
   <p id="problem" class="problem" hidden></p>
   <form id="filters" class="filters" hidden>
-    <label>Period<select id="f-range"><option value="all">All time</option><option value="7">Last 7 days</option><option value="30">Last 30 days</option><option value="90">Last 90 days</option></select></label>
+    <label id="l-day">Day<select id="f-day"></select></label>
+    <label id="l-range">Period<select id="f-range"><option value="all">All time</option><option value="7">Last 7 days</option><option value="30">Last 30 days</option><option value="90">Last 90 days</option></select></label>
     <label>Strategy<select id="f-strat"></select></label>
     <label id="l-ver">Version<select id="f-ver"><option value="">All versions</option><option value="tt">Tradetron</option><option value="base">Our copy</option><option value="new">New rules</option></select></label>
     <button type="button" id="csv">Download CSV</button>
