@@ -56,31 +56,31 @@
  },
  "stats": {
   "straddle": {
-   "max": 806.0,
-   "max_at": "11:31",
+   "max": 926.25,
+   "max_at": "11:39",
    "min": -1163.5,
    "min_at": "10:08"
   },
   "straddle_new": {
-   "max": 926.25,
-   "max_at": "11:33",
+   "max": 975.0,
+   "max_at": "11:40",
    "min": -477.75,
    "min_at": "10:08"
   }
  },
  "bad": {},
  "last": {
-  "NIFTYFUT": 25220.1,
-  "NO20270105C25050": 180.1,
-  "NO20270105P25050": 110.75,
-  "NO20270105C25100": 152.35,
-  "NO20270105P25100": 132.1
+  "NIFTYFUT": 25223,
+  "NO20270105C25050": 181,
+  "NO20270105P25050": 108.65,
+  "NO20270105C25100": 152.8,
+  "NO20270105P25100": 130.2
  },
  "ok_at": {
-  "straddle": 41739,
-  "straddle_new": 41739
+  "straddle": 42039,
+  "straddle_new": 42039
  },
- "slot": 695,
+ "slot": 700,
  "seen": [
   "straddle:straddle:NO20270105C25050:False:1",
   "straddle:straddle:NO20270105P25050:False:1",
@@ -88,6 +88,6 @@
   "straddle_new:straddle:NO20270105P25100:False:1"
  ],
  "done": false,
- "look": 695,
- "look_s": 41739
+ "look": 700,
+ "look_s": 42039
 }
