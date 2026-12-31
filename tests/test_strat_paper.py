@@ -336,6 +336,8 @@ class TestMenu(unittest.TestCase):
         self.assertIn("22/12", self.ask(done, "days"))
         self.assertIn("1 day", self.ask(done, "/total"))
         self.assertIn("could not be read", self.ask({"live": empty}, "/today"))
+        self.assertIn(mytrade.SITE, self.ask({}, "/site"))
+        self.assertIn("/site", self.ask({}, "/help"))
         self.assertIn("switched off", self.ask(done, "BOUGHT SBIN 100"))
         # next morning, before the first live result: yesterday's card
         self.assertIn(DAY, self.ask(done, "/today", dt.datetime(2026, 12, 23, 9, 0, tzinfo=IST)))
