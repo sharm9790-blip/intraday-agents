@@ -170,7 +170,7 @@
  "live": {
   "date": "2026-12-31",
   "seen": [],
-  "at": "10:05",
+  "at": "10:10",
   "res": {
    "straddle": {
     "fills": [
@@ -193,13 +193,13 @@
       "t": "09:20:00"
      }
     ],
-    "close": -101,
-    "net": -176,
+    "close": -315,
+    "net": -390,
     "open": true,
     "max": 637,
-    "min": -1115,
+    "min": -1164,
     "max_at": "09:57",
-    "min_at": "09:21",
+    "min_at": "10:08",
     "live": true
    },
    "straddle_new": {
@@ -223,13 +223,13 @@
       "t": "09:45:00"
      }
     ],
-    "close": 299,
-    "net": 224,
+    "close": 133,
+    "net": 59,
     "open": true,
     "max": 650,
-    "min": -162,
+    "min": -478,
     "max_at": "10:00",
-    "min_at": "09:45",
+    "min_at": "10:08",
     "live": true
    },
    "options": {
