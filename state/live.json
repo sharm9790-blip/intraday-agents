@@ -2,17 +2,57 @@
  "date": "2026-12-31",
  "expiry": "2027-01-05",
  "lot": 65,
- "pos": {},
- "fills": {},
- "stats": {},
+ "pos": {
+  "straddle": {
+   "sold": 301.75,
+   "stop": 377.1875
+  }
+ },
+ "fills": {
+  "straddle": [
+   {
+    "m": 560,
+    "name": "NO20270105C25050",
+    "qty": -65,
+    "price": 169.25,
+    "why": "in",
+    "kind": "straddle",
+    "t": "09:20:00"
+   },
+   {
+    "m": 560,
+    "name": "NO20270105P25050",
+    "qty": -65,
+    "price": 132.5,
+    "why": "in",
+    "kind": "straddle",
+    "t": "09:20:00"
+   }
+  ]
+ },
+ "stats": {
+  "straddle": {
+   "max": 0.0,
+   "max_at": "09:20",
+   "min": 0.0,
+   "min_at": "09:20"
+  }
+ },
  "bad": {},
  "last": {
-  "NIFTYFUT": 25180.9
+  "NIFTYFUT": 25197,
+  "NO20270105C25050": 169.25,
+  "NO20270105P25050": 132.5
  },
- "ok_at": {},
+ "ok_at": {
+  "straddle": 33600
+ },
  "slot": null,
- "seen": [],
+ "seen": [
+  "straddle:straddle:NO20270105C25050:False:1",
+  "straddle:straddle:NO20270105P25050:False:1"
+ ],
  "done": false,
- "look": 555,
- "look_s": 33339
+ "look": 560,
+ "look_s": 33600
 }
