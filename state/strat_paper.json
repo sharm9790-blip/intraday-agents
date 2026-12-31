@@ -278,7 +278,60 @@
     "min": 0,
     "live": true
    },
-   "errors": {}
+   "errors": {},
+   "tradetron": {
+    "straddle": {
+     "fills": [
+      {
+       "m": 560,
+       "name": "NO20270105P25050",
+       "qty": -65,
+       "price": 131.95,
+       "why": "",
+       "kind": ""
+      },
+      {
+       "m": 560,
+       "name": "NO20270105C25050",
+       "qty": -65,
+       "price": 169.55,
+       "why": "",
+       "kind": ""
+      },
+      {
+       "m": 910,
+       "name": "NO20270105P25050",
+       "qty": 65,
+       "price": 54.7,
+       "why": "",
+       "kind": ""
+      },
+      {
+       "m": 910,
+       "name": "NO20270105C25050",
+       "qty": 65,
+       "price": 269.6,
+       "why": "",
+       "kind": ""
+      }
+     ],
+     "close": -1482,
+     "open": false,
+     "net": -1613,
+     "max": 1466,
+     "min": -4180,
+     "max_at": "12:40",
+     "min_at": "13:10"
+    },
+    "options": {
+     "fills": [],
+     "close": 0,
+     "open": false,
+     "net": 0,
+     "max": 0,
+     "min": 0
+    }
+   }
   }
  },
  "errors": {},
@@ -405,7 +458,8 @@
   "errors": {}
  },
  "cards": {
-  "2026-12-30": "full"
+  "2026-12-30": "full",
+  "2026-12-31": "full"
  },
  "tried": "2026-12-31 15:20"
 }
