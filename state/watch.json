@@ -1,48 +1,8 @@
 {
- "date": "2026-12-30",
- "verdict_id": "2026-12-30_1337",
+ "date": "2026-12-31",
+ "verdict_id": null,
  "live": [],
  "log": [],
- "health": {
-  "ready": true,
-  "gap_09:32": true,
-  "down_indmoney": true,
-  "gap_10:36": true,
-  "gap_11:35": true,
-  "gap_12:35": true,
-  "gap_13:40": true,
-  "noverdict_13:32": true
- },
- "last_run": "23:24",
- "taken": [],
- "trades": 0,
- "day_trades": 0,
- "nifty_id": "2026-12-30_1334",
- "open_slots": [
-  "09:30"
- ],
- "ema_slots": [
-  "10:30",
-  "10:35",
-  "11:30",
-  "11:35",
-  "12:30",
-  "12:35",
-  "13:30",
-  "13:35",
-  "13:40"
- ],
- "cues": [
-  "pre"
- ],
- "pre_fired": [
-  "pre"
- ],
- "fire_error": null,
- "pre_id": "2026-12-30_0850",
- "pre_done": {},
- "scan_slot": "13:30",
- "last_fire": "13:30",
- "fired_at": null,
- "verdicts": 4
+ "health": {},
+ "last_run": "09:08"
 }
