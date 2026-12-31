@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Nifty options paper desk</title>
+<link rel="stylesheet" href="style.css"></head><body>
+<header><div class="wrap bar">
+  <b class="brand">Nifty options <span>Paper</span></b>
+  <nav id="nav"><a href="#deployed">Deployed</a><a href="#orders">Orders</a><a href="#history">History</a><a href="#reports">Reports</a></nav>
+  <div class="sync"><span id="sync" role="status">Loading…</span><button id="refresh">Refresh</button></div>
+</div></header>
+<main class="wrap">
+  <p id="problem" class="problem" hidden></p>
+  <form id="filters" class="filters" hidden>
+    <label>Period<select id="f-range"><option value="all">All time</option><option value="7">Last 7 days</option><option value="30">Last 30 days</option><option value="90">Last 90 days</option></select></label>
+    <label>Strategy<select id="f-strat"></select></label>
+    <label id="l-ver">Version<select id="f-ver"><option value="">All versions</option><option value="tt">Tradetron</option><option value="base">Our copy</option><option value="new">New rules</option></select></label>
+    <button type="button" id="csv">Download CSV</button>
+  </form>
+  <div id="view"></div>
+</main>
+<footer class="wrap">Paper trades for testing. No real orders are placed from this site. Not SEBI-registered investment advice; options trading is high risk.</footer>
+<div id="tip" hidden></div>
+<script src="strategies.js"></script><script src="app.js"></script>
+</body></html>
