@@ -363,12 +363,12 @@
       "t": "09:20:00"
      }
     ],
-    "close": 715,
-    "net": 644,
+    "close": 679,
+    "net": 609,
     "open": true,
-    "max": 744,
+    "max": 751,
     "min": -231,
-    "max_at": "09:41",
+    "max_at": "09:45",
     "min_at": "09:20",
     "live": true
    },
@@ -393,11 +393,11 @@
       "t": "09:45:00"
      }
     ],
-    "close": 0,
-    "net": -70,
+    "close": -36,
+    "net": -105,
     "open": true,
-    "max": 0,
-    "min": 0,
+    "max": 36,
+    "min": -81,
     "max_at": "09:45",
     "min_at": "09:45",
     "live": true
