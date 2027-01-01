@@ -109,6 +109,24 @@ class TestOptions(unittest.TestCase):
         self.assertEqual((r["options"]["fills"][-1]["why"], r["options"]["close"]), ("T2", 90 * 260))
         self.assertEqual(len(r["options"]["fills"]), 2)
 
+    def test_300_deep_and_its_real_gap(self):
+        s, n = self.quiet(), "NO20261229P25250"
+        s.go("09:15", "10:04:40", 5)
+        s.fut = 24960
+        r = s.go("10:04:45", "10:05:05", 5)
+        self.assertEqual((r["options_deep"]["fills"][0]["name"], r["options_deep"]["fills"][0]["qty"]), (n, 260))
+        s.e.spreads(at("10:05:05"), {})                          # not quoted yet
+        s.e.spreads(at("10:05:08"), {n: {"ltp": 100, "bid": 98.5, "ask": 101}})
+        s.e.spreads(at("10:05:11"), {n: {"ltp": 100, "bid": 90, "ask": 110}})      # kept as first seen
+        f = live.results(s.e.st)["options_deep"]["fills"][0]
+        self.assertEqual((f["price"], f["bid"], f["ask"]), (100, 98.5, 101))
+        self.assertEqual(sp.gap([f]), 2.5)
+        s.opt[n] = 42
+        r = s.go("10:05:15", "10:07", 5)["options_deep"]
+        self.assertEqual(r["fills"][-1]["why"], "day limit")
+        s.e.spreads(at("11:00"), {n: {"bid": 1, "ask": 2}})      # far too late: not noted
+        self.assertNotIn("bid", r["fills"][-1])
+
     def test_day_limit_at_once(self):
         s = self.quiet()
         s.go("09:15", "10:04:40", 5)

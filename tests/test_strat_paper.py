@@ -216,7 +216,9 @@ class TestDay(unittest.TestCase):
         self.assertEqual(r["expiry"], "2026-12-22")         # the expiry day itself still trades
         self.assertIn("NO20261222P24950", seen)             # 24974 → ATM 24950
         self.assertIn("NO20261222P25150", seen)             # new rules: 200 points in the money
-        self.assertEqual([len(r[k]["fills"]) for k in sp.OURS], [4, 4, 2, 2])
+        self.assertEqual([len(r[k]["fills"]) for k in sp.OURS], [4, 4, 2, 2, 2])
+        new, deep = (int(r[k]["fills"][0]["name"][11:]) for k in ("options_new", "options_deep"))
+        self.assertEqual(abs(new - deep), 100)           # 200 and 300 points in the money
         self.assertEqual(r["straddle"]["fills"][0]["name"], "NO20261222C24950")
 
     def test_live_through_the_day_ends_like_the_full_replay(self):
@@ -352,6 +354,26 @@ class TestMenu(unittest.TestCase):
             self.assertEqual([c.kwargs["to"] for c in send.call_args_list], ["1"])
             self.assertEqual(tg.call_count, 1)
             self.assertEqual(watch.load(os.path.join(d, "mytrades.json"), {})["offset"], 7)
+
+
+class TestDeep(unittest.TestCase):
+    def test_days_before_it_started_stay_complete_and_totals_compare_the_same_days(self):
+        res = TestDay().run_day()
+        tt = {"straddle": res["straddle"], "options": res["options"]}
+        new = {**res, "tradetron": tt}
+        old = {k: v for k, v in new.items() if k != "options_deep"}
+        self.assertTrue(sp.full(old) and sp.full(new))
+        doc = {"days": {"2026-12-21": old, DAY: new}}
+        self.assertNotIn("300 deep", "\n".join(sp.lines({"days": {DAY: old}}, DAY)))
+        text = "\n".join(sp.lines(doc, DAY))
+        self.assertIn("300 deep", text)
+        self.assertIn("2 days", text)
+        self.assertIn("same 1 day", text)
+        self.assertIn("200 or 300 points deep", "\n".join(sp.day_lines(doc)))
+
+    def test_gap(self):
+        self.assertIsNone(sp.gap([{"price": 1}]))
+        self.assertAlmostEqual(sp.gap([{"bid": 100, "ask": 102}, {"bid": 90, "ask": 91}, {}]), 1.5)
 
 
 class TestTradetron(unittest.TestCase):

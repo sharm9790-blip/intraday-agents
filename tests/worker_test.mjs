@@ -124,6 +124,9 @@ ok(JSON.stringify(Object.keys(cp)) === '["SBIN"]' && cp.SBIN[0][0] === 176266050
 const qp = quoteParse({ data: { NSE_1: { live_price: 100, day_open: 99, day_high: 101, day_low: 98, prev_close: 97,
   volume: 5, upper_circuit: 116, lower_circuit: 78, "52week_high": 120, "52week_low": 60 } } }, { NSE_1: "SBIN" });
 ok(qp.SBIN.ltp === 100 && qp.SBIN.upper_circuit === 116 && qp.SBIN.high_52w === 120, "quoteParse " + JSON.stringify(qp));
+const qd = quoteParse({ data: { NFO_1: { live_price: 1789, market_depth: { NFO_1: { depth: [
+  { buy: { price: "1,788.95" }, sell: { price: "1,790.10" } }, { buy: { price: "1,788.00" } }] } } } } }, { NFO_1: "X" });
+ok(qd.X.bid === 1788.95 && qd.X.ask === 1790.1 && qp.SBIN.bid === null, "quoteParse bid/ask " + JSON.stringify(qd));
 const ct = chainTrim({ data: { underlying_ltp: 100, strikes: { "100": { ce: { oi: 5, previous_oi: 3, iv: 20, greeks: {} }, pe: null } } } });
 ok(ct.strikes["100"].ce.oi === 5 && ct.strikes["100"].pe === null && !("greeks" in ct.strikes["100"].ce), "chainTrim");
 ok(JSON.stringify(expiryGuess("2026-11-16")) === '["2026-11-24","2026-11-26","2026-12-29"]', "expiryGuess " + JSON.stringify(expiryGuess("2026-11-16")));

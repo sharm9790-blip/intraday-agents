@@ -732,10 +732,10 @@ def needed(state_dir):
 
 SITE = "https://sharm9790-blip.github.io/intraday-agents/"    # branch gh-pages
 OPT_COMMANDS = [  # the "/" menu while only the option strategies run
-    ("today", "Today's 6 results: now or close, max, min"),
+    ("today", "Today's results: now or close, max, min"),
     ("trades", "Today's paper entries and exits"),
-    ("days", "Day by day: Tradetron, our copy, new rules"),
-    ("total", "Totals so far, after costs"),
+    ("days", "Day by day: every version"),
+    ("total", "Totals so far, and 200 against 300 deep"),
     ("site", "Open the website: daily P&L, orders, reports"),
     ("rules", "What each strategy does"),
     ("status", "Is everything running?"),
