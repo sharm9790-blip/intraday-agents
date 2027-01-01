@@ -19,6 +19,7 @@ const STRATEGIES = [
     key: "options",
     name: "Options merged: Hybrid + Quiet-Day",
     size: "4 lots",
+    starts: { deep: "2027-01-04" },      // shown until the version has its first result
     about: "Buys a weekly CE or PE only when the Nifty future gives a trend-pullback or quiet-day breakout signal.",
     noTrade: "No signal, so no order.",
     rules: {
