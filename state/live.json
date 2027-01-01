@@ -6,6 +6,10 @@
   "straddle": {
    "sold": 255.2,
    "stop": 319.0
+  },
+  "straddle_new": {
+   "sold": 244.2,
+   "stop": 305.25
   }
  },
  "fills": {
@@ -28,31 +32,60 @@
     "kind": "straddle",
     "t": "09:20:00"
    }
+  ],
+  "straddle_new": [
+   {
+    "m": 585,
+    "name": "NO20270105C25200",
+    "qty": -65,
+    "price": 122.45,
+    "why": "in",
+    "kind": "straddle",
+    "t": "09:45:00"
+   },
+   {
+    "m": 585,
+    "name": "NO20270105P25200",
+    "qty": -65,
+    "price": 121.75,
+    "why": "in",
+    "kind": "straddle",
+    "t": "09:45:00"
+   }
   ]
  },
  "stats": {
   "straddle": {
-   "max": 559.0,
-   "max_at": "09:40",
+   "max": 744.25,
+   "max_at": "09:41",
    "min": -230.75,
    "min_at": "09:20"
+  },
+  "straddle_new": {
+   "max": 0.0,
+   "max_at": "09:45",
+   "min": 0.0,
+   "min_at": "09:45"
   }
  },
  "bad": {},
  "last": {
-  "NIFTYFUT": 25313.8,
-  "NO20270105C25200": 135.4,
-  "NO20270105P25200": 112
+  "NIFTYFUT": 25301,
+  "NO20270105C25200": 122.45,
+  "NO20270105P25200": 121.75
  },
  "ok_at": {
-  "straddle": 34839
+  "straddle": 35100,
+  "straddle_new": 35100
  },
  "slot": 580,
  "seen": [
   "straddle:straddle:NO20270105C25200:False:1",
-  "straddle:straddle:NO20270105P25200:False:1"
+  "straddle:straddle:NO20270105P25200:False:1",
+  "straddle_new:straddle:NO20270105C25200:False:1",
+  "straddle_new:straddle:NO20270105P25200:False:1"
  ],
  "done": false,
- "look": 580,
- "look_s": 34839
+ "look": 585,
+ "look_s": 35100
 }

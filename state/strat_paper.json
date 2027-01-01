@@ -340,7 +340,7 @@
  "live": {
   "date": "2027-01-01",
   "seen": [],
-  "at": "09:40",
+  "at": "09:45",
   "res": {
    "straddle": {
     "fills": [
@@ -363,13 +363,43 @@
       "t": "09:20:00"
      }
     ],
-    "close": 507,
-    "net": 436,
+    "close": 715,
+    "net": 644,
     "open": true,
-    "max": 559,
+    "max": 744,
     "min": -231,
-    "max_at": "09:40",
+    "max_at": "09:41",
     "min_at": "09:20",
+    "live": true
+   },
+   "straddle_new": {
+    "fills": [
+     {
+      "m": 585,
+      "name": "NO20270105C25200",
+      "qty": -65,
+      "price": 122.45,
+      "why": "in",
+      "kind": "straddle",
+      "t": "09:45:00"
+     },
+     {
+      "m": 585,
+      "name": "NO20270105P25200",
+      "qty": -65,
+      "price": 121.75,
+      "why": "in",
+      "kind": "straddle",
+      "t": "09:45:00"
+     }
+    ],
+    "close": 0,
+    "net": -70,
+    "open": true,
+    "max": 0,
+    "min": 0,
+    "max_at": "09:45",
+    "min_at": "09:45",
     "live": true
    },
    "options": {
