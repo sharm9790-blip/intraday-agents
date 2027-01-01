@@ -70,15 +70,15 @@
  },
  "bad": {},
  "last": {
-  "NIFTYFUT": 25388,
-  "NO20270105C25200": 173.35,
-  "NO20270105P25200": 76.05
+  "NIFTYFUT": 25404,
+  "NO20270105C25200": 181.95,
+  "NO20270105P25200": 70.85
  },
  "ok_at": {
-  "straddle": 43239,
-  "straddle_new": 43239
+  "straddle": 43539,
+  "straddle_new": 43539
  },
- "slot": 720,
+ "slot": 725,
  "seen": [
   "straddle:straddle:NO20270105C25200:False:1",
   "straddle:straddle:NO20270105P25200:False:1",
@@ -86,6 +86,6 @@
   "straddle_new:straddle:NO20270105P25200:False:1"
  ],
  "done": false,
- "look": 720,
- "look_s": 43239
+ "look": 725,
+ "look_s": 43539
 }
