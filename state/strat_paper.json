@@ -1,8 +1,6 @@
 {
  "start": "2026-12-30",
- "pending": [
-  "2027-01-01"
- ],
+ "pending": [],
  "days": {
   "2026-12-30": {
    "expiry": "2027-01-05",
@@ -334,6 +332,123 @@
      "min": 0
     }
    }
+  },
+  "2027-01-01": {
+   "straddle": {
+    "fills": [
+     {
+      "m": 560,
+      "name": "NO20270105C25200",
+      "qty": -65,
+      "price": 130.5,
+      "why": "in",
+      "kind": "straddle",
+      "t": "09:20:00"
+     },
+     {
+      "m": 560,
+      "name": "NO20270105P25200",
+      "qty": -65,
+      "price": 124.7,
+      "why": "in",
+      "kind": "straddle",
+      "t": "09:20:00"
+     },
+     {
+      "m": 910,
+      "name": "NO20270105C25200",
+      "qty": 65,
+      "price": 163.85,
+      "why": "15:10",
+      "kind": "straddle",
+      "t": "15:10:00"
+     },
+     {
+      "m": 910,
+      "name": "NO20270105P25200",
+      "qty": 65,
+      "price": 66.75,
+      "why": "15:10",
+      "kind": "straddle",
+      "t": "15:10:00"
+     }
+    ],
+    "close": 1599,
+    "net": 1474,
+    "open": false,
+    "max": 2074,
+    "min": -1082,
+    "max_at": "14:09",
+    "min_at": "10:10",
+    "live": true
+   },
+   "straddle_new": {
+    "fills": [
+     {
+      "m": 585,
+      "name": "NO20270105C25200",
+      "qty": -65,
+      "price": 122.45,
+      "why": "in",
+      "kind": "straddle",
+      "t": "09:45:00"
+     },
+     {
+      "m": 585,
+      "name": "NO20270105P25200",
+      "qty": -65,
+      "price": 121.75,
+      "why": "in",
+      "kind": "straddle",
+      "t": "09:45:00"
+     },
+     {
+      "m": 910,
+      "name": "NO20270105C25200",
+      "qty": 65,
+      "price": 163.85,
+      "why": "15:10",
+      "kind": "straddle",
+      "t": "15:10:00"
+     },
+     {
+      "m": 910,
+      "name": "NO20270105P25200",
+      "qty": 65,
+      "price": 66.75,
+      "why": "15:10",
+      "kind": "straddle",
+      "t": "15:10:00"
+     }
+    ],
+    "close": 884,
+    "net": 760,
+    "open": false,
+    "max": 1358,
+    "min": -1797,
+    "max_at": "14:09",
+    "min_at": "10:10",
+    "live": true
+   },
+   "options": {
+    "fills": [],
+    "close": 0,
+    "open": false,
+    "net": 0,
+    "max": 0,
+    "min": 0,
+    "live": true
+   },
+   "options_new": {
+    "fills": [],
+    "close": 0,
+    "open": false,
+    "net": 0,
+    "max": 0,
+    "min": 0,
+    "live": true
+   },
+   "errors": {}
   }
  },
  "errors": {},
@@ -463,5 +578,5 @@
   "2026-12-30": "full",
   "2026-12-31": "full"
  },
- "tried": "2026-12-31 15:20"
+ "tried": "2027-01-01 15:20"
 }
