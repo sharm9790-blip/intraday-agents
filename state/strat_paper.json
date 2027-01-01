@@ -338,122 +338,38 @@
  },
  "errors": {},
  "live": {
-  "date": "2026-12-31",
+  "date": "2027-01-01",
   "seen": [],
-  "at": "15:15",
+  "at": "09:25",
   "res": {
    "straddle": {
     "fills": [
      {
       "m": 560,
-      "name": "NO20270105C25050",
+      "name": "NO20270105C25200",
       "qty": -65,
-      "price": 169.25,
+      "price": 130.5,
       "why": "in",
       "kind": "straddle",
       "t": "09:20:00"
      },
      {
       "m": 560,
-      "name": "NO20270105P25050",
+      "name": "NO20270105P25200",
       "qty": -65,
-      "price": 132.5,
+      "price": 124.7,
       "why": "in",
       "kind": "straddle",
       "t": "09:20:00"
-     },
-     {
-      "m": 910,
-      "name": "NO20270105C25050",
-      "qty": 65,
-      "price": 269.45,
-      "why": "15:10",
-      "kind": "straddle",
-      "t": "15:10:00"
-     },
-     {
-      "m": 910,
-      "name": "NO20270105P25050",
-      "qty": 65,
-      "price": 54.55,
-      "why": "15:10",
-      "kind": "straddle",
-      "t": "15:10:00"
      }
     ],
-    "close": -1446,
-    "net": -1578,
-    "open": false,
-    "max": 1557,
-    "min": -4417,
-    "max_at": "12:31",
-    "min_at": "13:13",
-    "live": true
-   },
-   "straddle_new": {
-    "fills": [
-     {
-      "m": 585,
-      "name": "NO20270105C25100",
-      "qty": -65,
-      "price": 180.9,
-      "why": "in",
-      "kind": "straddle",
-      "t": "09:45:00"
-     },
-     {
-      "m": 585,
-      "name": "NO20270105P25100",
-      "qty": -65,
-      "price": 116.55,
-      "why": "in",
-      "kind": "straddle",
-      "t": "09:45:00"
-     },
-     {
-      "m": 910,
-      "name": "NO20270105C25100",
-      "qty": 65,
-      "price": 232.9,
-      "why": "15:10",
-      "kind": "straddle",
-      "t": "15:10:00"
-     },
-     {
-      "m": 910,
-      "name": "NO20270105P25100",
-      "qty": 65,
-      "price": 68.4,
-      "why": "15:10",
-      "kind": "straddle",
-      "t": "15:10:00"
-     }
-    ],
-    "close": -250,
-    "net": -381,
-    "open": false,
-    "max": 1648,
-    "min": -2857,
-    "max_at": "12:39",
-    "min_at": "13:12",
-    "live": true
-   },
-   "options": {
-    "fills": [],
-    "close": 0,
-    "open": false,
-    "net": 0,
-    "max": 0,
-    "min": 0,
-    "live": true
-   },
-   "options_new": {
-    "fills": [],
-    "close": 0,
-    "open": false,
-    "net": 0,
-    "max": 0,
-    "min": 0,
+    "close": -16,
+    "net": -87,
+    "open": true,
+    "max": 104,
+    "min": -231,
+    "max_at": "09:25",
+    "min_at": "09:20",
     "live": true
    }
   },
