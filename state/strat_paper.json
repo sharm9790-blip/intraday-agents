@@ -448,7 +448,17 @@
     "min": 0,
     "live": true
    },
-   "errors": {}
+   "errors": {},
+   "tradetron": {
+    "options": {
+     "fills": [],
+     "close": 0,
+     "open": false,
+     "net": 0,
+     "max": 0,
+     "min": 0
+    }
+   }
   }
  },
  "errors": {},
