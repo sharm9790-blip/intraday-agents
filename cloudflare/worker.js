@@ -57,7 +57,7 @@ const STATE_BRANCH = "claude/intraday-state";
 const RETRY_AFTER_S = 600;
 const MAX_TRIES = 3;
 const IND = "https://api.indstocks.com";
-const VERSION = "2026-12-30a";  // shown by ?live=test so you can tell the new code is deployed
+const VERSION = "2027-01-01a";  // shown by ?live=test so you can tell the new code is deployed
 const OPEN = ["waiting", "in_zone", "t1_hit"];
 const IST_MS = 5.5 * 3600 * 1000;
 
@@ -557,12 +557,15 @@ const sleep = (ms) => new Promise((res) => setTimeout(res, ms));
 export function quoteParse(j, code) {
   const out = {};
   const n = (x) => (typeof x === "number" && isFinite(x) ? x : null);
+  const p = (x) => parseFloat(String(x ?? "").replace(/,/g, "")) || null;      // depth prices are text: "1,788.95"
   for (const [k, v] of Object.entries((j && j.data) || {})) {
     if (!code[k] || !v) continue;
+    const md = v.market_depth || {}, best = ((md[k] || md).depth || [])[0] || {};
     out[code[k]] = { ltp: n(v.live_price ?? v.ltp), open: n(v.day_open), high: n(v.day_high), low: n(v.day_low),
       prev_close: n(v.prev_close), pct: n(v.day_change_percentage), volume: n(v.volume),
       upper_circuit: n(v.upper_circuit), lower_circuit: n(v.lower_circuit),
-      high_52w: n(v["52week_high"]), low_52w: n(v["52week_low"]) };
+      high_52w: n(v["52week_high"]), low_52w: n(v["52week_low"]),
+      bid: p(best.buy && best.buy.price), ask: p(best.sell && best.sell.price) };
   }
   return out;
 }

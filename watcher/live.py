@@ -29,7 +29,7 @@ POLL = 3
 MAX_GAP = 120
 FUT = nse_ids.FUT
 STRADDLES = {"straddle": (560, None), "straddle_new": (sp.START_NEW, sp.TO_COST)}
-OPTIONS = {"options": 0, "options_new": sp.ITM}
+OPTIONS = sp.OPT_ITM
 FIRST, LAST = 575, 840            # signal times: 09:35 … 14:00
 
 
@@ -90,6 +90,16 @@ class Engine:
                     s["max"], s["max_at"] = max(p, 0), at
                 if p < s.get("min", 0) or "min_at" not in s:
                     s["min"], s["min_at"] = min(p, 0), at
+
+    def spreads(self, t, quotes):
+        """Notes the real bid and ask at each options fill, from the quotes of the same look (an
+        entry's contract is first quoted at the next one). Only recorded: fills stay at the last price."""
+        for key in OPTIONS:
+            for f in self.st["fills"].get(key, []):
+                q = quotes.get(f["name"]) or {}
+                h, m, s = map(int, f["t"].split(":"))
+                if "bid" not in f and q.get("bid") and q.get("ask") and 0 <= secs(t) - (h * 3600 + m * 60 + s) <= 30:
+                    f["bid"], f["ask"] = q["bid"], q["ask"]
 
     # ---- one look at the market
     def tick(self, t, px):
@@ -207,7 +217,7 @@ class Engine:
         book = self.st["pos"].get(key)
         if not book:
             return
-        if key == "options_new" and not book.get("ended") and self.pnl(key) <= -sp.DAY_LIMIT and m < sp.EXIT:
+        if OPTIONS[key] and not book.get("ended") and self.pnl(key) <= -sp.DAY_LIMIT and m < sp.EXIT:
             book["ended"] = f"{t:%H:%M}"
             for p in book["open"]:
                 if p["left"]:
@@ -271,7 +281,8 @@ def handover_card(st, before, now):
     if gap is not None:
         lines.append(f"Gap between the two: <b>{gap} seconds</b>" + (" ⚠️ longer than planned" if gap > 30 else ""))
     e, names = Engine(st, None, None), {"straddle": "Straddle · Tradetron copy", "straddle_new": "Straddle · new rules",
-                                        "options": "Options · Tradetron copy", "options_new": "Options · new rules"}
+                                        "options": "Options · Tradetron copy", "options_new": "Options · new rules",
+                                        "options_deep": f"Options · {sp.DEEP} deep"}
     held = [k for k in sp.OURS if k not in st["bad"] and e.held(k)]
     lines += ["", "<b>Open paper trades carried over</b>"] + [
         f"• {names[k]}: " + " + ".join(sp.label(n) for n in e.held(k)) + f", P&amp;L now {round(e.pnl(k)):+,}" for k in held
@@ -338,8 +349,14 @@ def main(path, ids_path, flag, go=None):
         if secs(now) >= 555 * 60:
             n = sum(map(len, st["fills"].values()))
             try:
-                px = {k: q.get("ltp") for k, q in ind.quotes(eng.names()).items()}
-                eng.tick(datetime.now(w.IST), px)
+                quotes = ind.quotes(eng.names())
+                px = {k: q.get("ltp") for k, q in quotes.items()}
+                t = datetime.now(w.IST)
+                eng.tick(t, px)
+                try:
+                    eng.spreads(t, quotes)
+                except Exception as e:          # extra information only: never stops the trades
+                    print("bid/ask", repr(e))
                 if go:
                     go = None
                     try:

@@ -79,7 +79,7 @@ def check(now, watch, plan_doc, holidays, send, options_only=False):
                  "🔎 Scans 09:45, then every 15 min"]
         if options_only:
             lines = lines[:2] + ["✅ Options paper trades running", "📄 Entries and exits as they happen",
-                                 "🧪 6 results after 15:20", "Stock scans are switched off."]
+                                 "🧪 Results after 15:20", "Stock scans are switched off."]
         if now.month == 12 and not any(h.startswith(str(now.year + 1)) for h in holidays):
             lines.append(f"⚠️ Add {now.year + 1} NSE holidays (watch.py)")
         send("\n".join(lines))

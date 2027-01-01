@@ -18,6 +18,8 @@ test, not a proven fix):
   straddle_new  starts at 09:45; the stop moves to cost once the premium has fallen 15%.
   options_new   buys 200 points in the money, no EMA 21 exit on the Hybrid's second half, and
                 everything is sold for the day once the day's loss reaches ₹15,000.
+  options_deep  the same as options_new, but 300 points in the money (from Jan 2027; backtest in
+                research/fusion). Its real buy-sell gap decides whether it beats options_new.
 
 LIVE: live.py follows real-time prices every few seconds and gives the day's result. This file
 replays the day's closed 5-min candles (futures and the option contracts, INDmoney through the
@@ -41,11 +43,13 @@ SETTLE_FROM = "15:20"     # the 15:10 candle has closed; everything exits at its
 CARD_AT = "15:50"         # latest time the day's card goes out, even if a result is missing
 KEEP_TRYING = 5           # calendar days an unsettled day is retried
 ITM = 200                 # options_new: points in the money
-DAY_LIMIT = 15000         # options_new: ₹ loss of the day that ends it
+DEEP = 300                # options_deep: points in the money
+DAY_LIMIT = 15000         # options_new and options_deep: ₹ loss of the day that ends it
 START_NEW = 585           # straddle_new: 09:45
 TO_COST = 0.85            # straddle_new: premium at 85% → stop at cost
 GROUPS = {"straddle": f"Short straddle · {LOTS_STRADDLE} lot", "options": f"Options merged · {LOTS_OPTIONS} lots"}
-OURS = ("straddle", "straddle_new", "options", "options_new")
+OURS = ("straddle", "straddle_new", "options", "options_new", "options_deep")
+OPT_ITM = {"options": 0, "options_new": ITM, "options_deep": DEEP}
 
 
 class NoData(Exception):
@@ -358,7 +362,7 @@ def label(name):
 
 
 def run_day(day, fut, spot, expiries, lot, get, upto=None):
-    """All four of our versions: {expiry, straddle, straddle_new, options, options_new, errors}.
+    """All of our versions: {expiry, one result per name in OURS, errors}.
     fut: ≥ 8 days of futures candles; spot: Nifty index candles; get(names) → {name: bars}.
     upto None: the whole day, anything missing raises NoData. upto = minute of the day: live,
     only candles closed by then; a version without data is left out and named in errors."""
@@ -390,7 +394,7 @@ def run_day(day, fut, spot, expiries, lot, get, upto=None):
         k = attempt(key, lambda: atm(_at(sp, start)[1]))
         if k:
             plan[key] = (k, [opt_name(exp, k, "CE"), opt_name(exp, k, "PE")])
-    for key, itm in (("options", 0), ("options_new", ITM)):
+    for key, itm in OPT_ITM.items():
         def legs():
             res = []
             for t in fut_trades(fut, day, ema_exit=not itm, live=live):
@@ -403,7 +407,7 @@ def run_day(day, fut, spot, expiries, lot, get, upto=None):
         if r is not None:
             plan[key] = r
     names = {n for k in ("straddle", "straddle_new") if k in plan for n in plan[k][1]}
-    names |= {n for k in ("options", "options_new") for _, n in plan.get(k, [])}
+    names |= {n for k in OPT_ITM for _, n in plan.get(k, [])}
     bars = {n: closed(by_day(b).get(day)) for n, b in (get(sorted(names)) if names else {}).items()}
 
     def leg(n):
@@ -419,7 +423,7 @@ def run_day(day, fut, spot, expiries, lot, get, upto=None):
                                    TO_COST if new else None, live), bars)
         fills = [f for t, n in plan[key] for f in price_trade(t, tb, leg(n), lot, n)]
         at = None
-        if key == "options_new":
+        if OPT_ITM[key]:
             fills, at = cap_loss(fills, bars, DAY_LIMIT)
         return result(fills, bars, at)
     for key in OURS:
@@ -492,6 +496,23 @@ def deals(fills):
 
 
 ROWS = (("Tradetron", "tt"), ("Our copy", ""), ("New rules", "_new"))
+DEEP_ROW = ("300 deep", "_deep")
+
+
+def rows_for(key):
+    """The versions of one strategy, as on its card."""
+    return ROWS + (DEEP_ROW,) if key == "options" else ROWS
+
+
+def ours(day):
+    """Our versions that this day should have: days before options_deep started don't have it."""
+    return [k for k in OURS if k != "options_deep" or k in day]
+
+
+def gap(fills):
+    """Average real buy-sell gap (ask − bid, points) at the fills where live.py saw both; or None."""
+    g = [f["ask"] - f["bid"] for f in fills if f.get("ask") and f.get("bid")]
+    return sum(g) / len(g) if g else None
 
 
 def _res(day, key, suffix):
@@ -499,25 +520,29 @@ def _res(day, key, suffix):
 
 
 def full(day):
-    """All six results are there."""
+    """All six results are there. (options_deep is settled together with our other versions.)"""
     return all(_res(day, k, x) for k in GROUPS for _, x in ROWS)
 
 
 def lines(doc, today, live=False):
-    """The day's card: 6 P&Ls with close, highest and lowest, then the totals so far.
+    """The day's card: every P&L with close, highest and lowest, then the totals so far.
     live: asked for during the day (/today), so the first column is the P&L now."""
     import tables as T
     day = doc.get("days", {}).get(today, {})
     out = ["Paper test, not a signal. No real orders.", ""]
     for key, title in GROUPS.items():
         rows, notes = [], []
-        for name, x in ROWS:
+        for name, x in rows_for(key):
             r = _res(day, key, x)
+            if x == DEEP_ROW[1] and not r:
+                continue
             rows.append([name] + ([T.num(r["close"]), T.num(r["max"]), T.num(r["min"])] if r else ["wait", "–", "–"]))
             if r:
                 notes += [f"• {name}: {d}" for d in deals(r["fills"])] or [f"• {name}: no trade"]
                 if r.get("limit_at"):
                     notes.append(f"• {name}: ₹{DAY_LIMIT:,} day limit hit at {r['limit_at']}")
+                if gap(r["fills"]) is not None:
+                    notes.append(f"• {name}: real buy-sell gap {gap(r['fills']):.2f} points")
         out += [f"<b>{title}</b>", T.table(["", "Now" if live else "Close", "Max", "Min"], rows), *notes, ""]
     days = [d for d in sorted(doc.get("days", {})) if d <= today and full(doc["days"][d])]
     if days:
@@ -533,7 +558,7 @@ def lines(doc, today, live=False):
                                  ("our option prices", not all(day.get(k) for k in OURS))) if bad]
         out.append(f"⏳ Waiting for {' and '.join(miss)}. This card is sent again when they arrive.")
     out.append("<i>Close, max and min are before costs, as on Tradetron's screen. "
-               + ("Our prices are live, checked every few seconds. " if all((day.get(k) or {}).get("live") for k in OURS)
+               + ("Our prices are live, checked every few seconds. " if all((day.get(k) or {}).get("live") for k in ours(day))
                   else "Some of our results come from 5-minute prices. ")
                + "Totals count only days with all six results.</i>")
     return out
@@ -543,7 +568,24 @@ def total_lines(doc, days):
     import tables as T
     tot = lambda k, x: T.num(sum(_res(doc["days"][d], k, x)["net"] for d in days))
     return [f"<b>Total after costs</b> · {len(days)} day{'s' if len(days) > 1 else ''}",
-            T.table(["", "Straddle", "Options"], [[n, tot("straddle", x), tot("options", x)] for n, x in ROWS])]
+            T.table(["", "Straddle", "Options"], [[n, tot("straddle", x), tot("options", x)] for n, x in ROWS]),
+            *deep_lines(doc, days)]
+
+
+def deep_lines(doc, days):
+    """300 against 200 points in the money, on the days that have both."""
+    import tables as T
+    both = [d for d in days if doc["days"][d].get("options_deep") and doc["days"][d].get("options_new")]
+    if not both:
+        return []
+    out = []
+    for name, key in ((f"{ITM} deep", "options_new"), (f"{DEEP} deep", "options_deep")):
+        rs = [doc["days"][d][key] for d in both]
+        g = gap([f for r in rs for f in r["fills"]])
+        out.append([name, T.num(sum(r["net"] for r in rs)), sum(f["why"] == "in" for r in rs for f in r["fills"]),
+                    "–" if g is None else f"{g:.1f}"])
+    return [f"<b>{ITM} or {DEEP} points deep?</b> · same {len(both)} day{'s' if len(both) > 1 else ''}",
+            T.table(["", "Net", "Trades", "Gap"], out)]
 
 
 # ---------- the bot's menu (mytrade.py answers messages with these) ----------
@@ -562,8 +604,10 @@ def trade_lines(doc, day):
     out = []
     for key, title in GROUPS.items():
         out.append(f"<b>{title}</b>")
-        for name, x in ROWS:
+        for name, x in rows_for(key):
             r = _res(doc["days"].get(day, {}), key, x)
+            if x == DEEP_ROW[1] and not r:
+                continue
             d = deals(r["fills"]) if r else ["waiting for data"]
             out += [f"• {name}: {s}" for s in d or ["no trade"]]
         out.append("")
@@ -575,10 +619,18 @@ def day_lines(doc, n=10):
     import tables as T
     days = [d for d in sorted(doc.get("days", {})) if any(_res(doc["days"][d], k, x) for k in GROUPS for _, x in ROWS)][-n:]
     out = []
+
+    def cell(key, d, x):
+        r = _res(doc["days"][d], key, x)
+        return T.num(r["close"]) if r else "wait"
     for key, title in GROUPS.items():
-        cell = lambda d, x: T.num(_res(doc["days"][d], key, x)["close"]) if _res(doc["days"][d], key, x) else "wait"
         out += [f"<b>{title}</b>", T.table(["Day", "Tradet.", "Copy", "New"],
-                                           [[f"{d[8:]}/{d[5:7]}"] + [cell(d, x) for _, x in ROWS] for d in days]), ""]
+                                           [[f"{d[8:]}/{d[5:7]}"] + [cell(key, d, x) for _, x in ROWS] for d in days]), ""]
+    deep = [d for d in days if _res(doc["days"][d], "options", "_deep")]
+    if deep:
+        out += [f"<b>Options: {ITM} or {DEEP} points deep</b>",
+                T.table(["Day", str(ITM), str(DEEP)], [[f"{d[8:]}/{d[5:7]}", cell("options", d, "_new"), cell("options", d, "_deep")]
+                                                       for d in deep]), ""]
     return out + ["<i>P&amp;L at the close, before costs.</i>"] if days else ["No finished day yet."]
 
 
@@ -592,6 +644,7 @@ def rule_lines():
             "At most 2 trades a day, out by 15:10.",
             f"• New rules: same signals, strike {ITM} points in the money, no EMA exit, everything sold "
             f"when the day is down ₹{DAY_LIMIT:,}.",
+            f"• {DEEP} deep: the new rules with a strike {DEEP} points in the money.",
             "", "The new rules are a test on paper, not a proven improvement."]
 
 
@@ -611,14 +664,14 @@ def live_lines(res, seen):
             if f"{base}:{count[base]}" not in seen:
                 seen.append(f"{base}:{count[base]}")
                 fresh.append(f)
-        who = titles[key.split("_")[0]] + (" · new rules" if key.endswith("_new") else " · Tradetron copy")
+        who = titles[key.split("_")[0]] + {"new": " · new rules", "deep": f" · {DEEP} deep"}.get(key.partition("_")[2], " · Tradetron copy")
         for f in fresh:
             act = "🟢 BUY" if f["qty"] > 0 else "🔴 SELL"
             what = "entry" if f["why"] == "in" else f"exit, {f['why']}"
             out.append(f"{act} {abs(f['qty'])} × {label(f['name'])} at {f['price']:g} · {f.get('t') or hm(f['m'])} ({what})\n   {who}")
     if out:
         out += ["", T.table(["P&L now", "Now", "Max", "Min"],
-                            [[titles[k.split("_")[0]][:8] + (" new" if k.endswith("_new") else ""),
+                            [[titles[k.split("_")[0]][:8] + (" " + k.partition("_")[2] if "_" in k else ""),
                               T.num(res[k]["close"]), T.num(res[k]["max"]), T.num(res[k]["min"])]
                              for k in OURS if res.get(k)])]
     return out

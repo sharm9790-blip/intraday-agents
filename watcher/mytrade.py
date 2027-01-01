@@ -730,11 +730,13 @@ def needed(state_dir):
         return False
 
 
+SITE = "https://sharm9790-blip.github.io/intraday-agents/"    # branch gh-pages
 OPT_COMMANDS = [  # the "/" menu while only the option strategies run
-    ("today", "Today's 6 results: now or close, max, min"),
+    ("today", "Today's results: now or close, max, min"),
     ("trades", "Today's paper entries and exits"),
-    ("days", "Day by day: Tradetron, our copy, new rules"),
-    ("total", "Totals so far, after costs"),
+    ("days", "Day by day: every version"),
+    ("total", "Totals so far, and 200 against 300 deep"),
+    ("site", "Open the website: daily P&L, orders, reports"),
     ("rules", "What each strategy does"),
     ("status", "Is everything running?"),
     ("help", "All commands"),
@@ -776,6 +778,10 @@ def options_reply(state_dir, text, now):
         done = [d for d in sorted(raw.get("days", {})) if sp.full(raw["days"][d])]
         return w.card("📊", "TOTALS SO FAR", ["", *(sp.total_lines(raw, done) if done else [
             "No day with all 6 results yet."])], footer=False)
+    if cmd in ("site", "website", "web", "link"):
+        return w.card("🌐", "YOUR WEBSITE", ["", SITE, "",
+            "Every day's P&amp;L by run, all orders and the reports.",
+            "In market hours it is usually 5–10 minutes behind. For the P&amp;L right now, use /today."], footer=False)
     if cmd == "rules":
         return w.card("📘", "THE STRATEGIES", ["", *sp.rule_lines()], footer=False)
     if cmd == "status":

@@ -257,7 +257,7 @@ Tell the bot what you really did in Groww; it tracks **your** trade every 5 min,
 | `RISK 0.5` / `RISK 1` | Your size for today (0.25–1×); used when BOUGHT has no qty |
 | `PAUSE` / `RESUME` | Stop / restart plan broadcasts for you today (your own trade alerts still come) |
 
-All commands are in the bot's **/ Menu** (registered with `setMyCommands`; `BOT_COMMANDS` in `mytrade.py`).
+All commands are in the bot's **/ Menu** (registered with `setMyCommands`; `BOT_COMMANDS` in `mytrade.py`; `OPT_COMMANDS` while only the option strategies run, where `/site` sends the link to the website on branch `gh-pages`).
 
 **📋 Live board:** while any trade is open, each person gets ONE pinned message listing all their open trades (price, P&L, distance to SL, next target, total), edited every 5 min — edits are silent, so the phone doesn't buzz. When all trades are closed it shows "✅ No open trades now".
 
