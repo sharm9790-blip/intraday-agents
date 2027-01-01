@@ -31,6 +31,24 @@
     "why": "in",
     "kind": "straddle",
     "t": "09:20:00"
+   },
+   {
+    "m": 910,
+    "name": "NO20270105C25200",
+    "qty": 65,
+    "price": 163.85,
+    "why": "15:10",
+    "kind": "straddle",
+    "t": "15:10:00"
+   },
+   {
+    "m": 910,
+    "name": "NO20270105P25200",
+    "qty": 65,
+    "price": 66.75,
+    "why": "15:10",
+    "kind": "straddle",
+    "t": "15:10:00"
    }
   ],
   "straddle_new": [
@@ -51,6 +69,24 @@
     "why": "in",
     "kind": "straddle",
     "t": "09:45:00"
+   },
+   {
+    "m": 910,
+    "name": "NO20270105C25200",
+    "qty": 65,
+    "price": 163.85,
+    "why": "15:10",
+    "kind": "straddle",
+    "t": "15:10:00"
+   },
+   {
+    "m": 910,
+    "name": "NO20270105P25200",
+    "qty": 65,
+    "price": 66.75,
+    "why": "15:10",
+    "kind": "straddle",
+    "t": "15:10:00"
    }
   ]
  },
@@ -70,22 +106,26 @@
  },
  "bad": {},
  "last": {
-  "NIFTYFUT": 25404.3,
-  "NO20270105C25200": 162.75,
-  "NO20270105P25200": 65.45
+  "NIFTYFUT": 25392.9,
+  "NO20270105C25200": 163.85,
+  "NO20270105P25200": 66.75
  },
  "ok_at": {
-  "straddle": 54339,
-  "straddle_new": 54339
+  "straddle": 54600,
+  "straddle_new": 54600
  },
  "slot": 905,
  "seen": [
   "straddle:straddle:NO20270105C25200:False:1",
   "straddle:straddle:NO20270105P25200:False:1",
   "straddle_new:straddle:NO20270105C25200:False:1",
-  "straddle_new:straddle:NO20270105P25200:False:1"
+  "straddle_new:straddle:NO20270105P25200:False:1",
+  "straddle:straddle:NO20270105C25200:True:1",
+  "straddle:straddle:NO20270105P25200:True:1",
+  "straddle_new:straddle:NO20270105C25200:True:1",
+  "straddle_new:straddle:NO20270105P25200:True:1"
  ],
- "done": false,
- "look": 905,
- "look_s": 54339
+ "done": true,
+ "look": 910,
+ "look_s": 54600
 }
