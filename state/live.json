@@ -1,133 +1,18 @@
 {
- "date": "2026-12-31",
+ "date": "2027-01-01",
  "expiry": "2027-01-05",
  "lot": 65,
- "pos": {
-  "straddle": {
-   "sold": 301.75,
-   "stop": 377.1875
-  },
-  "straddle_new": {
-   "sold": 297.45,
-   "stop": 371.8125
-  }
- },
- "fills": {
-  "straddle": [
-   {
-    "m": 560,
-    "name": "NO20270105C25050",
-    "qty": -65,
-    "price": 169.25,
-    "why": "in",
-    "kind": "straddle",
-    "t": "09:20:00"
-   },
-   {
-    "m": 560,
-    "name": "NO20270105P25050",
-    "qty": -65,
-    "price": 132.5,
-    "why": "in",
-    "kind": "straddle",
-    "t": "09:20:00"
-   },
-   {
-    "m": 910,
-    "name": "NO20270105C25050",
-    "qty": 65,
-    "price": 269.45,
-    "why": "15:10",
-    "kind": "straddle",
-    "t": "15:10:00"
-   },
-   {
-    "m": 910,
-    "name": "NO20270105P25050",
-    "qty": 65,
-    "price": 54.55,
-    "why": "15:10",
-    "kind": "straddle",
-    "t": "15:10:00"
-   }
-  ],
-  "straddle_new": [
-   {
-    "m": 585,
-    "name": "NO20270105C25100",
-    "qty": -65,
-    "price": 180.9,
-    "why": "in",
-    "kind": "straddle",
-    "t": "09:45:00"
-   },
-   {
-    "m": 585,
-    "name": "NO20270105P25100",
-    "qty": -65,
-    "price": 116.55,
-    "why": "in",
-    "kind": "straddle",
-    "t": "09:45:00"
-   },
-   {
-    "m": 910,
-    "name": "NO20270105C25100",
-    "qty": 65,
-    "price": 232.9,
-    "why": "15:10",
-    "kind": "straddle",
-    "t": "15:10:00"
-   },
-   {
-    "m": 910,
-    "name": "NO20270105P25100",
-    "qty": 65,
-    "price": 68.4,
-    "why": "15:10",
-    "kind": "straddle",
-    "t": "15:10:00"
-   }
-  ]
- },
- "stats": {
-  "straddle": {
-   "max": 1556.75,
-   "max_at": "12:31",
-   "min": -4416.75,
-   "min_at": "13:13"
-  },
-  "straddle_new": {
-   "max": 1647.75,
-   "max_at": "12:39",
-   "min": -2856.75,
-   "min_at": "13:12"
-  }
- },
+ "pos": {},
+ "fills": {},
+ "stats": {},
  "bad": {},
  "last": {
-  "NIFTYFUT": 25359.3,
-  "NO20270105C25050": 269.45,
-  "NO20270105P25050": 54.55,
-  "NO20270105C25100": 232.9,
-  "NO20270105P25100": 68.4
+  "NIFTYFUT": 25285.9
  },
- "ok_at": {
-  "straddle": 54600,
-  "straddle_new": 54600
- },
- "slot": 905,
- "seen": [
-  "straddle:straddle:NO20270105C25050:False:1",
-  "straddle:straddle:NO20270105P25050:False:1",
-  "straddle_new:straddle:NO20270105C25100:False:1",
-  "straddle_new:straddle:NO20270105P25100:False:1",
-  "straddle:straddle:NO20270105C25050:True:1",
-  "straddle:straddle:NO20270105P25050:True:1",
-  "straddle_new:straddle:NO20270105C25100:True:1",
-  "straddle_new:straddle:NO20270105P25100:True:1"
- ],
- "done": true,
- "look": 910,
- "look_s": 54600
+ "ok_at": {},
+ "slot": null,
+ "seen": [],
+ "done": false,
+ "look": 555,
+ "look_s": 33339
 }
