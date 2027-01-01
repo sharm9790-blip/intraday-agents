@@ -1,5 +1,5 @@
 /* The strategies on the site, in the order they are shown.
-   `key` is the name used in state/strat_paper.json. `key` + "_new" is its "New rules" version.
+   `key` is the name used in state/strat_paper.json. `key` + "_new" is its "New rules" version, `key` + "_deep" its "300 deep" version.
    A strategy found in the log but missing here still appears, under these, with its key as name:
    add an entry to give it a proper name and rules. */
 const STRATEGIES = [
@@ -24,6 +24,7 @@ const STRATEGIES = [
     rules: {
       base: ["Hybrid: EMA 9/21 and VWAP pullback with the 15-minute trend, 09:45 to 14:00.", "Quiet-Day: opening-range breakout after a narrow or inside day, 09:35 to 12:00.", "At most one trade of each a day, everything out at 15:10."],
       new: ["Same signals, with a strike 200 points in the money.", "No EMA 21 exit on the second half of Hybrid.", "Everything is sold once the day is down ₹15,000."],
+      deep: ["The new rules, with a strike 300 points in the money instead of 200.", "A deeper option loses less to time, but may have a wider buy-sell gap. This test measures both."],
     },
   },
 ];

@@ -1,4 +1,4 @@
-:root{color-scheme:light dark;--bg:light-dark(#eef1f5,#111317);--card:light-dark(#fff,#1b1e24);--ink:light-dark(#191c21,#eceef1);--mute:light-dark(#5c636e,#a0a7b2);--line:light-dark(#dde1e8,#30353e);--acc:light-dark(#1b64be,#6aabf1);--soft:light-dark(#e8f1fc,#1c2c42);--up:light-dark(#006c10,#3fcb55);--dn:light-dark(#c22728,#ff7f7f);--tt:light-dark(#257de0,#338ced);--base:light-dark(#f47230,#e76624);--new:light-dark(#00b894,#00a888)}
+:root{color-scheme:light dark;--bg:light-dark(#eef1f5,#111317);--card:light-dark(#fff,#1b1e24);--ink:light-dark(#191c21,#eceef1);--mute:light-dark(#5c636e,#a0a7b2);--line:light-dark(#dde1e8,#30353e);--acc:light-dark(#1b64be,#6aabf1);--soft:light-dark(#e8f1fc,#1c2c42);--up:light-dark(#006c10,#3fcb55);--dn:light-dark(#c22728,#ff7f7f);--tt:light-dark(#257de0,#338ced);--base:light-dark(#f47230,#e76624);--new:light-dark(#00b894,#00a888);--deep:light-dark(#f2a600,#d28e05)}
 *{box-sizing:border-box;min-width:0}
 [hidden]{display:none!important}
 body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.5 Inter,-apple-system,"Segoe UI",Roboto,sans-serif;font-variant-numeric:tabular-nums}
@@ -17,7 +17,7 @@ main{padding-block:20px 40px;min-height:70vh}h1,h2,h3,p{margin:0}
 h1{font-size:26px;line-height:1.2}h2{font-size:18px;line-height:1.3}h3{font-size:14px;margin-bottom:6px}
 .sub{color:var(--mute);margin-top:4px}.up{color:var(--up)}.dn{color:var(--dn)}
 .problem{background:light-dark(#fff0d1,#3d2f0c);padding:10px 14px;border-radius:6px;margin-bottom:16px}
-.totals{display:grid;grid-template-columns:repeat(3,1fr);background:var(--card);border:1px solid var(--line);border-radius:8px;margin:16px 0}
+.totals{display:grid;grid-template-columns:repeat(auto-fit,minmax(100px,1fr));background:var(--card);border:1px solid var(--line);border-radius:8px;margin:16px 0}
 .totals div{padding:14px 18px}.totals div+div{border-left:1px solid var(--line)}
 .totals b{display:block;font-size:clamp(19px,4.5vw,30px);line-height:1.2}
 .key::before{content:"";display:inline-block;width:10px;height:10px;border-radius:2px;background:var(--c);margin-right:7px}
